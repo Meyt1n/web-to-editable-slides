@@ -119,7 +119,7 @@ flowchart LR
 
 ### 科研立项与工程结项
 
-[潮尺](references/tide-field-notes.md)有 10 种页型，支持按对象名称替换 6 张独立配图。[工程结项](references/research-engineering-defense.md)用虚构照明实验演示 5 种基础页型，包括原生图表、方法流程和原型照片位。
+[潮尺](references/tide-field-notes.md)有 10 种页型，支持按对象名称替换 6 张独立配图。选页计划会列出沿用的示例数据与备注。改稿后可对比 PowerPoint 实际导图，检查未授权页面是否变化。[工程结项](references/research-engineering-defense.md)用虚构照明实验演示 5 种基础页型，包括原生图表、方法流程和原型照片位。
 
 ```powershell
 python scripts/template_library.py list --query "立项答辩"

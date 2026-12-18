@@ -14,6 +14,18 @@ python scripts/visual_check.py output/deck.pptx --rendered output/rendered --out
 - `review_pages` 列出需优先复核的页面。检查超出边界、文字溢出、内容框重叠、裁切、标题变化和异常换行。阈值仅用于提示，刻意叠放或标题变体可能触发。无警告时也要逐页看图，核对留白、遮挡、字号与阅读顺序。
 - 没有播放器时可以省略 `--rendered` 做几何预检。完整流程的 `qa-skeleton` 也会带出检查提示。改动内容、另存或嵌入字体后应重新导图。用临时字体设计时，交付前撤销注册，在不传 `-FontMap` 的情况下再次打开文件。若字体替换引起挤压，调整字体或版式并重查。
 
+## 改稿或换字体后的前后对比
+
+使用相同版本的 PowerPoint 和相同导出尺寸，分别导出原稿到 `before`、新稿到 `after`。局部编辑时指定 `edit_pptx.py` 写出的正式修改报告。
+
+```powershell
+python scripts/visual_check.py revised.pptx --rendered after --baseline before --edit-report changes.json --output comparison.json
+```
+
+对比核验两份 PPTX 的摘要与对应 PNG。`changed_pages` 包含实际导图发生变化的页面，备注改动不计入允许改变画面的页码。`unexpected_pages` 非空时检查失败，先定位非目标页变化，再决定如何修复。目标页仍需检查同页的其他对象。图片摘要可能因导出环境或编码差异变化，需看图确认。
+
+检查字体时，先用指定字体导出基准图，再关闭临时字体注册，用最终文件重新导出。省略 `--edit-report`，此时只比较两次导出，不强制限定允许变化的页码。`text_metrics_changed` 标出同名文字行数改变，或宽高变化同时超过 2 pt 和 5% 的位置。复核数字与单位、标题折行和表格。这个提示不直接证明发生了字体替换。
+
 ## 每页先看图
 
 查看缩略总览确认风格、密度和章节顺序，再放大检查正文、脸部/产品遮挡、边界、裁切、换行和对齐。页面越密集，越要在真正使用的字体和目标软件中渲染。

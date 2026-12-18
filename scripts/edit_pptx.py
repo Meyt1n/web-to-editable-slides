@@ -69,7 +69,8 @@ def inventory(path):
             elif s.has_text_frame:
                 item['text'] = s.text
             objects.append(item)
-        pages.append(dict(page=index,objects=objects))
+        notes = slide.notes_slide.notes_text_frame if slide.has_notes_slide else None
+        pages.append(dict(page=index,objects=objects,notes=notes.text if notes is not None else None))
     return dict(source_sha256=sha(path),pages=pages)
 
 
@@ -152,6 +153,11 @@ def patch_point(shape,op,changes,counts):
     book_name = str(book.partname).lstrip('/')
     if counts[name]!=1 or counts[book_name]!=1 or not book_name.endswith('.xlsx'):
         raise ValueError('Shared chart or workbook cannot be edited in place')
+    # A slide may contain two graphic frames with the same relationship id.
+    slide = shape.part
+    chart_refs = [slide.related_part(rid) for rid in slide._element.xpath('.//c:chart/@r:id')]
+    if chart_refs.count(part) != 1:
+        raise ValueError('Multiple objects reference the same chart')
     series = chart.series[index1(op['series'])]
     idx = index1(op['point'])
     refs = series._ser.xpath('./c:val/c:numRef | ./c:yVal/c:numRef')
@@ -186,7 +192,7 @@ def patch_point(shape,op,changes,counts):
 
 FIELDS = {'text': {'old','value'}, 'cell': {'row','column','old','value'},
           'picture': {'file','fit'}, 'bounds': {'bounds'},
-          'point': {'series','point','old','value'}}
+          'point': {'series','point','old','value'}, 'notes': {'old','value'}}
 
 
 def edit(source,plan,base,output=None):
@@ -198,7 +204,7 @@ def edit(source,plan,base,output=None):
     if not isinstance(plan['operations'],list) or not plan['operations']:
         raise ValueError('Expected operations')
     prs = Presentation(source)
-    changes, pages = {}, set()
+    changes, pages, visible_pages = {}, set(), set()
     with ZipFile(source) as archive:
         if any(n.startswith('_xmlsignatures/') for n in archive.namelist()):
             raise ValueError('Do not invalidate a signed package')
@@ -208,15 +214,26 @@ def edit(source,plan,base,output=None):
             kind = op['op']
             if kind not in FIELDS or set(op)-FIELDS[kind]-{'page','name','id','op'}:
                 raise ValueError('Unsupported operation or keys')
+            slide = prs.slides[index1(op['page'])]
+            pages.add(op['page'])
+            if kind == 'notes':
+                if 'name' in op or 'id' in op or not slide.has_notes_slide:
+                    raise ValueError('Select an existing notes body by page only')
+                notes = slide.notes_slide
+                name = str(notes.part.partname).lstrip('/')
+                if counts[name] != 1 or notes.notes_text_frame is None:
+                    raise ValueError('Missing or shared notes body')
+                replace_run(notes.notes_text_frame,op['old'],op['value'])
+                changes[name] = notes.part.blob
+                continue
             if not ('name' in op or 'id' in op):
                 raise ValueError('Select a shape by exact name or id')
-            slide = prs.slides[index1(op['page'])]
             hits = [s for s in slide.shapes if s.name==op.get('name',s.name)
                     and s.shape_id==op.get('id',s.shape_id)]
             if len(hits)!=1:
                 raise ValueError(f"Page {op['page']}: missing or ambiguous shape")
             shape = hits[0]
-            pages.add(op['page'])
+            visible_pages.add(op['page'])
             if kind=='point':
                 if not shape.has_chart:
                     raise ValueError('Expected a native chart')
@@ -253,7 +270,8 @@ def edit(source,plan,base,output=None):
     reopened = Presentation(data)
     if len(prs.slides)!=len(reopened.slides) or sha(source)!=plan['source_sha256']:
         raise ValueError('Source changed during edit')
-    report = dict(pages=sorted(pages),parts=sorted(changed),source_sha256=plan['source_sha256'],
+    report = dict(pages=sorted(pages),visible_pages=sorted(visible_pages),
+                  parts=sorted(changed),source_sha256=plan['source_sha256'],
                   operations=len(plan['operations']),dry_run=output is None)
     if output:
         output.parent.mkdir(parents=True, exist_ok=True)

@@ -77,6 +77,52 @@ def customize(scene, plan, root, base):
     return dict(scene, pages=selected, title=plan.get('title',scene['title']))
 
 
+def inherited_content(source, scene):
+    """List unchanged sample content, including partial tables and chart data."""
+    layouts = {p['layout']:p for p in source['pages']}
+    findings = []
+    for page in scene['pages']:
+        sample = layouts[page['layout']]
+        original = {e['elementId']:e for e in sample['elements']}
+        items = []
+        if page.get('notes') and page['notes'] == sample.get('notes'):
+            items.append(dict(kind='notes'))
+        for e in page['elements']:
+            key, kind = e['elementId'], e['elementType']
+            old = original[key]
+            if key == '页号':
+                continue
+            item = dict(kind=kind,object=key)
+            if e.get('picturePlaceholder'):
+                item['kind'] = 'empty_photo_slot'
+            elif kind == 'text':
+                text = e['content'].get('text','').strip()
+                if not text or text != old['content'].get('text','').strip():
+                    continue
+                item['text'] = text
+            elif kind == 'image':
+                if e['src'] != old.get('src'):
+                    continue
+                item['file'] = e['src']
+            elif kind in ('table','chart'):
+                def cells(obj):
+                    if kind == 'chart':
+                        return obj['data']['rows']
+                    return [[cell.get('text','') for cell in row] for row in obj['rows']]
+                keep = [f'R{i}C{j}' for i,(a,b) in enumerate(zip(cells(e),cells(old)),1)
+                        for j,(v,w) in enumerate(zip(a,b),1) if v == w and str(v).strip()]
+                if not keep:
+                    continue
+                item['unchanged_cells'] = keep
+            else:
+                continue
+            items.append(item)
+        if items:
+            findings.append(dict(page=page['id'],layout=page['layout'],items=items))
+    return dict(title_inherited=scene['title']==source['title'],pages=findings,
+                scope='Unchanged sample values and empty photo slots. Review labels and intentional reuse manually.')
+
+
 def make(template_id, output, plan_path=None, portable=False):
     entry = next((e for e in catalog() if e['id']==template_id), None)
     if not entry:
@@ -121,9 +167,14 @@ def make(template_id, output, plan_path=None, portable=False):
         else:
             raise ValueError('No builder registered')
         if plan_path:
+            source = scene
             scene = customize(scene, json.loads(plan_path.read_text('utf-8-sig')), root, plan_path.parent)
         (root/'scene.json').write_text(json.dumps(scene, ensure_ascii=False, indent=2), encoding='utf8')
-        return build(root/'scene.json', output)
+        deck = build(root/'scene.json', output)
+        if plan_path:
+            review = inherited_content(source,scene)
+            (output/'sample-review.json').write_text(json.dumps(review,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
+        return deck
 
 
 if __name__ == '__main__':
@@ -142,5 +193,7 @@ if __name__ == '__main__':
             print(json.dumps(catalog(args.query), ensure_ascii=False, indent=2))
         else:
             print(make(args.template_id, args.output_dir, args.plan, args.portable_fonts))
+            if args.plan:
+                print('Review inherited sample content:',args.output_dir/'sample-review.json')
     except (ValueError, OSError, KeyError, TypeError) as exc:
         cli.error(str(exc))
