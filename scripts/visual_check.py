@@ -9,6 +9,7 @@ import re
 
 from pptx import Presentation
 from pptx.enum.shapes import MSO_SHAPE_TYPE
+from pptx.enum.dml import MSO_COLOR_TYPE
 from PIL import Image
 
 
@@ -36,6 +37,51 @@ def overlap(a, b):
     return max(0,min(x+w,l+u)-max(x,l))*max(0,min(y+h,t+v)-max(y,t))/area
 
 
+def contrast_hint(pixels, size, metric, runs):
+    """Approximate local contrast, never an accessibility compliance judgment."""
+    if pixels is None or not metric or 'text_left' not in metric or not runs:
+        return None
+    # Theme colors and rich text cannot be resolved reliably from a single run.
+    colors = {r.font.color.rgb for r in runs if r.font.color.type == MSO_COLOR_TYPE.RGB}
+    if len(colors)!=1 or any(r.font.color.type != MSO_COLOR_TYPE.RGB for r in runs):
+        return None
+    sx,sy = pixels.width/size[0], pixels.height/size[1]
+    x,y = metric['text_left']*sx,metric['text_top']*sy
+    w,h = metric['text_width']*sx,metric['text_height']*sy
+    if w<5 or h<5:
+        return None
+    def lum(color):
+        values = [v/255 for v in color]
+        linear = [v/12.92 if v<=.04045 else ((v+.055)/1.055)**2.4 for v in values]
+        return sum(a*b for a,b in zip(linear,(.2126,.7152,.0722)))
+
+    # Sample a grid across the rendered text envelope, using median luminance
+    # to reduce the influence of glyphs. Includes imagery behind the text.
+    samples = []
+    for i in range(19):
+        for j in range(9):
+            px,py = int(x+w*(i+.5)/19), int(y+h*(j+.5)/9)
+            if 0<=px<pixels.width and 0<=py<pixels.height:
+                samples.append(lum(pixels.getpixel((px,py))))
+    if len(samples)<85:
+        return None
+    paper = sorted(samples)[len(samples)//2]
+    ink = lum(colors.pop())
+    return (max(paper,ink)+.05)/(min(paper,ink)+.05)
+
+
+def evidence_position(slide,width,height):
+    """Find a dominant side-by-side chart, image or table, ignoring backdrops."""
+    boxes = [bounds(s) for s in slide.shapes if s.has_chart or s.has_table or
+             s.shape_type == MSO_SHAPE_TYPE.PICTURE]
+    candidates = [b for b in boxes if b and b[2]*b[3] >= width*height*.18 and b[2]<=width*.70]
+    if len(candidates)!=1:
+        return None
+    x,_,w,_ = candidates[0]
+    center = (x+w/2)/width
+    return 'left' if center<.42 else 'right' if center>.58 else None
+
+
 def analyze(pptx, rendered=None):
     pptx = Path(pptx)
     slides = Presentation(pptx)
@@ -58,16 +104,23 @@ def analyze(pptx, rendered=None):
     if manifest.get('pptx_sha256') and not bound:
         errors.append('Render report missing PNG hashes')
     titles = {}
+    last_side, streak = None, 0
     for index, slide in enumerate(slides.slides,1):
         flags, objects = [], []
         metrics = by_page.get(index,{})
         text_info = {m['shape']:m for m in metrics.get('text_metrics',[])}
-        summary = dict(page=index, issues=flags)
+        pixels = None
+        side = evidence_position(slide,width,height)
+        streak = streak+1 if side and side==last_side else int(bool(side))
+        last_side = side
+        summary = dict(page=index, issues=flags, evidence_side=side)
         results.append(summary)
 
         def flag(code, name, **detail):
             flags.append(dict(code=code, object=name, **detail))
 
+        if streak==3:
+            flag('repeated_placement','layout',side=side,pages=[index-2,index-1,index])
         if rendered:
             path = rendered/f'{index:02}.png'
             if not path.is_file():
@@ -79,7 +132,8 @@ def analyze(pptx, rendered=None):
                 with Image.open(path) as im:
                     if im.format != 'PNG' or abs(im.height - im.width*height/width) > 1:
                         errors.append(f'Page {index}: wrong image format or aspect ratio')
-                    if all(lo == hi for lo,hi in im.convert('RGB').getextrema()):
+                    pixels = im.convert('RGB')
+                    if all(lo == hi for lo,hi in pixels.getextrema()):
                         flag('blank_render',path.name)
         for m in metrics.get('overflow_candidates',[]):
             flag('text_overflow',m['shape'],size=[m['text_width'],m['text_height']],box=m['bounds'])
@@ -98,6 +152,11 @@ def analyze(pptx, rendered=None):
                 objects.append((s.name,rect))
                 runs = [run for p in s.text_frame.paragraphs for run in p.runs if run.text.strip()]
                 sizes = [r.font.size.pt for r in runs if r.font.size is not None]
+                metric = text_info.get(s.name)
+                if bound and not errors and not s.rotation:
+                    ratio = contrast_hint(pixels,(width,height),metric,runs)
+                    if ratio is not None and ratio<2.6:
+                        flag('low_local_contrast',s.name,estimated_ratio=round(ratio,2))
                 if sizes and min(sizes)<11:
                     flag('small_text',s.name,points=min(sizes))
                 if re.search(r'主标题|^标题$|^title(?:\s|$)', s.name, re.I) and sizes:

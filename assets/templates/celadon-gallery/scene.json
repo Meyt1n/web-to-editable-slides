@@ -1,0 +1,1415 @@
+{
+  "version": 1,
+  "title": "青白之间 · 当代青瓷小展",
+  "size": [
+    960,
+    540
+  ],
+  "template_file": "template/template.json",
+  "pages": [
+    {
+      "id": 1,
+      "layout": "frontispiece",
+      "pageType": "frontispiece",
+      "background": {
+        "type": "solid",
+        "color": "#08261F"
+      },
+      "elements": [
+        {
+          "elementId": "青瓷碗",
+          "elementType": "image",
+          "bounds": [
+            0,
+            0,
+            960,
+            540
+          ],
+          "src": "media/glaze.jpg",
+          "fit": {
+            "mode": "cover"
+          },
+          "raster_reason": "内置 ImageGen 生成的独立概念图，非现场记录。"
+        },
+        {
+          "elementId": "主标题",
+          "elementType": "text",
+          "bounds": [
+            139,
+            70,
+            87,
+            365
+          ],
+          "content": {
+            "text": "青白之间",
+            "fontFamily": "STZhongsong",
+            "fontSize": 65,
+            "color": "#FFFEF7",
+            "bold": false,
+            "align": [
+              "center",
+              "middle"
+            ],
+            "lineHeight": 1.05,
+            "wrap": false,
+            "direction": "vertical"
+          }
+        },
+        {
+          "elementId": "展览副题",
+          "elementType": "text",
+          "bounds": [
+            83,
+            98,
+            34,
+            173
+          ],
+          "content": {
+            "text": "当代青瓷小展",
+            "fontFamily": "STZhongsong",
+            "fontSize": 18,
+            "color": "#D5E2D7",
+            "bold": false,
+            "align": [
+              "center",
+              "middle"
+            ],
+            "lineHeight": 1.06,
+            "wrap": false,
+            "direction": "vertical"
+          }
+        },
+        {
+          "elementId": "印面",
+          "elementType": "shape",
+          "bounds": [
+            87,
+            332,
+            25,
+            47
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#9E3826"
+          }
+        },
+        {
+          "elementId": "印文",
+          "elementType": "text",
+          "bounds": [
+            88,
+            334,
+            23,
+            42
+          ],
+          "content": {
+            "text": "观瓷",
+            "fontFamily": "KaiTi",
+            "fontSize": 14,
+            "color": "#FFFEF7",
+            "bold": true,
+            "align": [
+              "center",
+              "middle"
+            ],
+            "lineHeight": 1.04,
+            "wrap": false,
+            "direction": "vertical"
+          }
+        },
+        {
+          "elementId": "说明",
+          "elementType": "text",
+          "bounds": [
+            57,
+            475,
+            445,
+            32
+          ],
+          "content": {
+            "text": "白石社区美术馆    /    虚构策展提案",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 13,
+            "color": "#D5E2D7",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "图注",
+          "elementType": "text",
+          "bounds": [
+            715,
+            475,
+            194,
+            32
+          ],
+          "content": {
+            "text": "器物为概念示意",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 12,
+            "color": "#D5E2D7",
+            "bold": false,
+            "align": [
+              "right",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        }
+      ],
+      "notes": "这是一场面向第一次走进美术馆的人的小展。我们只给观众一个简单的任务，选一只喜欢的碗，试着用自己的话说出那一点青色。所有图片都是为提案制作的概念示意。"
+    },
+    {
+      "id": 2,
+      "layout": "sequence",
+      "pageType": "sequence",
+      "background": {
+        "type": "solid",
+        "color": "#F6F3EA"
+      },
+      "elements": [
+        {
+          "elementId": "栏目",
+          "elementType": "text",
+          "bounds": [
+            59,
+            39,
+            358,
+            34
+          ],
+          "content": {
+            "text": "序    /    策展构想",
+            "fontFamily": "STZhongsong",
+            "fontSize": 14,
+            "color": "#9E3826",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "主标题",
+          "elementType": "text",
+          "bounds": [
+            54,
+            112,
+            416,
+            158
+          ],
+          "content": {
+            "text": "看一只碗，\n需要走多近？",
+            "fontFamily": "STZhongsong",
+            "fontSize": 45,
+            "color": "#183C34",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.32,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "引言",
+          "elementType": "text",
+          "bounds": [
+            59,
+            315,
+            415,
+            91
+          ],
+          "content": {
+            "text": "让观众在十二件青瓷之间走一回。\n远看轮廓，近看釉面，最后看手。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 18,
+            "color": "#455E54",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.44,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "横线I",
+          "elementType": "shape",
+          "bounds": [
+            516,
+            79,
+            383,
+            0.85
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#ABBAAF"
+          }
+        },
+        {
+          "elementId": "编号I",
+          "elementType": "text",
+          "bounds": [
+            515,
+            96,
+            64,
+            43
+          ],
+          "content": {
+            "text": "I",
+            "fontFamily": "Times New Roman",
+            "fontSize": 26,
+            "color": "#9E3826",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "章节I",
+          "elementType": "text",
+          "bounds": [
+            587,
+            92,
+            175,
+            47
+          ],
+          "content": {
+            "text": "远观",
+            "fontFamily": "STZhongsong",
+            "fontSize": 25,
+            "color": "#183C34",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "件数I",
+          "elementType": "text",
+          "bounds": [
+            786,
+            95,
+            111,
+            41
+          ],
+          "content": {
+            "text": "三件",
+            "fontFamily": "STZhongsong",
+            "fontSize": 16,
+            "color": "#455E54",
+            "bold": false,
+            "align": [
+              "right",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "内容I",
+          "elementType": "text",
+          "bounds": [
+            518,
+            145,
+            392,
+            36
+          ],
+          "content": {
+            "text": "从敞口到收口，找出器形的不同。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 16,
+            "color": "#455E54",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "横线II",
+          "elementType": "shape",
+          "bounds": [
+            516,
+            202,
+            383,
+            0.85
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#ABBAAF"
+          }
+        },
+        {
+          "elementId": "编号II",
+          "elementType": "text",
+          "bounds": [
+            515,
+            219,
+            64,
+            43
+          ],
+          "content": {
+            "text": "II",
+            "fontFamily": "Times New Roman",
+            "fontSize": 26,
+            "color": "#9E3826",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "章节II",
+          "elementType": "text",
+          "bounds": [
+            587,
+            215,
+            175,
+            47
+          ],
+          "content": {
+            "text": "近看",
+            "fontFamily": "STZhongsong",
+            "fontSize": 25,
+            "color": "#183C34",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "件数II",
+          "elementType": "text",
+          "bounds": [
+            786,
+            218,
+            111,
+            41
+          ],
+          "content": {
+            "text": "六件",
+            "fontFamily": "STZhongsong",
+            "fontSize": 16,
+            "color": "#455E54",
+            "bold": false,
+            "align": [
+              "right",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "内容II",
+          "elementType": "text",
+          "bounds": [
+            518,
+            268,
+            392,
+            36
+          ],
+          "content": {
+            "text": "在同一束光下，比较釉色深浅。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 16,
+            "color": "#455E54",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "横线III",
+          "elementType": "shape",
+          "bounds": [
+            516,
+            325,
+            383,
+            0.85
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#ABBAAF"
+          }
+        },
+        {
+          "elementId": "编号III",
+          "elementType": "text",
+          "bounds": [
+            515,
+            342,
+            64,
+            43
+          ],
+          "content": {
+            "text": "III",
+            "fontFamily": "Times New Roman",
+            "fontSize": 26,
+            "color": "#9E3826",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "章节III",
+          "elementType": "text",
+          "bounds": [
+            587,
+            338,
+            175,
+            47
+          ],
+          "content": {
+            "text": "回望",
+            "fontFamily": "STZhongsong",
+            "fontSize": 25,
+            "color": "#183C34",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "件数III",
+          "elementType": "text",
+          "bounds": [
+            786,
+            341,
+            111,
+            41
+          ],
+          "content": {
+            "text": "三件",
+            "fontFamily": "STZhongsong",
+            "fontSize": 16,
+            "color": "#455E54",
+            "bold": false,
+            "align": [
+              "right",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "内容III",
+          "elementType": "text",
+          "bounds": [
+            518,
+            391,
+            392,
+            36
+          ],
+          "content": {
+            "text": "回到器足，寻找制作留下的痕迹。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 16,
+            "color": "#455E54",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "展签",
+          "elementType": "text",
+          "bounds": [
+            59,
+            476,
+            493,
+            32
+          ],
+          "content": {
+            "text": "拟借展清单    /    具体作品待出借方确认",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 12.5,
+            "color": "#455E54",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "页号",
+          "elementType": "text",
+          "bounds": [
+            810,
+            476,
+            90,
+            32
+          ],
+          "content": {
+            "text": "02 / 06",
+            "fontFamily": "Times New Roman",
+            "fontSize": 14,
+            "color": "#455E54",
+            "bold": false,
+            "align": [
+              "right",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        }
+      ],
+      "notes": "拟借展十二件当代作品。入口的三件先看轮廓，靠近后看六件釉色不同的器物，最后用三件作品引出手的痕迹。下面是展品分组，参观距离只是一种叙事方式。"
+    },
+    {
+      "id": 3,
+      "layout": "surface",
+      "pageType": "surface",
+      "background": {
+        "type": "solid",
+        "color": "#F6F3EA"
+      },
+      "elements": [
+        {
+          "elementId": "釉面细部",
+          "elementType": "image",
+          "bounds": [
+            0,
+            0,
+            960,
+            342
+          ],
+          "src": "media/macro.jpg",
+          "fit": {
+            "mode": "cover"
+          },
+          "raster_reason": "内置 ImageGen 生成的独立概念图，非现场记录。"
+        },
+        {
+          "elementId": "章节",
+          "elementType": "text",
+          "bounds": [
+            52,
+            378,
+            67,
+            69
+          ],
+          "content": {
+            "text": "贰",
+            "fontFamily": "STZhongsong",
+            "fontSize": 39,
+            "color": "#9E3826",
+            "bold": false,
+            "align": [
+              "center",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "竖线",
+          "elementType": "shape",
+          "bounds": [
+            136,
+            377,
+            0.8,
+            75
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#ABBAAF"
+          }
+        },
+        {
+          "elementId": "主标题",
+          "elementType": "text",
+          "bounds": [
+            164,
+            375,
+            344,
+            75
+          ],
+          "content": {
+            "text": "靠近，看釉面",
+            "fontFamily": "STZhongsong",
+            "fontSize": 34,
+            "color": "#183C34",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "观看提示",
+          "elementType": "text",
+          "bounds": [
+            526,
+            365,
+            405,
+            93
+          ],
+          "content": {
+            "text": "从口沿向下看，哪一处颜色最深？\n换一个角度，那道亮光还在吗？",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 17,
+            "color": "#455E54",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.42,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "图注",
+          "elementType": "text",
+          "bounds": [
+            58,
+            478,
+            430,
+            28
+          ],
+          "content": {
+            "text": "展签样稿    /    釉面局部放大示意",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 12,
+            "color": "#455E54",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "页号",
+          "elementType": "text",
+          "bounds": [
+            810,
+            476,
+            90,
+            32
+          ],
+          "content": {
+            "text": "03 / 06",
+            "fontFamily": "Times New Roman",
+            "fontSize": 14,
+            "color": "#455E54",
+            "bold": false,
+            "align": [
+              "right",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        }
+      ],
+      "notes": "这一处展示放大后的釉面和对应实物。让观众先看细纹、明暗与边沿，再看展签上的提问。图像用于提示观看方式，不能据此认定某种窑口或年代。"
+    },
+    {
+      "id": 4,
+      "layout": "gesture",
+      "pageType": "gesture",
+      "background": {
+        "type": "solid",
+        "color": "#F6F3EA"
+      },
+      "elements": [
+        {
+          "elementId": "浸釉动作",
+          "elementType": "image",
+          "bounds": [
+            0,
+            0,
+            429,
+            540
+          ],
+          "src": "media/kiln.jpg",
+          "fit": {
+            "mode": "cover"
+          },
+          "raster_reason": "内置 ImageGen 生成的独立概念图，非现场记录。"
+        },
+        {
+          "elementId": "栏目",
+          "elementType": "text",
+          "bounds": [
+            494,
+            39,
+            358,
+            34
+          ],
+          "content": {
+            "text": "叁    /    工作室",
+            "fontFamily": "STZhongsong",
+            "fontSize": 14,
+            "color": "#9E3826",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "主标题",
+          "elementType": "text",
+          "bounds": [
+            490,
+            110,
+            426,
+            74
+          ],
+          "content": {
+            "text": "手指松开以前",
+            "fontFamily": "STZhongsong",
+            "fontSize": 39,
+            "color": "#183C34",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "引言",
+          "elementType": "text",
+          "bounds": [
+            495,
+            209,
+            411,
+            92
+          ],
+          "content": {
+            "text": "端起一只碗的时候，\n你会把手指放在哪里？",
+            "fontFamily": "STZhongsong",
+            "fontSize": 23,
+            "color": "#183C34",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.38,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "说明",
+          "elementType": "text",
+          "bounds": [
+            495,
+            327,
+            402,
+            106
+          ],
+          "content": {
+            "text": "把浸釉动作和器足细节放在一起。\n请观众找出釉层结束的地方，想一想\n制作时这只碗怎样被拿起。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 16.5,
+            "color": "#455E54",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.32,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "图注",
+          "elementType": "text",
+          "bounds": [
+            496,
+            476,
+            238,
+            32
+          ],
+          "content": {
+            "text": "制作动作示意",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 12.5,
+            "color": "#455E54",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "页号",
+          "elementType": "text",
+          "bounds": [
+            810,
+            476,
+            90,
+            32
+          ],
+          "content": {
+            "text": "04 / 06",
+            "fontFamily": "Times New Roman",
+            "fontSize": 14,
+            "color": "#455E54",
+            "bold": false,
+            "align": [
+              "right",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        }
+      ],
+      "notes": "工作室图像和实物在这一段配对。观众可以先猜测工匠的手要抓在什么地方，再从器物上找证据。练习用的样片与借展作品分开，并明确标识。"
+    },
+    {
+      "id": 5,
+      "layout": "space",
+      "pageType": "space",
+      "background": {
+        "type": "solid",
+        "color": "#183C34"
+      },
+      "elements": [
+        {
+          "elementId": "空间预想",
+          "elementType": "image",
+          "bounds": [
+            0,
+            0,
+            960,
+            378
+          ],
+          "src": "media/gallery.jpg",
+          "fit": {
+            "mode": "cover"
+          },
+          "raster_reason": "内置 ImageGen 生成的独立概念图，非现场记录。"
+        },
+        {
+          "elementId": "主标题",
+          "elementType": "text",
+          "bounds": [
+            53,
+            402,
+            495,
+            64
+          ],
+          "content": {
+            "text": "让视线在展台之间停一停",
+            "fontFamily": "STZhongsong",
+            "fontSize": 29,
+            "color": "#FFFEF7",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "动线",
+          "elementType": "text",
+          "bounds": [
+            563,
+            396,
+            361,
+            77
+          ],
+          "content": {
+            "text": "入口看器形，转角看细节。\n绕到隔墙后，看一双手怎样上釉。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 16,
+            "color": "#D5E2D7",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.36,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "图注",
+          "elementType": "text",
+          "bounds": [
+            56,
+            478,
+            441,
+            30
+          ],
+          "content": {
+            "text": "展厅氛围示意    /    展具与灯位待现场确认",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 12,
+            "color": "#D5E2D7",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "页号",
+          "elementType": "text",
+          "bounds": [
+            810,
+            476,
+            90,
+            32
+          ],
+          "content": {
+            "text": "05 / 06",
+            "fontFamily": "Times New Roman",
+            "fontSize": 14,
+            "color": "#D5E2D7",
+            "bold": false,
+            "align": [
+              "right",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        }
+      ],
+      "notes": "空间示意只表现观看关系。入口可以同时看见几件器物的外形。走近后，低矮的隔墙引向细节与工作室影像。尺寸、展柜和实际照明方案待场地勘测及出借方确认。"
+    },
+    {
+      "id": 6,
+      "layout": "invitation",
+      "pageType": "invitation",
+      "background": {
+        "type": "solid",
+        "color": "#F6F3EA"
+      },
+      "elements": [
+        {
+          "elementId": "栏目",
+          "elementType": "text",
+          "bounds": [
+            59,
+            39,
+            358,
+            34
+          ],
+          "content": {
+            "text": "尾声    /    公共活动",
+            "fontFamily": "STZhongsong",
+            "fontSize": 14,
+            "color": "#9E3826",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "主标题",
+          "elementType": "text",
+          "bounds": [
+            54,
+            100,
+            857,
+            99
+          ],
+          "content": {
+            "text": "给这抹青，起个名字。",
+            "fontFamily": "STZhongsong",
+            "fontSize": 49,
+            "color": "#183C34",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "引言",
+          "elementType": "text",
+          "bounds": [
+            59,
+            225,
+            849,
+            54
+          ],
+          "content": {
+            "text": "请观众写一张自己的展签，留下一个颜色名和一处看见的细节。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 19,
+            "color": "#455E54",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "色样0",
+          "elementType": "shape",
+          "bounds": [
+            59,
+            299,
+            140,
+            24
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#DDE4D7"
+          }
+        },
+        {
+          "elementId": "色样1",
+          "elementType": "shape",
+          "bounds": [
+            199,
+            299,
+            140,
+            24
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#BFD3C4"
+          }
+        },
+        {
+          "elementId": "色样2",
+          "elementType": "shape",
+          "bounds": [
+            339,
+            299,
+            140,
+            24
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#99BBB1"
+          }
+        },
+        {
+          "elementId": "色样3",
+          "elementType": "shape",
+          "bounds": [
+            479,
+            299,
+            140,
+            24
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#638F84"
+          }
+        },
+        {
+          "elementId": "色样4",
+          "elementType": "shape",
+          "bounds": [
+            619,
+            299,
+            140,
+            24
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#335F59"
+          }
+        },
+        {
+          "elementId": "色样5",
+          "elementType": "shape",
+          "bounds": [
+            759,
+            299,
+            140,
+            24
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#183C34"
+          }
+        },
+        {
+          "elementId": "安排0",
+          "elementType": "text",
+          "bounds": [
+            59,
+            351,
+            194,
+            30
+          ],
+          "content": {
+            "text": "申请档期",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 14,
+            "color": "#9E3826",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "详情0",
+          "elementType": "text",
+          "bounds": [
+            59,
+            389,
+            260,
+            52
+          ],
+          "content": {
+            "text": "连续两个周末",
+            "fontFamily": "STZhongsong",
+            "fontSize": 21,
+            "color": "#183C34",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "安排1",
+          "elementType": "text",
+          "bounds": [
+            348,
+            351,
+            194,
+            30
+          ],
+          "content": {
+            "text": "每日导览",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 14,
+            "color": "#9E3826",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "详情1",
+          "elementType": "text",
+          "bounds": [
+            348,
+            389,
+            333,
+            52
+          ],
+          "content": {
+            "text": "下午两点，十五分钟",
+            "fontFamily": "STZhongsong",
+            "fontSize": 21,
+            "color": "#183C34",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "安排2",
+          "elementType": "text",
+          "bounds": [
+            690,
+            351,
+            194,
+            30
+          ],
+          "content": {
+            "text": "预约名额",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 14,
+            "color": "#9E3826",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "详情2",
+          "elementType": "text",
+          "bounds": [
+            690,
+            389,
+            244,
+            52
+          ],
+          "content": {
+            "text": "每场十二人",
+            "fontFamily": "STZhongsong",
+            "fontSize": 21,
+            "color": "#183C34",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "说明",
+          "elementType": "text",
+          "bounds": [
+            59,
+            476,
+            683,
+            32
+          ],
+          "content": {
+            "text": "拟借一间展厅，开放四天    /    作品清单与借展条件待确认",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 12.5,
+            "color": "#455E54",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "页号",
+          "elementType": "text",
+          "bounds": [
+            810,
+            476,
+            90,
+            32
+          ],
+          "content": {
+            "text": "06 / 06",
+            "fontFamily": "Times New Roman",
+            "fontSize": 14,
+            "color": "#455E54",
+            "bold": false,
+            "align": [
+              "right",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        }
+      ],
+      "notes": "申请使用一间展厅两个周末，共开放四天。每天下午有一场十五分钟的导览，每场预约十二人。最后收集观众自己的展签，看看大家会用哪些细节描述一件作品。"
+    }
+  ]
+}

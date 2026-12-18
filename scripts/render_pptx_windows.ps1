@@ -49,7 +49,7 @@ try {
     $lines=$obj.TextFrame.TextRange.Lines().Count
     $tail=0
     if($lines -gt 1){$tail=$obj.TextFrame.TextRange.Lines($lines,1).Text.Trim().Length}
-    $metric=@{shape=$target.name;bounds=@($obj.Left,$obj.Top,$obj.Width,$obj.Height);text_width=$range.BoundWidth;text_height=$range.BoundHeight;lines=$lines;last_line_chars=$tail}
+    $metric=@{shape=$target.name;bounds=@($obj.Left,$obj.Top,$obj.Width,$obj.Height);text_left=$range.BoundLeft;text_top=$range.BoundTop;text_width=$range.BoundWidth;text_height=$range.BoundHeight;lines=$lines;last_line_chars=$tail}
     $metrics+=$metric
     if($range.BoundHeight -gt $obj.Height+2 -or $range.BoundWidth -gt $obj.Width+2){
      $taskOverflow+=$metric

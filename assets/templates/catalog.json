@@ -75,5 +75,82 @@
     "motion": "问答分步出现，照片保持稳定",
     "guide": "fieldwork-scrapbook.md",
     "preview": "references/preview.jpg"
+  },
+  {
+    "id": "night-skate",
+    "name": "入夜开滑 · 商场合作路演",
+    "tags": [
+      "入夜开滑",
+      "轮滑",
+      "运动品牌",
+      "品牌发布",
+      "商业路演",
+      "招商",
+      "快闪",
+      "商场",
+      "运动",
+      "赛事",
+      "活动策划",
+      "场地合作",
+      "社群",
+      "街头",
+      "夜场"
+    ],
+    "density": "中",
+    "motion": "首图静态，按时间顺序讲解场次与成本",
+    "guide": "night-skate.md",
+    "preview": "references/preview.jpg"
+  },
+  {
+    "id": "celadon-gallery",
+    "name": "青白之间 · 当代青瓷小展",
+    "tags": [
+      "青白之间",
+      "青瓷",
+      "陶瓷",
+      "策展",
+      "艺术展",
+      "展览",
+      "美术馆",
+      "博物馆",
+      "画册",
+      "文化展",
+      "工艺",
+      "器物",
+      "东方美学",
+      "非遗",
+      "陶艺",
+      "竖排"
+    ],
+    "density": "低",
+    "motion": "以翻页控制观看距离，展品与展签同时出现",
+    "guide": "celadon-gallery.md",
+    "preview": "references/preview.jpg"
+  },
+  {
+    "id": "retail-review",
+    "name": "拾间家居 · 季度经营复盘",
+    "tags": [
+      "拾间家居",
+      "电商",
+      "零售",
+      "退货",
+      "经营复盘",
+      "季度复盘",
+      "经营分析",
+      "经营会",
+      "数据复盘",
+      "业绩分析",
+      "数据分析",
+      "复盘",
+      "财务报表",
+      "业务分析",
+      "指标拆解",
+      "运营分析"
+    ],
+    "density": "中高",
+    "motion": "图表与分母同时呈现，行动项静态显示",
+    "guide": "retail-review.md",
+    "preview": "references/preview.jpg"
   }
 ]

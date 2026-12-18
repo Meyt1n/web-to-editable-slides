@@ -14,6 +14,7 @@ ROOT = Path(__file__).resolve().parents[1] / 'assets/templates'
 
 def catalog(query=''):
     results = []
+    query = query.strip().casefold()
     for entry in json.loads((ROOT/'catalog.json').read_text('utf8')):
         folder = inside(ROOT, entry['id'])
         template = load_template(folder/'template.json')
@@ -21,10 +22,16 @@ def catalog(query=''):
             raise ValueError('Template id mismatch')
         preview = inside(folder, entry['preview'])
         tags = [entry['id'], entry['name'], *entry['tags']]
-        matches = [tag for tag in tags if tag.casefold() in query.casefold()]
+        matches = [tag for tag in tags if tag.casefold() in query]
+        if query and not matches:
+            continue
         results.append(dict(entry, version=template['version'], layouts=list(template['layouts']),
                             matches=matches, preview=str(preview), template=str(folder/'template.json')))
-    return sorted(results, key=lambda r: sum(len(t) for t in r['matches']), reverse=True)
+    # An explicitly named template takes precedence over broad topical tags.
+    def rank(row):
+        explicit = row['id'].casefold() in query or row['name'].casefold() in query
+        return explicit,sum(len(t) for t in row['matches'])
+    return sorted(results,key=rank,reverse=True)
 
 
 def customize(scene, plan, root, base):
@@ -58,7 +65,7 @@ def customize(scene, plan, root, base):
             objects[key]['dataSource'] = chart['dataSource']
         for index, (key, spec) in enumerate(item.get('images', {}).items(), 1):
             slot = objects[key]
-            if not (slot.get('picturePlaceholder') or slot['elementType']=='image') or set(spec)-{'file','fit'}:
+            if not (slot.get('picturePlaceholder') or slot['elementType']=='image') or set(spec)-{'file','fit','anchor'}:
                 raise ValueError(f'{key}: select an image or photo placeholder with file and optional fit')
             source = inside(base, spec['file'])
             if source.suffix.lower() not in ('.png','.jpg','.jpeg'):
@@ -69,7 +76,12 @@ def customize(scene, plan, root, base):
             (root/'media').mkdir(exist_ok=True)
             shutil.copy2(source, root/dest)
             replacement = {k:slot[k] for k in ['elementId','bounds','rotation'] if k in slot}
-            replacement.update(elementType='image',src=dest,fit={'mode':spec.get('fit',slot.get('fit',{}).get('mode','contain'))},
+            fit = {'mode':spec.get('fit',slot.get('fit',{}).get('mode','contain'))}
+            if 'anchor' in spec:
+                fit['anchor'] = spec['anchor']
+            elif fit['mode']=='cover' and 'anchor' in slot.get('fit',{}):
+                fit['anchor'] = slot['fit']['anchor']
+            replacement.update(elementType='image',src=dest,fit=fit,
                                raster_reason='用户选定的原始图像，可独立替换')
             slot.clear()
             slot.update(replacement)

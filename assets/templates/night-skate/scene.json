@@ -1,0 +1,1937 @@
+{
+  "version": 1,
+  "title": "入夜开滑 · 商场合作路演",
+  "size": [
+    960,
+    540
+  ],
+  "template_file": "template/template.json",
+  "pages": [
+    {
+      "id": 1,
+      "layout": "poster",
+      "pageType": "poster",
+      "background": {
+        "type": "solid",
+        "color": "#071333"
+      },
+      "elements": [
+        {
+          "elementId": "夜滑主视觉",
+          "elementType": "image",
+          "bounds": [
+            0,
+            0,
+            960,
+            540
+          ],
+          "src": "media/motion.jpg",
+          "fit": {
+            "mode": "cover"
+          },
+          "raster_reason": "内置 ImageGen 生成的独立概念图，非现场记录。"
+        },
+        {
+          "elementId": "斜纹0",
+          "elementType": "shape",
+          "bounds": [
+            45,
+            42,
+            17,
+            23
+          ],
+          "shapeName": "custom",
+          "fill": {
+            "type": "solid",
+            "color": "#E4FE38"
+          },
+          "path": "M 47 0 L 100 0 L 53 100 L 0 100 Z",
+          "viewBox": [
+            100,
+            100
+          ]
+        },
+        {
+          "elementId": "斜纹1",
+          "elementType": "shape",
+          "bounds": [
+            60,
+            42,
+            17,
+            23
+          ],
+          "shapeName": "custom",
+          "fill": {
+            "type": "solid",
+            "color": "#E4FE38"
+          },
+          "path": "M 47 0 L 100 0 L 53 100 L 0 100 Z",
+          "viewBox": [
+            100,
+            100
+          ]
+        },
+        {
+          "elementId": "斜纹2",
+          "elementType": "shape",
+          "bounds": [
+            75,
+            42,
+            17,
+            23
+          ],
+          "shapeName": "custom",
+          "fill": {
+            "type": "solid",
+            "color": "#E4FE38"
+          },
+          "path": "M 47 0 L 100 0 L 53 100 L 0 100 Z",
+          "viewBox": [
+            100,
+            100
+          ]
+        },
+        {
+          "elementId": "提案方",
+          "elementType": "text",
+          "bounds": [
+            108,
+            32,
+            400,
+            41
+          ],
+          "content": {
+            "text": "夜线轮滑社    /    商场合作提案",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 15,
+            "color": "#FFFFFF",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "主标题",
+          "elementType": "text",
+          "bounds": [
+            36,
+            94,
+            321,
+            263
+          ],
+          "content": {
+            "text": "入夜\n开滑",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 107,
+            "color": "#E4FE38",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 0.98,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "副标题",
+          "elementType": "text",
+          "bounds": [
+            44,
+            373,
+            438,
+            85
+          ],
+          "content": {
+            "text": "把周五晚上的广场，\n变成新手的第一座滑场。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 24,
+            "color": "#FFFFFF",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.23,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "说明",
+          "elementType": "text",
+          "bounds": [
+            46,
+            483,
+            395,
+            32
+          ],
+          "content": {
+            "text": "虚构路演    /    场景为概念图",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 13,
+            "color": "#FFFFFF",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        }
+      ],
+      "notes": "我们提议把商场的周五晚上变成一堂新手轮滑课。先借两个晚上的场地，验证有人愿意付费、商户愿意配合，再决定要不要做常态场。"
+    },
+    {
+      "id": 2,
+      "layout": "offer",
+      "pageType": "offer",
+      "background": {
+        "type": "solid",
+        "color": "#1536D2"
+      },
+      "elements": [
+        {
+          "elementId": "双排鞋",
+          "elementType": "image",
+          "bounds": [
+            523,
+            0,
+            437,
+            540
+          ],
+          "src": "media/wheels.jpg",
+          "fit": {
+            "mode": "cover"
+          },
+          "raster_reason": "内置 ImageGen 生成的独立概念图，非现场记录。"
+        },
+        {
+          "elementId": "斜纹0",
+          "elementType": "shape",
+          "bounds": [
+            43,
+            36,
+            17,
+            23
+          ],
+          "shapeName": "custom",
+          "fill": {
+            "type": "solid",
+            "color": "#E4FE38"
+          },
+          "path": "M 47 0 L 100 0 L 53 100 L 0 100 Z",
+          "viewBox": [
+            100,
+            100
+          ]
+        },
+        {
+          "elementId": "斜纹1",
+          "elementType": "shape",
+          "bounds": [
+            58,
+            36,
+            17,
+            23
+          ],
+          "shapeName": "custom",
+          "fill": {
+            "type": "solid",
+            "color": "#E4FE38"
+          },
+          "path": "M 47 0 L 100 0 L 53 100 L 0 100 Z",
+          "viewBox": [
+            100,
+            100
+          ]
+        },
+        {
+          "elementId": "斜纹2",
+          "elementType": "shape",
+          "bounds": [
+            73,
+            36,
+            17,
+            23
+          ],
+          "shapeName": "custom",
+          "fill": {
+            "type": "solid",
+            "color": "#E4FE38"
+          },
+          "path": "M 47 0 L 100 0 L 53 100 L 0 100 Z",
+          "viewBox": [
+            100,
+            100
+          ]
+        },
+        {
+          "elementId": "栏目",
+          "elementType": "text",
+          "bounds": [
+            102,
+            26,
+            391,
+            42
+          ],
+          "content": {
+            "text": "第一次来，也能参加",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 16,
+            "color": "#FFFFFF",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "票价",
+          "elementType": "text",
+          "bounds": [
+            35,
+            72,
+            180,
+            175
+          ],
+          "content": {
+            "text": "89",
+            "fontFamily": "Impact",
+            "fontSize": 141,
+            "color": "#E4FE38",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "票价单位",
+          "elementType": "text",
+          "bounds": [
+            219,
+            160,
+            235,
+            64
+          ],
+          "content": {
+            "text": "元 / 人",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 25,
+            "color": "#E4FE38",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "主标题",
+          "elementType": "text",
+          "bounds": [
+            40,
+            257,
+            469,
+            59
+          ],
+          "content": {
+            "text": "装备和教练都算在票里",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 30,
+            "color": "#FFFFFF",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "权益",
+          "elementType": "text",
+          "bounds": [
+            43,
+            326,
+            465,
+            116
+          ],
+          "content": {
+            "text": "含双排轮滑鞋、护具和教练带练。\n每场限 40 名成年人，提前选鞋码。\n结束后凭腕带到合作商户领券。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 18,
+            "color": "#FFFFFF",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.34,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "说明",
+          "elementType": "text",
+          "bounds": [
+            43,
+            480,
+            408,
+            31
+          ],
+          "content": {
+            "text": "拟定票价    /    装备示意",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 13,
+            "color": "#C5D3FF",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        }
+      ],
+      "notes": "主要招募下班后愿意尝试轮滑的成年人。票价包含用具和带练。商场协助设置独立区域，参加者结束后可以凭腕带到合作商户核销权益。"
+    },
+    {
+      "id": 3,
+      "layout": "schedule",
+      "pageType": "schedule",
+      "background": {
+        "type": "solid",
+        "color": "#E4FE38"
+      },
+      "elements": [
+        {
+          "elementId": "斜纹0",
+          "elementType": "shape",
+          "bounds": [
+            41,
+            36,
+            17,
+            23
+          ],
+          "shapeName": "custom",
+          "fill": {
+            "type": "solid",
+            "color": "#1536D2"
+          },
+          "path": "M 47 0 L 100 0 L 53 100 L 0 100 Z",
+          "viewBox": [
+            100,
+            100
+          ]
+        },
+        {
+          "elementId": "斜纹1",
+          "elementType": "shape",
+          "bounds": [
+            56,
+            36,
+            17,
+            23
+          ],
+          "shapeName": "custom",
+          "fill": {
+            "type": "solid",
+            "color": "#1536D2"
+          },
+          "path": "M 47 0 L 100 0 L 53 100 L 0 100 Z",
+          "viewBox": [
+            100,
+            100
+          ]
+        },
+        {
+          "elementId": "斜纹2",
+          "elementType": "shape",
+          "bounds": [
+            71,
+            36,
+            17,
+            23
+          ],
+          "shapeName": "custom",
+          "fill": {
+            "type": "solid",
+            "color": "#1536D2"
+          },
+          "path": "M 47 0 L 100 0 L 53 100 L 0 100 Z",
+          "viewBox": [
+            100,
+            100
+          ]
+        },
+        {
+          "elementId": "栏目",
+          "elementType": "text",
+          "bounds": [
+            104,
+            27,
+            400,
+            39
+          ],
+          "content": {
+            "text": "一场体验怎样进行",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 15,
+            "color": "#071333",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "页号",
+          "elementType": "text",
+          "bounds": [
+            789,
+            26,
+            126,
+            40
+          ],
+          "content": {
+            "text": "03 / 06",
+            "fontFamily": "Impact",
+            "fontSize": 21,
+            "color": "#071333",
+            "bold": false,
+            "align": [
+              "right",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "时长",
+          "elementType": "text",
+          "bounds": [
+            33,
+            105,
+            276,
+            201
+          ],
+          "content": {
+            "text": "90",
+            "fontFamily": "Impact",
+            "fontSize": 168,
+            "color": "#1536D2",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "主标题",
+          "elementType": "text",
+          "bounds": [
+            41,
+            306,
+            352,
+            56
+          ],
+          "content": {
+            "text": "分钟的周五夜场",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 30,
+            "color": "#071333",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "时间段",
+          "elementType": "text",
+          "bounds": [
+            44,
+            380,
+            325,
+            55
+          ],
+          "content": {
+            "text": "19:00 — 20:30",
+            "fontFamily": "Arial",
+            "fontSize": 30,
+            "color": "#071333",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "时刻线0",
+          "elementType": "shape",
+          "bounds": [
+            410,
+            102,
+            505,
+            1.25
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#071333"
+          }
+        },
+        {
+          "elementId": "时刻0",
+          "elementType": "text",
+          "bounds": [
+            412,
+            114,
+            121,
+            56
+          ],
+          "content": {
+            "text": "19:00",
+            "fontFamily": "Impact",
+            "fontSize": 30,
+            "color": "#1536D2",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "环节0",
+          "elementType": "text",
+          "bounds": [
+            551,
+            111,
+            330,
+            35
+          ],
+          "content": {
+            "text": "签到换鞋",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 20,
+            "color": "#071333",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "安排0",
+          "elementType": "text",
+          "bounds": [
+            551,
+            146,
+            356,
+            33
+          ],
+          "content": {
+            "text": "按预留尺码领鞋与护具",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 15.5,
+            "color": "#071333",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "时刻线1",
+          "elementType": "shape",
+          "bounds": [
+            410,
+            193,
+            505,
+            1.25
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#071333"
+          }
+        },
+        {
+          "elementId": "时刻1",
+          "elementType": "text",
+          "bounds": [
+            412,
+            205,
+            121,
+            56
+          ],
+          "content": {
+            "text": "19:15",
+            "fontFamily": "Impact",
+            "fontSize": 30,
+            "color": "#1536D2",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "环节1",
+          "elementType": "text",
+          "bounds": [
+            551,
+            202,
+            330,
+            35
+          ],
+          "content": {
+            "text": "教练带练",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 20,
+            "color": "#071333",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "安排1",
+          "elementType": "text",
+          "bounds": [
+            551,
+            237,
+            356,
+            33
+          ],
+          "content": {
+            "text": "分组练习起步与停下",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 15.5,
+            "color": "#071333",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "时刻线2",
+          "elementType": "shape",
+          "bounds": [
+            410,
+            284,
+            505,
+            1.25
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#071333"
+          }
+        },
+        {
+          "elementId": "时刻2",
+          "elementType": "text",
+          "bounds": [
+            412,
+            296,
+            121,
+            56
+          ],
+          "content": {
+            "text": "19:45",
+            "fontFamily": "Impact",
+            "fontSize": 30,
+            "color": "#1536D2",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "环节2",
+          "elementType": "text",
+          "bounds": [
+            551,
+            293,
+            330,
+            35
+          ],
+          "content": {
+            "text": "绕桩体验",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 20,
+            "color": "#071333",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "安排2",
+          "elementType": "text",
+          "bounds": [
+            551,
+            328,
+            356,
+            33
+          ],
+          "content": {
+            "text": "按熟练程度分区轮换",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 15.5,
+            "color": "#071333",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "时刻线3",
+          "elementType": "shape",
+          "bounds": [
+            410,
+            375,
+            505,
+            1.25
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#071333"
+          }
+        },
+        {
+          "elementId": "时刻3",
+          "elementType": "text",
+          "bounds": [
+            412,
+            387,
+            121,
+            56
+          ],
+          "content": {
+            "text": "20:15",
+            "fontFamily": "Impact",
+            "fontSize": 30,
+            "color": "#1536D2",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "环节3",
+          "elementType": "text",
+          "bounds": [
+            551,
+            384,
+            330,
+            35
+          ],
+          "content": {
+            "text": "还鞋离场",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 20,
+            "color": "#071333",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "安排3",
+          "elementType": "text",
+          "bounds": [
+            551,
+            419,
+            356,
+            33
+          ],
+          "content": {
+            "text": "分批归还装备、领取商户券",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 15.5,
+            "color": "#071333",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "图注",
+          "elementType": "text",
+          "bounds": [
+            42,
+            482,
+            870,
+            33
+          ],
+          "content": {
+            "text": "拟定流程    /    两个周五各办一场，使用同一套流程。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 13,
+            "color": "#071333",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        }
+      ],
+      "notes": "我们把新手第一次来最陌生的几个环节分开。工作人员先处理尺码和签到，教练带练后再分组活动，尾段分批还鞋，避免入口和退场挤在一起。"
+    },
+    {
+      "id": 4,
+      "layout": "economics",
+      "pageType": "economics",
+      "background": {
+        "type": "solid",
+        "color": "#FBFAF2"
+      },
+      "elements": [
+        {
+          "elementId": "斜纹0",
+          "elementType": "shape",
+          "bounds": [
+            41,
+            36,
+            17,
+            23
+          ],
+          "shapeName": "custom",
+          "fill": {
+            "type": "solid",
+            "color": "#1536D2"
+          },
+          "path": "M 47 0 L 100 0 L 53 100 L 0 100 Z",
+          "viewBox": [
+            100,
+            100
+          ]
+        },
+        {
+          "elementId": "斜纹1",
+          "elementType": "shape",
+          "bounds": [
+            56,
+            36,
+            17,
+            23
+          ],
+          "shapeName": "custom",
+          "fill": {
+            "type": "solid",
+            "color": "#1536D2"
+          },
+          "path": "M 47 0 L 100 0 L 53 100 L 0 100 Z",
+          "viewBox": [
+            100,
+            100
+          ]
+        },
+        {
+          "elementId": "斜纹2",
+          "elementType": "shape",
+          "bounds": [
+            71,
+            36,
+            17,
+            23
+          ],
+          "shapeName": "custom",
+          "fill": {
+            "type": "solid",
+            "color": "#1536D2"
+          },
+          "path": "M 47 0 L 100 0 L 53 100 L 0 100 Z",
+          "viewBox": [
+            100,
+            100
+          ]
+        },
+        {
+          "elementId": "栏目",
+          "elementType": "text",
+          "bounds": [
+            104,
+            27,
+            400,
+            39
+          ],
+          "content": {
+            "text": "单场收支测算",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 15,
+            "color": "#071333",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "页号",
+          "elementType": "text",
+          "bounds": [
+            789,
+            26,
+            126,
+            40
+          ],
+          "content": {
+            "text": "04 / 06",
+            "fontFamily": "Impact",
+            "fontSize": 21,
+            "color": "#071333",
+            "bold": false,
+            "align": [
+              "right",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "主标题",
+          "elementType": "text",
+          "bounds": [
+            40,
+            76,
+            883,
+            64
+          ],
+          "content": {
+            "text": "免场租时，30 人刚好保本",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 37,
+            "color": "#071333",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "公式",
+          "elementType": "text",
+          "bounds": [
+            42,
+            158,
+            510,
+            39
+          ],
+          "content": {
+            "text": "每张票可分摊 70 元固定开支",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 19,
+            "color": "#1536D2",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "成本拆解",
+          "elementType": "text",
+          "bounds": [
+            42,
+            208,
+            553,
+            75
+          ],
+          "content": {
+            "text": "票价 89 元，扣除每人 19 元的装备清洁与耗材。\n教练、现场执行和布置每场共 2,100 元。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 16.5,
+            "color": "#384465",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.32,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "人数0",
+          "elementType": "text",
+          "bounds": [
+            42,
+            306,
+            90,
+            36
+          ],
+          "content": {
+            "text": "24 人",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 16,
+            "color": "#071333",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "轨道0",
+          "elementType": "shape",
+          "bounds": [
+            140,
+            315,
+            260,
+            17
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#C5D3FF"
+          }
+        },
+        {
+          "elementId": "出席0",
+          "elementType": "shape",
+          "bounds": [
+            140,
+            315,
+            156.0,
+            17
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#1536D2"
+          }
+        },
+        {
+          "elementId": "结余0",
+          "elementType": "text",
+          "bounds": [
+            412,
+            306,
+            120,
+            36
+          ],
+          "content": {
+            "text": "−420 元",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 16,
+            "color": "#071333",
+            "bold": true,
+            "align": [
+              "right",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "人数1",
+          "elementType": "text",
+          "bounds": [
+            42,
+            354,
+            90,
+            36
+          ],
+          "content": {
+            "text": "30 人",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 16,
+            "color": "#071333",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "轨道1",
+          "elementType": "shape",
+          "bounds": [
+            140,
+            363,
+            260,
+            17
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#C5D3FF"
+          }
+        },
+        {
+          "elementId": "出席1",
+          "elementType": "shape",
+          "bounds": [
+            140,
+            363,
+            195.0,
+            17
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#1536D2"
+          }
+        },
+        {
+          "elementId": "结余1",
+          "elementType": "text",
+          "bounds": [
+            412,
+            354,
+            120,
+            36
+          ],
+          "content": {
+            "text": "0 元",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 16,
+            "color": "#071333",
+            "bold": true,
+            "align": [
+              "right",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "人数2",
+          "elementType": "text",
+          "bounds": [
+            42,
+            402,
+            90,
+            36
+          ],
+          "content": {
+            "text": "36 人",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 16,
+            "color": "#071333",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "轨道2",
+          "elementType": "shape",
+          "bounds": [
+            140,
+            411,
+            260,
+            17
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#C5D3FF"
+          }
+        },
+        {
+          "elementId": "出席2",
+          "elementType": "shape",
+          "bounds": [
+            140,
+            411,
+            234.0,
+            17
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#1536D2"
+          }
+        },
+        {
+          "elementId": "结余2",
+          "elementType": "text",
+          "bounds": [
+            412,
+            402,
+            120,
+            36
+          ],
+          "content": {
+            "text": "+420 元",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 16,
+            "color": "#071333",
+            "bold": true,
+            "align": [
+              "right",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "票面",
+          "elementType": "shape",
+          "bounds": [
+            574,
+            161,
+            343,
+            283
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#1536D2"
+          }
+        },
+        {
+          "elementId": "保本标签",
+          "elementType": "text",
+          "bounds": [
+            598,
+            180,
+            282,
+            38
+          ],
+          "content": {
+            "text": "保本上座率",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 19,
+            "color": "#FFFFFF",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "上座率",
+          "elementType": "text",
+          "bounds": [
+            595,
+            218,
+            300,
+            127
+          ],
+          "content": {
+            "text": "75%",
+            "fontFamily": "Impact",
+            "fontSize": 101,
+            "color": "#E4FE38",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "容量",
+          "elementType": "text",
+          "bounds": [
+            601,
+            364,
+            275,
+            45
+          ],
+          "content": {
+            "text": "30 人 / 40 个名额",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 19,
+            "color": "#FFFFFF",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "图注",
+          "elementType": "text",
+          "bounds": [
+            42,
+            482,
+            870,
+            33
+          ],
+          "content": {
+            "text": "模拟测算    /    蓝条为报名人数占容量的比例，右侧为单场收支差额。未计税费和总部开销。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 13,
+            "color": "#384465",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        }
+      ],
+      "notes": "假设商场不收费，单人票款扣除十九元可变成本，还剩七十元。每场固定开支两千一百元，三十人刚好覆盖。按每场三十六人计算，余额四百二十元，尚未计税和总部费用。"
+    },
+    {
+      "id": 5,
+      "layout": "roles",
+      "pageType": "roles",
+      "background": {
+        "type": "solid",
+        "color": "#071333"
+      },
+      "elements": [
+        {
+          "elementId": "社群体验",
+          "elementType": "image",
+          "bounds": [
+            0,
+            0,
+            960,
+            370
+          ],
+          "src": "media/gather.jpg",
+          "fit": {
+            "mode": "cover",
+            "anchor": [
+              0.5,
+              0.43
+            ]
+          },
+          "raster_reason": "内置 ImageGen 生成的独立概念图，非现场记录。"
+        },
+        {
+          "elementId": "主标题",
+          "elementType": "text",
+          "bounds": [
+            41,
+            379,
+            877,
+            48
+          ],
+          "content": {
+            "text": "商场给场地，社群带人来",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 27,
+            "color": "#E4FE38",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "角色0",
+          "elementType": "text",
+          "bounds": [
+            43,
+            431,
+            423,
+            26
+          ],
+          "content": {
+            "text": "商场",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 15,
+            "color": "#C5D3FF",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "职责0",
+          "elementType": "text",
+          "bounds": [
+            43,
+            458,
+            418,
+            31
+          ],
+          "content": {
+            "text": "划定独立区域，协调商户券与场内宣传。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 16,
+            "color": "#FFFFFF",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "角色1",
+          "elementType": "text",
+          "bounds": [
+            502,
+            431,
+            423,
+            26
+          ],
+          "content": {
+            "text": "社群",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 15,
+            "color": "#C5D3FF",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "职责1",
+          "elementType": "text",
+          "bounds": [
+            502,
+            458,
+            418,
+            31
+          ],
+          "content": {
+            "text": "负责招募、装备、教练和现场秩序。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 16,
+            "color": "#FFFFFF",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "图注",
+          "elementType": "text",
+          "bounds": [
+            43,
+            499,
+            874,
+            26
+          ],
+          "content": {
+            "text": "场景示意    /    档期以物业确认场地条件和天气预案为准。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 12,
+            "color": "#C5D3FF",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        }
+      ],
+      "notes": "场地确认前先和物业确定可用区域、进出路线与天气预案。商场提供场地和商户资源，社群组织教练、设备和报名。现场条件不合适就暂停活动。"
+    },
+    {
+      "id": 6,
+      "layout": "ask",
+      "pageType": "ask",
+      "background": {
+        "type": "solid",
+        "color": "#1536D2"
+      },
+      "elements": [
+        {
+          "elementId": "斜纹0",
+          "elementType": "shape",
+          "bounds": [
+            41,
+            36,
+            17,
+            23
+          ],
+          "shapeName": "custom",
+          "fill": {
+            "type": "solid",
+            "color": "#E4FE38"
+          },
+          "path": "M 47 0 L 100 0 L 53 100 L 0 100 Z",
+          "viewBox": [
+            100,
+            100
+          ]
+        },
+        {
+          "elementId": "斜纹1",
+          "elementType": "shape",
+          "bounds": [
+            56,
+            36,
+            17,
+            23
+          ],
+          "shapeName": "custom",
+          "fill": {
+            "type": "solid",
+            "color": "#E4FE38"
+          },
+          "path": "M 47 0 L 100 0 L 53 100 L 0 100 Z",
+          "viewBox": [
+            100,
+            100
+          ]
+        },
+        {
+          "elementId": "斜纹2",
+          "elementType": "shape",
+          "bounds": [
+            71,
+            36,
+            17,
+            23
+          ],
+          "shapeName": "custom",
+          "fill": {
+            "type": "solid",
+            "color": "#E4FE38"
+          },
+          "path": "M 47 0 L 100 0 L 53 100 L 0 100 Z",
+          "viewBox": [
+            100,
+            100
+          ]
+        },
+        {
+          "elementId": "栏目",
+          "elementType": "text",
+          "bounds": [
+            104,
+            27,
+            400,
+            39
+          ],
+          "content": {
+            "text": "合作申请",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 15,
+            "color": "#FFFFFF",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "页号",
+          "elementType": "text",
+          "bounds": [
+            789,
+            26,
+            126,
+            40
+          ],
+          "content": {
+            "text": "06 / 06",
+            "fontFamily": "Impact",
+            "fontSize": 21,
+            "color": "#FFFFFF",
+            "bold": false,
+            "align": [
+              "right",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "主标题",
+          "elementType": "text",
+          "bounds": [
+            38,
+            98,
+            890,
+            120
+          ],
+          "content": {
+            "text": "先试两个周五。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 82,
+            "color": "#E4FE38",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "请求",
+          "elementType": "text",
+          "bounds": [
+            45,
+            235,
+            845,
+            58
+          ],
+          "content": {
+            "text": "请预留两晚广场，指定一位商场对接人。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 29,
+            "color": "#FFFFFF",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "分界",
+          "elementType": "shape",
+          "bounds": [
+            44,
+            328,
+            870,
+            1.2
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#C5D3FF"
+          }
+        },
+        {
+          "elementId": "决策条件",
+          "elementType": "text",
+          "bounds": [
+            44,
+            351,
+            652,
+            85
+          ],
+          "content": {
+            "text": "两晚各有 30 人付费，且商户愿意续办，\n再讨论固定档期。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 21,
+            "color": "#FFFFFF",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.26,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "加速0",
+          "elementType": "shape",
+          "bounds": [
+            697,
+            354,
+            77,
+            83
+          ],
+          "shapeName": "custom",
+          "fill": {
+            "type": "solid",
+            "color": "#E4FE38"
+          },
+          "path": "M 0 0 L 43 0 L 100 50 L 43 100 L 0 100 L 57 50 Z",
+          "viewBox": [
+            100,
+            100
+          ]
+        },
+        {
+          "elementId": "加速1",
+          "elementType": "shape",
+          "bounds": [
+            757,
+            354,
+            77,
+            83
+          ],
+          "shapeName": "custom",
+          "fill": {
+            "type": "solid",
+            "color": "#E4FE38"
+          },
+          "path": "M 0 0 L 43 0 L 100 50 L 43 100 L 0 100 L 57 50 Z",
+          "viewBox": [
+            100,
+            100
+          ]
+        },
+        {
+          "elementId": "加速2",
+          "elementType": "shape",
+          "bounds": [
+            817,
+            354,
+            77,
+            83
+          ],
+          "shapeName": "custom",
+          "fill": {
+            "type": "solid",
+            "color": "#E4FE38"
+          },
+          "path": "M 0 0 L 43 0 L 100 50 L 43 100 L 0 100 L 57 50 Z",
+          "viewBox": [
+            100,
+            100
+          ]
+        },
+        {
+          "elementId": "图注",
+          "elementType": "text",
+          "bounds": [
+            42,
+            482,
+            870,
+            33
+          ],
+          "content": {
+            "text": "夜线轮滑社    /    第二场结束后 7 天内提交付费、到场与商户券核销记录。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 13,
+            "color": "#C5D3FF",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        }
+      ],
+      "notes": "今天希望确认两个候选档期和一名对接人。每场登记实际付费人数、到场和商户券核销，结束后七天内复盘。两晚分别达到三十名付费参与者且商户愿意继续，才讨论常态排期。"
+    }
+  ]
+}

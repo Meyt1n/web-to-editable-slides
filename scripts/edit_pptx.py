@@ -19,6 +19,7 @@ from pptx.util import Pt
 from check_pptx import inspect
 from template_pack import inside
 from visual_check import sha, analyze
+from picture_fit import crop_cover, validate_fit
 
 
 def parse(data):
@@ -84,6 +85,10 @@ def replace_run(frame, old, new):
 
 
 def patch_picture(slide,s,op,base,changes,content_types):
+    fit = dict(mode=op.get('fit','contain'))
+    if 'anchor' in op:
+        fit['anchor'] = op['anchor']
+    validate_fit(fit)
     data = inside(base,op['file']).read_bytes()
     with Image.open(BytesIO(data)) as image:
         if image.format not in ('JPEG','PNG'):
@@ -116,10 +121,7 @@ def patch_picture(slide,s,op,base,changes,content_types):
     changes[rel] = slide.part.rels.xml
     s.crop_left = s.crop_right = s.crop_top = s.crop_bottom = 0
     if op.get('fit','contain') == 'cover':
-        if iw/ih > w/h:
-            s.crop_left = s.crop_right = (1-w*ih/(h*iw))/2
-        else:
-            s.crop_top = s.crop_bottom = (1-h*iw/(w*ih))/2
+        crop_cover(s,iw,ih,w,h,fit)
     elif op.get('fit','contain') == 'contain':
         scale = min(w/iw,h/ih)
         x,y = x+(w-iw*scale)/2,y+(h-ih*scale)/2
@@ -191,7 +193,7 @@ def patch_point(shape,op,changes,counts):
 
 
 FIELDS = {'text': {'old','value'}, 'cell': {'row','column','old','value'},
-          'picture': {'file','fit'}, 'bounds': {'bounds'},
+          'picture': {'file','fit','anchor'}, 'bounds': {'bounds'},
           'point': {'series','point','old','value'}, 'notes': {'old','value'}}
 
 

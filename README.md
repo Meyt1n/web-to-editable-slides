@@ -4,7 +4,7 @@
 
 [![CI](https://github.com/Meyt1n/web-to-editable-slides/actions/workflows/validate.yml/badge.svg)](https://github.com/Meyt1n/web-to-editable-slides/actions/workflows/validate.yml) · [MIT](LICENSE) · [开始使用](#开始使用) · [实际效果](#实际效果) · [开发与验证](#开发与验证)
 
-从[四套模板、30 种页型](references/template-library.md)中选页，按参考图还原，或从主题开始设计。默认交付 PPTX、源工程、预览和可编辑性报告。已有成稿可[只修改指定对象](references/local-edit.md)。
+从[七套模板、48 种页型](references/template-library.md)中选页，按参考图还原，或从主题开始设计。默认交付 PPTX、源工程、预览和可编辑性报告。已有成稿可[只修改指定对象](references/local-edit.md)。
 
 ![虚构立项答辩《潮尺》的 PowerPoint 实际导图，含封面、结构分解、五帧演算和现场试验计划](assets/templates/tide-field-notes/references/preview.jpg)
 
@@ -116,6 +116,18 @@ flowchart LR
 动画选型与公开源码研究见[动画设计](references/motion-design.md)，六页可运行样本见[动画小样](examples/motion-lab/README.md)。PowerPoint嵌字或另存后，自动流程会比较动画目标、效果、点击组和时序，避免文件能打开却丢失动画。
 
 ## 实际效果
+
+### 三种模拟委托的 PowerPoint 实际导图
+
+![运动路演、青瓷展和家居退货复盘分别采用运动摄影、器物展册与原生数据图表](assets/templates/preview-projects.jpg)
+
+| 模拟委托 | 视觉与编辑重点 | 六页实际预览 |
+|---|---|---|
+| [入夜开滑](references/night-skate.md) | 商场合作，票价、场次、分工与保本人数。宽图可调整裁切位置 | [运动路演](assets/templates/night-skate/references/preview.jpg) |
+| [青白之间](references/celadon-gallery.md) | 社区美术馆策展。中文原生竖排，器物、釉面、动作与空间交替 | [青瓷展册](assets/templates/celadon-gallery/references/preview.jpg) |
+| [拾间家居](references/retail-review.md) | 经营复盘，区分新增占比与总体占比。含原生折线、柱图、表格和俯视图 | [季度复盘](assets/templates/retail-review/references/preview.jpg) |
+
+以上委托和数据均为虚构。前两套的七张独立图片由内置 ImageGen 生成。[模板检索、生成和选页](references/template-library.md) · [实际导图检查](references/verification.md)
 
 ### 科研立项与工程结项
 

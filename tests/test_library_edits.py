@@ -38,12 +38,16 @@ class TestLibrary(unittest.TestCase):
 
     def test_search_and_previews(self):
         for query, template in [('项目结项答辩','engineering-defense'),('社会实践','fieldwork-scrapbook'),
-                                ('用启衡像素风','qiheng-pixel'), ('海洋项目申报','tide-field-notes')]:
+                                ('用启衡像素风','qiheng-pixel'), ('海洋项目申报','tide-field-notes'),
+                                ('运动品牌商业路演','night-skate'), ('美术馆展览','celadon-gallery'),
+                                ('家居电商经营复盘','retail-review')]:
             top = catalog(query)[0]
             self.assertEqual(top['id'],template)
             self.assertTrue(Path(top['preview']).is_file())
             self.assertTrue((ROOT/'references'/top['guide']).is_file())
-        self.assertEqual(sum(len(e['layouts']) for e in catalog()),30)
+        self.assertEqual(sum(len(e['layouts']) for e in catalog()),48)
+        self.assertEqual(catalog('无关检索词'),[])
+        self.assertEqual(catalog('night-skate 退货经营复盘')[0]['id'],'night-skate')
 
     def test_field_notes_reorder_and_replace_image(self):
         plan = self.root/'tide-plan.json'

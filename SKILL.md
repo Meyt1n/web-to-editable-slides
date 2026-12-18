@@ -26,8 +26,8 @@ description: "用 Codex 制作或局部修改可编辑 PowerPoint。适用于主
 
 ## 选模板、排内容
 
-- 先查 `scripts/template_library.py list --query "用途与风格"`。按用户指定风格优先选择[潮尺科研立项](references/tide-field-notes.md)、[科研工程答辩](references/research-engineering-defense.md)、[启衡灰紫像素](references/qiheng-pixel.md)或[旧纸访谈](references/fieldwork-scrapbook.md)。用选页计划时检查 `sample-review.json`，逐项处理样例文字、署名、图表、脚注、留空图片位与备注。保留有意义的通用栏名，移除和新项目无关的案例与数据。
-- 没有对应参考页或允许重排时读[视觉规则](references/design-system.md)和[版式库](references/layout-library.md)。用统一字体、配色、网格和组件，先实开最能体现风格的一页和数据最密的一页。对照一屏缩略图，连续三页若只是换字，保留必要的对照结构，其他页按证据改成过程演算、原图细节或数据对比。参考图存在时保留列数、图文比例、阅读顺序与留白。不要因换字体擅自重排。
+- 先查 `scripts/template_library.py list --query "用途与风格"`。搜索无命中则读[模板库](references/template-library.md)并判断是否定制。可选[运动品牌路演](references/night-skate.md)、[艺术策展](references/celadon-gallery.md)、[经营复盘](references/retail-review.md)、[潮尺科研立项](references/tide-field-notes.md)、[科研工程答辩](references/research-engineering-defense.md)、[启衡灰紫像素](references/qiheng-pixel.md)或[旧纸访谈](references/fieldwork-scrapbook.md)。用选页计划时检查 `sample-review.json`，逐项处理样例文字、署名、图表、脚注、留空图片位与备注。保留有意义的通用栏名，移除和新项目无关的案例与数据。
+- 没有对应参考页或允许重排时读[视觉规则](references/design-system.md)和[版式库](references/layout-library.md)。用统一字体、配色、网格和组件，先实开最能体现风格的一页和数据最密的一页。路演先看动作主体与合作请求，展览看材质和视线，复盘看指标、分母和决策。缺少真实图像时用原生图表、比例图或过程演算。对照一屏缩略图，连续三页若只是换字，保留必要的对照结构，其他页按证据改成过程演算、原图细节或数据对比。参考图存在时保留列数、图文比例、阅读顺序与留白。不要因换字体擅自重排。
 - 多组图片用 `inventory_images.py` 清点。需要交接或复杂设计时按[交接表](references/handoff-schema.md)与[设计计划](references/design-plan.md)绑定页码、素材、模板版本和事实状态。可运行 `review_design_plan.py --require-template` 验证设计计划。
 - 优先原生文字、表格、图表、箭头和流程。真实照片、截图、证书、原始数据直接沿用获准资料，保留可追溯的统计口径。区分实测、假设、模拟与后续工作。图位待用户补图时用原生图片占位框。
 - 需要原创装饰或与参考相似的插画时，先查看参考，再按当前会话 imagegen 说明自行生图、检查、必要时局部修正。不要替换已选整页参考、伪造实物证据或要求用户接手中间过程。脚本负责记录与导出，视觉判断由当前模型完成。
@@ -41,6 +41,6 @@ description: "用 Codex 制作或局部修改可编辑 PowerPoint。适用于主
 ## 验收与交付
 
 1. 运行 `scripts/check_pptx.py`，对照可编辑对象、表值、图表和独立位图。模板与参考重建用场景校验；直接局改按修改清单核对变更范围。
-2. 按[实际导图与质量检查](references/verification.md)渲染最终文件，运行 `visual_check.py`。审阅全部导图，重点核对警告页、标题字形、裁切和阅读顺序。只修有问题的页面，再渲染复查。局改前后用 `--baseline` 和 `--edit-report` 核对非目标页。检查图表、正文、讲者备注中的关联数字，超出授权的改动单独提示。只有结构检查时明确视觉验收待完成。
+2. 按[实际导图与质量检查](references/verification.md)渲染最终文件，运行 `visual_check.py`。审阅全部导图，重点核对警告页、标题字形、裁切和阅读顺序。只修有问题的页面，再渲染复查。局改前后用 `--baseline` 和 `--edit-report` 核对非目标页。遇到 `repeated_placement` 先看连续页是否需要平行对照。用 `low_local_contrast` 定位难读的文字。人物或器物被裁时先调 `fit.anchor` 或扩大图框。检查图表、正文、讲者备注中的关联数字，超出授权的改动单独提示。只有结构检查时明确视觉验收待完成。
 3. 使用 `auto_deck.py` 时先 `qa-skeleton`，逐页填写真实发现，再 `finish`。新版本另存时检查实际交付文件，不能借原稿通过。用户主动修改的数值要与用户最新资料核对。
 4. 新建稿交付 PPTX、预览、源工程和可编辑性说明，保留 PPTD 的 pages、media、字体与许可。局改交付另存文件、修改清单和必要预览。说明近似、图片边界、测试范围与未验证平台。
