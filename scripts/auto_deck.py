@@ -109,6 +109,89 @@ def record_reference(project,page_id,image):
     return record_image(project,page_id,image,tool='user_reference')
 
 
+def inputs(project):
+    """Only files that affect the selected design, with portable relative paths."""
+    scene = read(project/'scene.json')
+    review = read(project/'reference-review.json')
+    files = {'scene.json', 'brief.json', 'workflow.json', 'reference-review.json'}
+    template = inside(project, scene['template_file']).parent
+    files.update(p.relative_to(project.resolve()).as_posix() for p in template.rglob('*') if p.is_file())
+    files.add(scene['template_file'])
+    for page in scene['pages']:
+        files.add(page['reference'])
+        files.update(e['src'] for e in page['elements'] if e['elementType'] == 'image')
+        for region in review.get(str(page['id']), {}).get('regions', []):
+            asset = region.get('asset', {})
+            files.update(asset[k] for k in ('file', 'prompt_file') if k in asset)
+    # Older jobs stored local generation prompts alongside the illustrations.
+    if (project/'media/generation.json').is_file():
+        files.add('media/generation.json')
+        records = read(project/'media/generation.json')
+        if isinstance(records, list):
+            for record in records:
+                if isinstance(record, dict) and record.get('file') in files and record.get('prompt'):
+                    files.add(record['prompt'])
+    for page in read(project/'workflow.json')['pages']:
+        ref = page['reference']
+        if ref.get('tool') != 'user_reference':
+            files.add(page['prompt'])
+        files.update(item['file'] for item in ref.get('input_images', []))
+    return {name: digest(inside(project, name)) for name in sorted(files)}
+
+
+def artifacts_match(root, hashes):
+    try:
+        return bool(hashes) and all(digest(inside(root, name)) == value
+                                    for name, value in hashes.items())
+    except (OSError, ValueError, TypeError):
+        return False
+
+
+def resume(project):
+    ready = {'stage': 'ready_to_compile', 'tasks': [{'action': 'compile', 'scene': 'scene.json'}]}
+    local_file = project/'run-local.json'
+    receipt_file = project/'completion.json'
+    if not local_file.exists() and not receipt_file.exists():
+        return ready
+    try:
+        current = inputs(project)
+    except (OSError, ValueError, KeyError, TypeError) as exc:
+        return {'stage': 'source_incomplete', 'tasks': [{'action': 'restore_source', 'detail': str(exc)}]}
+    local = read(local_file) if local_file.exists() else {}
+    root = Path(local.get('build_dir', project))
+    if receipt_file.exists():
+        receipt = read(receipt_file)
+        if (receipt.get('inputs') == current and artifacts_match(root, current)
+                and artifacts_match(root, receipt.get('artifacts'))
+                and (root/'completion.json').is_file() and read(root/'completion.json') == receipt):
+            return {'stage': 'complete', 'receipt': receipt,
+                    'scope': 'Checked input and delivery hashes plus agent visual assertions'}
+        # A missing delivery must allow a fresh output without editing old receipts.
+        if local.get('completed') or not local:
+            return dict(ready, reason='Inputs or delivery changed, missing or unverifiable')
+    if (local.get('inputs') == current
+            and artifacts_match(root, current)
+            and artifacts_match(root, {local['pptx']: local['pptx_sha256']})):
+        return {'stage': 'rendering', 'tasks': [{'action': 'render_compare_and_finish',
+                                                 'build_dir': str(root)}]}
+    return ready
+
+
+def copy_sources(project, output, manifest, state):
+    # Include rejected variants when still available, so the history is portable.
+    extras = set()
+    for page in state['pages']:
+        for attempt in page.get('attempts', []):
+            extras.add(attempt['file'])
+            extras.update(i['file'] for i in attempt.get('input_images', []))
+    for name in sorted(set(manifest) | extras):
+        source, target = inside(project, name), inside(output, name)
+        if source.is_file() and not target.exists():
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(source, target)
+    shutil.copytree(project/'prompts', output/'prompts', dirs_exist_ok=True)
+
+
 def status(project):
     project=Path(project);state=read(project/'workflow.json');tasks=[];references={}
     for page in state['pages']:
@@ -118,7 +201,11 @@ def status(project):
         path=inside(project,ref['file'])
         inputs_valid=all(inside(project,item['file']).is_file() and digest(inside(project,item['file']))==item['sha256'] for item in ref.get('input_images',[]))
         generated=ref.get('tool')!='user_reference'
-        if not path.is_file() or digest(path)!=ref['sha256'] or generated and digest(inside(project,page['prompt']))!=ref['prompt_sha256'] or not inputs_valid:
+        if generated and not inside(project,page['prompt']).is_file():
+            tasks.append({'action':'restore_prompt','page':page['id'],'file':page['prompt']})
+            continue
+        prompt_changed = generated and digest(inside(project,page['prompt'])) != ref['prompt_sha256']
+        if not path.is_file() or digest(path)!=ref['sha256'] or prompt_changed or not inputs_valid:
             tasks.append({'action':'regenerate_changed_reference' if generated else 'restore_selected_reference','page':page['id']});continue
         references[page['id']]=ref
     if tasks:return {'stage':'generation','tasks':tasks}
@@ -133,17 +220,7 @@ def status(project):
             tasks.append({'action':'map_reference_regions','page':page_id,'file':ref['file']})
     if tasks:return {'stage':'visual_analysis','tasks':tasks}
     if not (project/'scene.json').is_file():return {'stage':'reconstruction','tasks':[{'action':'write_template_and_scene','file':'scene.json'}]}
-    if (project/'completion.json').is_file():
-        receipt=read(project/'completion.json')
-        if receipt.get('scene_sha256')==digest(project/'scene.json') and (state.get('design_mode')!='fidelity' or receipt.get('reference_review_sha256')==digest(project/'reference-review.json')):
-            return {'stage':'complete','receipt':receipt,'scope':'Agent visual-review assertions plus checked file hashes; no cross-player guarantee'}
-    local=read(project/'run-local.json') if (project/'run-local.json').is_file() else {}
-    if local.get('scene_sha256')==digest(project/'scene.json') and (state.get('design_mode')!='fidelity' or local.get('reference_review_sha256')==digest(project/'reference-review.json')):
-        path=Path(local['build_dir'])/local['pptx']
-        if path.is_file() and digest(path)==local.get('pptx_sha256'):
-            return {'stage':'rendering','tasks':[{'action':'render_compare_and_finish','build_dir':local['build_dir']}],
-                    'scope':'Local continuation pointer; excluded from public replay packages'}
-    return {'stage':'ready_to_compile','tasks':[{'action':'compile','scene':'scene.json'}]}
+    return resume(project)
 
 
 def compile_project(project,output):
@@ -160,14 +237,18 @@ def compile_project(project,output):
         from check_reference_layout import check
         layout=check(project/'scene.json')
         if not layout['ok']:raise ValueError('Reference layout mismatch: '+'; '.join(layout['errors']))
+    manifest = inputs(project)
     deck=build(project/'scene.json',Path(output))
     if state.get('design_mode')=='fidelity':
         layout=check(project/'scene.json',pptx=deck)
         write(Path(output)/'reference-layout-report.json',layout)
         if not layout['ok']:raise ValueError('Exported reference layout mismatch: '+'; '.join(layout['errors']))
-    for file in ['brief.json','workflow.json','reference-review.json']:shutil.copy2(project/file,Path(output)/file)
-    shutil.copytree(project/'prompts',Path(output)/'prompts')
-    write(project/'run-local.json',dict(scene_sha256=digest(project/'scene.json'),reference_review_sha256=digest(project/'reference-review.json'),build_dir=str(Path(output).resolve()),pptx=deck.name,pptx_sha256=digest(deck)))
+    copy_sources(project, Path(output), manifest, state)
+    if not artifacts_match(Path(output), manifest):
+        raise ValueError('Packaged input differs from approved project')
+    write(Path(output)/'source-hashes.json', manifest)
+    write(project/'run-local.json', dict(inputs=manifest, build_dir=str(Path(output).resolve()),
+                                         pptx=deck.name, pptx_sha256=digest(deck)))
     return {'pptx':str(deck),'stage':'structure_checked','next':'Render the exported PPTX, inspect every page and compare it with its reference; record visual QA separately.'}
 
 
@@ -205,7 +286,35 @@ def finish(project,build_dir):
         if not motion['ok']:raise ValueError('Animation preservation failed: '+'; '.join(motion['errors']))
         write(build_dir/'motion-preservation.json',motion)
         receipt['motion_preservation_sha256']=digest(build_dir/'motion-preservation.json')
-    write(project/'completion.json',receipt);write(build_dir/'completion.json',receipt)
+    if state.get('design_mode') != 'fidelity':
+        from check_content import content_errors
+        differences = content_errors(scene, pptx)
+        if differences:
+            raise ValueError('Final data mismatch: ' + '; '.join(differences))
+    if (build_dir/'visual-check.json').exists():
+        inspection = read(build_dir/'visual-check.json')
+        if not inspection['ok'] or inspection['pptx_sha256'] != qa.get('pptx_sha256'):
+            raise ValueError('Visual checks belong to a different export')
+        if [p['png_sha256'] for p in inspection['pages']] != [p['rendered_sha256'] for p in qa['pages']]:
+            raise ValueError('Visual checks belong to different renders')
+    manifest = inputs(project)
+    if read(build_dir/'source-hashes.json') != manifest or not artifacts_match(build_dir, manifest):
+        raise ValueError('Inputs or packaged sources changed. Recompile before signing off.')
+    names = {qa['pptx'], 'visual-qa.json', 'source-hashes.json', 'deck.pptx',
+             'deck.pptd', 'editability-report.json', 'structure-report.json', 'font-map.json'}
+    names.update(item['rendered'] for item in qa['pages'])
+    for folder in ['pages', 'media/fonts']:
+        names.update(p.relative_to(build_dir).as_posix() for p in (build_dir/folder).rglob('*') if p.is_file())
+    names.update(name for name in ['motion-preservation.json', 'reference-layout-report.json', 'visual-check.json']
+                 if (build_dir/name).exists())
+    receipt.update(inputs=manifest, pptx=qa['pptx'],
+                   artifacts={name: digest(inside(build_dir, name)) for name in sorted(names)})
+    write(build_dir/'completion.json',receipt)
+    write(project/'completion.json',receipt)
+    if project.resolve() != build_dir.resolve():
+        write(project/'run-local.json', dict(inputs=manifest, completed=True, build_dir=str(build_dir.resolve()),
+                                              pptx=qa['pptx'], pptx_sha256=digest(pptx)))
+
     return {'stage':'complete','receipt':receipt}
 
 
@@ -220,13 +329,18 @@ def qa_skeleton(project,build_dir,pptx_name='deck.pptx',render_dir='rendered',re
     reviews=read(project/'reference-review.json')
     scene=read(project/'scene.json')
     if not inspect(pptx,require_fade=True)['ok']:raise ValueError('PPTX structure must pass before visual QA')
+    from visual_check import analyze
+    quality = analyze(pptx, inside(build_dir, render_dir))
+    write(build_dir/'visual-check.json', quality)
+    if not quality['ok']:
+        raise ValueError('Invalid render: ' + '; '.join(quality['errors']))
     pages=[];pairs=[]
     for i,p in enumerate(state['pages'],1):
         relative=f'{render_dir}/{i:02}.png';path=inside(build_dir,relative)
         with Image.open(path) as image:image.verify()
         ref=p['reference']
         if digest(inside(build_dir,ref['file']))!=ref['sha256']:raise ValueError('Build reference does not match the current task')
-        pages.append(dict(id=p['id'],rendered=relative,rendered_sha256=digest(path),reference_sha256=ref['sha256'],result='pending',findings=''))
+        pages.append(dict(id=p['id'],rendered=relative,rendered_sha256=digest(path),reference_sha256=ref['sha256'],result='pending',findings='',review_candidates=quality['pages'][i-1]['issues']))
         pair=dict(id=p['id'],reference=ref['file'],rendered=relative)
         observation=reviews.get(str(p['id']),{})
         if 'reference_crop' in observation:pair['reference_crop']=observation['reference_crop']

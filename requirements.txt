@@ -1,4 +1,5 @@
 Pillow>=10,<14
 python-pptx>=1.0,<2
+lxml>=4.9,<7
 PyYAML>=6,<7
 fonttools>=4.50,<5

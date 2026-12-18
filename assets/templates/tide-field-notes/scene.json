@@ -1,0 +1,4973 @@
+{
+  "version": 1,
+  "title": "潮尺  岸基水尺自动读数与复核系统",
+  "size": [
+    960,
+    540
+  ],
+  "template_file": "template/template.json",
+  "pages": [
+    {
+      "id": 1,
+      "layout": "cover",
+      "pageType": "cover",
+      "elements": [
+        {
+          "elementId": "岸基相机",
+          "elementType": "image",
+          "bounds": [
+            0,
+            0,
+            960,
+            540
+          ],
+          "src": "media/hero.jpg",
+          "fit": {
+            "mode": "cover"
+          },
+          "raster_reason": "由内置 ImageGen 生成的独立概念示意图，非实测资料。"
+        },
+        {
+          "elementId": "分度0",
+          "elementType": "shape",
+          "bounds": [
+            51,
+            48,
+            1.35,
+            14
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#FF6A27"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度1",
+          "elementType": "shape",
+          "bounds": [
+            57,
+            56,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#FF6A27"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度2",
+          "elementType": "shape",
+          "bounds": [
+            63,
+            56,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#FF6A27"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度3",
+          "elementType": "shape",
+          "bounds": [
+            69,
+            56,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#FF6A27"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度4",
+          "elementType": "shape",
+          "bounds": [
+            75,
+            56,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#FF6A27"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度5",
+          "elementType": "shape",
+          "bounds": [
+            81,
+            48,
+            1.35,
+            14
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#FF6A27"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度6",
+          "elementType": "shape",
+          "bounds": [
+            87,
+            56,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#FF6A27"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度7",
+          "elementType": "shape",
+          "bounds": [
+            93,
+            56,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#FF6A27"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度8",
+          "elementType": "shape",
+          "bounds": [
+            99,
+            56,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#FF6A27"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度9",
+          "elementType": "shape",
+          "bounds": [
+            105,
+            56,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#FF6A27"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度10",
+          "elementType": "shape",
+          "bounds": [
+            111,
+            48,
+            1.35,
+            14
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#FF6A27"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度11",
+          "elementType": "shape",
+          "bounds": [
+            117,
+            56,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#FF6A27"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度12",
+          "elementType": "shape",
+          "bounds": [
+            123,
+            56,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#FF6A27"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度13",
+          "elementType": "shape",
+          "bounds": [
+            129,
+            56,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#FF6A27"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度14",
+          "elementType": "shape",
+          "bounds": [
+            135,
+            56,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#FF6A27"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度15",
+          "elementType": "shape",
+          "bounds": [
+            141,
+            48,
+            1.35,
+            14
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#FF6A27"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "抬头",
+          "elementType": "text",
+          "bounds": [
+            163,
+            42,
+            363,
+            26
+          ],
+          "content": {
+            "text": "大学生创新训练项目立项答辩",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 15,
+            "color": "#FFFFFF",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "主标题",
+          "elementType": "text",
+          "bounds": [
+            42,
+            121,
+            382,
+            157
+          ],
+          "content": {
+            "text": "潮尺",
+            "fontFamily": "STZhongsong",
+            "fontSize": 110,
+            "color": "#FFFFFF",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "副标题",
+          "elementType": "text",
+          "bounds": [
+            51,
+            295,
+            522,
+            54
+          ],
+          "content": {
+            "text": "岸基水尺自动读数与复核系统",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 27,
+            "color": "#FFFFFF",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "项目问题",
+          "elementType": "text",
+          "bounds": [
+            52,
+            360,
+            501,
+            34
+          ],
+          "content": {
+            "text": "当浪花遮住刻度，相机该不该报数？",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 18,
+            "color": "#B9D6D3",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "项目团队",
+          "elementType": "text",
+          "bounds": [
+            52,
+            472,
+            350,
+            27
+          ],
+          "content": {
+            "text": "潮尺项目组     /     模拟申报",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 14,
+            "color": "#FFFFFF",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "设备说明",
+          "elementType": "text",
+          "bounds": [
+            763,
+            477,
+            149,
+            22
+          ],
+          "content": {
+            "text": "设备概念图",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 12,
+            "color": "#FFFFFF",
+            "bold": false,
+            "align": [
+              "right",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        }
+      ],
+      "background": {
+        "type": "solid",
+        "color": "#092D34"
+      },
+      "notes": "【建议 20 秒】各位老师好。请想象一下，岸边的相机每十分钟拍一组照片。浪花刚好遮住水尺时，它该报一个数字，还是承认这一组看不清？我们申请用一年时间，做一套知道何时该暂停报数的读尺原型。"
+    },
+    {
+      "id": 2,
+      "layout": "question",
+      "pageType": "question",
+      "elements": [
+        {
+          "elementId": "水尺与水线",
+          "elementType": "image",
+          "bounds": [
+            0,
+            0,
+            432,
+            540
+          ],
+          "src": "media/staff.jpg",
+          "fit": {
+            "mode": "cover"
+          },
+          "raster_reason": "由内置 ImageGen 生成的独立概念示意图，非实测资料。"
+        },
+        {
+          "elementId": "分度0",
+          "elementType": "shape",
+          "bounds": [
+            480,
+            33,
+            1.35,
+            14
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#C64610"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度1",
+          "elementType": "shape",
+          "bounds": [
+            486,
+            41,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#C64610"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度2",
+          "elementType": "shape",
+          "bounds": [
+            492,
+            41,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#C64610"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度3",
+          "elementType": "shape",
+          "bounds": [
+            498,
+            41,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#C64610"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度4",
+          "elementType": "shape",
+          "bounds": [
+            504,
+            41,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#C64610"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度5",
+          "elementType": "shape",
+          "bounds": [
+            510,
+            33,
+            1.35,
+            14
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#C64610"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "栏目",
+          "elementType": "text",
+          "bounds": [
+            525,
+            29,
+            350,
+            20
+          ],
+          "content": {
+            "text": "观测难题",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 12.5,
+            "color": "#006968",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "主标题",
+          "elementType": "text",
+          "bounds": [
+            478,
+            84,
+            458,
+            121
+          ],
+          "content": {
+            "text": "水面有好几条亮线，\n哪一条才是水位？",
+            "fontFamily": "STZhongsong",
+            "fontSize": 36,
+            "color": "#092D34",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.13,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "难题",
+          "elementType": "text",
+          "bounds": [
+            481,
+            224,
+            461,
+            84
+          ],
+          "content": {
+            "text": "水面反光会产生假边缘，浪花也可能挡住刻度。\n只保留一个数字，事后很难判断当时看到了什么。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 16.5,
+            "color": "#466367",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.32,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "区隔",
+          "elementType": "shape",
+          "bounds": [
+            481,
+            335,
+            429,
+            0.8
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#BBCECA"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "策略",
+          "elementType": "text",
+          "bounds": [
+            480,
+            361,
+            445,
+            42
+          ],
+          "content": {
+            "text": "每次读数，都要能查回原图。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 22,
+            "color": "#006968",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "拒读",
+          "elementType": "text",
+          "bounds": [
+            481,
+            416,
+            445,
+            35
+          ],
+          "content": {
+            "text": "证据不足时，保留照片和原因，转交人工复核。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 16,
+            "color": "#092D34",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "页脚线",
+          "elementType": "shape",
+          "bounds": [
+            480,
+            480,
+            432,
+            0.8
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#BBCECA"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "信息来源",
+          "elementType": "text",
+          "bounds": [
+            480,
+            491,
+            382,
+            21
+          ],
+          "content": {
+            "text": "应用范围为白天单点观测，左图为水尺示意。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 11.5,
+            "color": "#466367",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "页号",
+          "elementType": "text",
+          "bounds": [
+            863,
+            489,
+            49,
+            24
+          ],
+          "content": {
+            "text": "02 / 10",
+            "fontFamily": "Arial Narrow",
+            "fontSize": 14,
+            "color": "#466367",
+            "bold": false,
+            "align": [
+              "right",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        }
+      ],
+      "background": {
+        "type": "solid",
+        "color": "#F7F6F0"
+      },
+      "notes": "【建议 30 秒】请看左边水尺和水面交接的位置。尺子有红白色块，水面还有亮斑，图上能找到好几条接近水平的边缘。程序如果只选最亮的那条，一阵反光就可能变成一次虚假的水位变化。助教第二天看到异常值，需要把当时的照片和判断理由一起调出来。"
+    },
+    {
+      "id": 3,
+      "layout": "device",
+      "pageType": "device",
+      "elements": [
+        {
+          "elementId": "分解示意",
+          "elementType": "image",
+          "bounds": [
+            0,
+            0,
+            960,
+            540
+          ],
+          "src": "media/parts.jpg",
+          "fit": {
+            "mode": "cover"
+          },
+          "raster_reason": "由内置 ImageGen 生成的独立概念示意图，非实测资料。"
+        },
+        {
+          "elementId": "分度0",
+          "elementType": "shape",
+          "bounds": [
+            48,
+            33,
+            1.35,
+            14
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#C64610"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度1",
+          "elementType": "shape",
+          "bounds": [
+            54,
+            41,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#C64610"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度2",
+          "elementType": "shape",
+          "bounds": [
+            60,
+            41,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#C64610"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度3",
+          "elementType": "shape",
+          "bounds": [
+            66,
+            41,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#C64610"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度4",
+          "elementType": "shape",
+          "bounds": [
+            72,
+            41,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#C64610"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度5",
+          "elementType": "shape",
+          "bounds": [
+            78,
+            33,
+            1.35,
+            14
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#C64610"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "栏目",
+          "elementType": "text",
+          "bounds": [
+            93,
+            29,
+            350,
+            20
+          ],
+          "content": {
+            "text": "终端设计",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 12.5,
+            "color": "#006968",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "主标题",
+          "elementType": "text",
+          "bounds": [
+            46,
+            53,
+            870,
+            55
+          ],
+          "content": {
+            "text": "把拍摄、判读和留档放在岸边",
+            "fontFamily": "STZhongsong",
+            "fontSize": 31,
+            "color": "#092D34",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.13,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "注脚刻度镜头与防护窗",
+          "elementType": "shape",
+          "bounds": [
+            50,
+            440,
+            3.5,
+            44
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#C64610"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "组件0",
+          "elementType": "text",
+          "bounds": [
+            63,
+            434,
+            236,
+            30
+          ],
+          "content": {
+            "text": "镜头与防护窗",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 17,
+            "color": "#092D34",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "功能0",
+          "elementType": "text",
+          "bounds": [
+            63,
+            466,
+            237,
+            24
+          ],
+          "content": {
+            "text": "固定视角，连续拍摄尺面",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 14,
+            "color": "#466367",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "注脚刻度计算板与存储卡",
+          "elementType": "shape",
+          "bounds": [
+            362,
+            440,
+            3.5,
+            44
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#C64610"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "组件1",
+          "elementType": "text",
+          "bounds": [
+            375,
+            434,
+            236,
+            30
+          ],
+          "content": {
+            "text": "计算板与存储卡",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 17,
+            "color": "#092D34",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "功能1",
+          "elementType": "text",
+          "bounds": [
+            375,
+            466,
+            237,
+            24
+          ],
+          "content": {
+            "text": "识别水线，保留原图和日志",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 14,
+            "color": "#466367",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "注脚刻度外壳与固定支架",
+          "elementType": "shape",
+          "bounds": [
+            694,
+            440,
+            3.5,
+            44
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#C64610"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "组件2",
+          "elementType": "text",
+          "bounds": [
+            707,
+            434,
+            236,
+            30
+          ],
+          "content": {
+            "text": "外壳与固定支架",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 17,
+            "color": "#092D34",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "功能2",
+          "elementType": "text",
+          "bounds": [
+            707,
+            466,
+            237,
+            24
+          ],
+          "content": {
+            "text": "保护电路，锁定机位",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 14,
+            "color": "#466367",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "图注",
+          "elementType": "text",
+          "bounds": [
+            733,
+            28,
+            178,
+            24
+          ],
+          "content": {
+            "text": "终端结构概念图",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 12,
+            "color": "#466367",
+            "bold": false,
+            "align": [
+              "right",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "页号",
+          "elementType": "text",
+          "bounds": [
+            864,
+            493,
+            52,
+            24
+          ],
+          "content": {
+            "text": "03 / 10",
+            "fontFamily": "Arial Narrow",
+            "fontSize": 14,
+            "color": "#466367",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        }
+      ],
+      "background": {
+        "type": "solid",
+        "color": "#FFFFFF"
+      },
+      "notes": "【建议 35 秒】相机从岸边对准同一把水尺。沿着这张结构图从左往右看，镜头负责连拍，中间的计算板找水线，存储卡留存原图和日志。最右边的支架固定拍摄角度。断网时先在本地排队，恢复后按编号去重。这里只读水尺上的相对高度，用于教学观测，不用于预警。"
+    },
+    {
+      "id": 4,
+      "layout": "decision",
+      "pageType": "decision",
+      "elements": [
+        {
+          "elementId": "分度0",
+          "elementType": "shape",
+          "bounds": [
+            48,
+            33,
+            1.35,
+            14
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#FF6A27"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度1",
+          "elementType": "shape",
+          "bounds": [
+            54,
+            41,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#FF6A27"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度2",
+          "elementType": "shape",
+          "bounds": [
+            60,
+            41,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#FF6A27"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度3",
+          "elementType": "shape",
+          "bounds": [
+            66,
+            41,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#FF6A27"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度4",
+          "elementType": "shape",
+          "bounds": [
+            72,
+            41,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#FF6A27"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度5",
+          "elementType": "shape",
+          "bounds": [
+            78,
+            33,
+            1.35,
+            14
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#FF6A27"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "栏目",
+          "elementType": "text",
+          "bounds": [
+            93,
+            29,
+            350,
+            20
+          ],
+          "content": {
+            "text": "判读规则",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 12.5,
+            "color": "#B9D6D3",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "主标题",
+          "elementType": "text",
+          "bounds": [
+            46,
+            65,
+            870,
+            55
+          ],
+          "content": {
+            "text": "连拍五帧，先判断能不能读",
+            "fontFamily": "STZhongsong",
+            "fontSize": 33,
+            "color": "#FFFFFF",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.13,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "标定说明",
+          "elementType": "text",
+          "bounds": [
+            49,
+            127,
+            786,
+            36
+          ],
+          "content": {
+            "text": "利用已知刻度，把图像中的水线位置换算成厘米。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 17,
+            "color": "#B9D6D3",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "模拟逐帧记录",
+          "elementType": "table",
+          "bounds": [
+            48,
+            207,
+            518,
+            118
+          ],
+          "columnWidths": [
+            0.2,
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "rowHeights": [
+            0.37,
+            0.63
+          ],
+          "rows": [
+            [
+              {
+                "text": "第 1 帧",
+                "fontFamily": "Microsoft YaHei",
+                "fontSize": 14,
+                "align": [
+                  "center",
+                  "middle"
+                ],
+                "color": "#B9D6D3",
+                "fill": {
+                  "type": "solid",
+                  "color": "#0C353D"
+                }
+              },
+              {
+                "text": "第 2 帧",
+                "fontFamily": "Microsoft YaHei",
+                "fontSize": 14,
+                "align": [
+                  "center",
+                  "middle"
+                ],
+                "color": "#B9D6D3",
+                "fill": {
+                  "type": "solid",
+                  "color": "#0C353D"
+                }
+              },
+              {
+                "text": "第 3 帧",
+                "fontFamily": "Microsoft YaHei",
+                "fontSize": 14,
+                "align": [
+                  "center",
+                  "middle"
+                ],
+                "color": "#B9D6D3",
+                "fill": {
+                  "type": "solid",
+                  "color": "#0C353D"
+                }
+              },
+              {
+                "text": "第 4 帧",
+                "fontFamily": "Microsoft YaHei",
+                "fontSize": 14,
+                "align": [
+                  "center",
+                  "middle"
+                ],
+                "color": "#B9D6D3",
+                "fill": {
+                  "type": "solid",
+                  "color": "#0C353D"
+                }
+              },
+              {
+                "text": "第 5 帧",
+                "fontFamily": "Microsoft YaHei",
+                "fontSize": 14,
+                "align": [
+                  "center",
+                  "middle"
+                ],
+                "color": "#B9D6D3",
+                "fill": {
+                  "type": "solid",
+                  "color": "#0C353D"
+                }
+              }
+            ],
+            [
+              {
+                "text": "81.9",
+                "fontFamily": "Arial Narrow",
+                "fontSize": 32,
+                "align": [
+                  "center",
+                  "middle"
+                ],
+                "color": "#FFFFFF",
+                "fill": {
+                  "type": "solid",
+                  "color": "#123F48"
+                }
+              },
+              {
+                "text": "反光",
+                "fontFamily": "Microsoft YaHei",
+                "fontSize": 17,
+                "align": [
+                  "center",
+                  "middle"
+                ],
+                "color": "#FF6A27",
+                "fill": {
+                  "type": "solid",
+                  "color": "#123F48"
+                }
+              },
+              {
+                "text": "82.0",
+                "fontFamily": "Arial Narrow",
+                "fontSize": 32,
+                "align": [
+                  "center",
+                  "middle"
+                ],
+                "color": "#FFFFFF",
+                "fill": {
+                  "type": "solid",
+                  "color": "#123F48"
+                }
+              },
+              {
+                "text": "82.2",
+                "fontFamily": "Arial Narrow",
+                "fontSize": 32,
+                "align": [
+                  "center",
+                  "middle"
+                ],
+                "color": "#FFFFFF",
+                "fill": {
+                  "type": "solid",
+                  "color": "#123F48"
+                }
+              },
+              {
+                "text": "遮挡",
+                "fontFamily": "Microsoft YaHei",
+                "fontSize": 17,
+                "align": [
+                  "center",
+                  "middle"
+                ],
+                "color": "#FF6A27",
+                "fill": {
+                  "type": "solid",
+                  "color": "#123F48"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "elementId": "帧说明",
+          "elementType": "text",
+          "bounds": [
+            48,
+            341,
+            525,
+            34
+          ],
+          "content": {
+            "text": "3 帧有效，取中位数。反光和遮挡帧不参与计算。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 15.5,
+            "color": "#B9D6D3",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "计算线",
+          "elementType": "shape",
+          "bounds": [
+            48,
+            400,
+            518,
+            0.8
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#466367"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "边界",
+          "elementType": "text",
+          "bounds": [
+            48,
+            413,
+            563,
+            39
+          ],
+          "content": {
+            "text": "有效帧不足 3 帧，或标定、波动检查未通过时，转人工复核。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 15,
+            "color": "#FFFFFF",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "区分",
+          "elementType": "shape",
+          "bounds": [
+            605,
+            200,
+            1,
+            221
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#466367"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "示例标签",
+          "elementType": "text",
+          "bounds": [
+            649,
+            209,
+            192,
+            24
+          ],
+          "content": {
+            "text": "模拟读数",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 12,
+            "color": "#B9D6D3",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "中位值",
+          "elementType": "text",
+          "bounds": [
+            645,
+            236,
+            157,
+            118
+          ],
+          "content": {
+            "text": "82.0",
+            "fontFamily": "Arial Narrow",
+            "fontSize": 82,
+            "color": "#FF6A27",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "单位",
+          "elementType": "text",
+          "bounds": [
+            804,
+            291,
+            68,
+            43
+          ],
+          "content": {
+            "text": "cm",
+            "fontFamily": "Arial Narrow",
+            "fontSize": 21,
+            "color": "#FFFFFF",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "条件",
+          "elementType": "text",
+          "bounds": [
+            649,
+            370,
+            270,
+            33
+          ],
+          "content": {
+            "text": "假设标定有效且帧间波动合格",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 14,
+            "color": "#B9D6D3",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "页脚线",
+          "elementType": "shape",
+          "bounds": [
+            48,
+            480,
+            864,
+            0.8
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#466367"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "信息来源",
+          "elementType": "text",
+          "bounds": [
+            48,
+            491,
+            814,
+            21
+          ],
+          "content": {
+            "text": "数值仅用于展示算法。有效帧门槛为初始设定，盲测前锁定。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 11.5,
+            "color": "#B9D6D3",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "页号",
+          "elementType": "text",
+          "bounds": [
+            863,
+            489,
+            49,
+            24
+          ],
+          "content": {
+            "text": "04 / 10",
+            "fontFamily": "Arial Narrow",
+            "fontSize": 14,
+            "color": "#B9D6D3",
+            "bold": false,
+            "align": [
+              "right",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        }
+      ],
+      "background": {
+        "type": "solid",
+        "color": "#092D34"
+      },
+      "notes": "【建议 50 秒】我们先用尺上几个已知刻度点，把画面里的纵坐标换算成厘米。再看这一组模拟数据。第二帧有反光，第五帧被挡住，剩下的读数是 81.9、82.0 和 82.2。按从小到大排列，取中间的 82.0。这个数还要满足两个条件，机位标定依然有效，帧与帧之间波动足够小。假如再遮住一帧，只剩两帧，就留下原图转人工。人工也看不清时保留缺测。"
+    },
+    {
+      "id": 5,
+      "layout": "calibration",
+      "pageType": "calibration",
+      "elements": [
+        {
+          "elementId": "水槽预试",
+          "elementType": "image",
+          "bounds": [
+            0,
+            0,
+            548,
+            366
+          ],
+          "src": "media/bench.jpg",
+          "fit": {
+            "mode": "cover"
+          },
+          "raster_reason": "由内置 ImageGen 生成的独立概念示意图，非实测资料。"
+        },
+        {
+          "elementId": "图注底",
+          "elementType": "shape",
+          "bounds": [
+            0,
+            366,
+            548,
+            174
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#006968"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "水槽判断",
+          "elementType": "text",
+          "bounds": [
+            45,
+            400,
+            489,
+            47
+          ],
+          "content": {
+            "text": "先在水槽里找出误差来源",
+            "fontFamily": "STZhongsong",
+            "fontSize": 26,
+            "color": "#FFFFFF",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "示意",
+          "elementType": "text",
+          "bounds": [
+            47,
+            461,
+            474,
+            29
+          ],
+          "content": {
+            "text": "水槽实验概念图。预试数据单独记录。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 14,
+            "color": "#B9D6D3",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "分度0",
+          "elementType": "shape",
+          "bounds": [
+            589,
+            33,
+            1.35,
+            14
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#C64610"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度1",
+          "elementType": "shape",
+          "bounds": [
+            595,
+            41,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#C64610"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度2",
+          "elementType": "shape",
+          "bounds": [
+            601,
+            41,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#C64610"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度3",
+          "elementType": "shape",
+          "bounds": [
+            607,
+            41,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#C64610"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度4",
+          "elementType": "shape",
+          "bounds": [
+            613,
+            41,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#C64610"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度5",
+          "elementType": "shape",
+          "bounds": [
+            619,
+            33,
+            1.35,
+            14
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#C64610"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "栏目",
+          "elementType": "text",
+          "bounds": [
+            634,
+            29,
+            280,
+            20
+          ],
+          "content": {
+            "text": "台架验证",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 12.5,
+            "color": "#006968",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "号改变水位",
+          "elementType": "text",
+          "bounds": [
+            590,
+            88,
+            39,
+            39
+          ],
+          "content": {
+            "text": "01",
+            "fontFamily": "Arial Narrow",
+            "fontSize": 23,
+            "color": "#C64610",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "实验改变水位",
+          "elementType": "text",
+          "bounds": [
+            639,
+            88,
+            250,
+            39
+          ],
+          "content": {
+            "text": "改变水位",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 21,
+            "color": "#092D34",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "问题改变水位",
+          "elementType": "text",
+          "bounds": [
+            639,
+            133,
+            290,
+            64
+          ],
+          "content": {
+            "text": "用已知高度检查刻度换算，\n记录各水位的偏差。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 16,
+            "color": "#466367",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.22,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "线改变水位",
+          "elementType": "shape",
+          "bounds": [
+            590,
+            207,
+            320,
+            0.8
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#BBCECA"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "号改变光线",
+          "elementType": "text",
+          "bounds": [
+            590,
+            219,
+            39,
+            39
+          ],
+          "content": {
+            "text": "02",
+            "fontFamily": "Arial Narrow",
+            "fontSize": 23,
+            "color": "#C64610",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "实验改变光线",
+          "elementType": "text",
+          "bounds": [
+            639,
+            219,
+            250,
+            39
+          ],
+          "content": {
+            "text": "改变光线",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 21,
+            "color": "#092D34",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "问题改变光线",
+          "elementType": "text",
+          "bounds": [
+            639,
+            264,
+            290,
+            64
+          ],
+          "content": {
+            "text": "让反光经过尺面，检查程序\n会不会误把亮斑当作水线。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 16,
+            "color": "#466367",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.22,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "线改变光线",
+          "elementType": "shape",
+          "bounds": [
+            590,
+            338,
+            320,
+            0.8
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#BBCECA"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "号移动机位",
+          "elementType": "text",
+          "bounds": [
+            590,
+            350,
+            39,
+            39
+          ],
+          "content": {
+            "text": "03",
+            "fontFamily": "Arial Narrow",
+            "fontSize": 23,
+            "color": "#C64610",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "实验移动机位",
+          "elementType": "text",
+          "bounds": [
+            639,
+            350,
+            250,
+            39
+          ],
+          "content": {
+            "text": "移动机位",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 21,
+            "color": "#092D34",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "问题移动机位",
+          "elementType": "text",
+          "bounds": [
+            639,
+            395,
+            290,
+            64
+          ],
+          "content": {
+            "text": "调整拍摄角度，观察标定何时\n失效，确定暂停报数的条件。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 16,
+            "color": "#466367",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.22,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "页脚线",
+          "elementType": "shape",
+          "bounds": [
+            589,
+            480,
+            323,
+            0.8
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#BBCECA"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "信息来源",
+          "elementType": "text",
+          "bounds": [
+            589,
+            491,
+            273,
+            21
+          ],
+          "content": {
+            "text": "预试阶段",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 11.5,
+            "color": "#466367",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "页号",
+          "elementType": "text",
+          "bounds": [
+            863,
+            489,
+            49,
+            24
+          ],
+          "content": {
+            "text": "05 / 10",
+            "fontFamily": "Arial Narrow",
+            "fontSize": 14,
+            "color": "#466367",
+            "bold": false,
+            "align": [
+              "right",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        }
+      ],
+      "background": {
+        "type": "solid",
+        "color": "#F7F6F0"
+      },
+      "notes": "【建议 30 秒】如果水位其实没变，相机轻微偏转也可能让读数跳动。因此先在水槽里做三组分开的试验。第一组改变水位，用已知高度检查换算。第二组让亮斑经过水尺，看程序会不会追着反光走。第三组移动相机，找出必须重新标定的条件。"
+    },
+    {
+      "id": 6,
+      "layout": "sampling",
+      "pageType": "sampling",
+      "elements": [
+        {
+          "elementId": "分度0",
+          "elementType": "shape",
+          "bounds": [
+            48,
+            33,
+            1.35,
+            14
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#C64610"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度1",
+          "elementType": "shape",
+          "bounds": [
+            54,
+            41,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#C64610"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度2",
+          "elementType": "shape",
+          "bounds": [
+            60,
+            41,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#C64610"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度3",
+          "elementType": "shape",
+          "bounds": [
+            66,
+            41,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#C64610"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度4",
+          "elementType": "shape",
+          "bounds": [
+            72,
+            41,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#C64610"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度5",
+          "elementType": "shape",
+          "bounds": [
+            78,
+            33,
+            1.35,
+            14
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#C64610"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "栏目",
+          "elementType": "text",
+          "bounds": [
+            93,
+            29,
+            350,
+            20
+          ],
+          "content": {
+            "text": "采样设计",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 12.5,
+            "color": "#006968",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "主标题",
+          "elementType": "text",
+          "bounds": [
+            46,
+            65,
+            870,
+            55
+          ],
+          "content": {
+            "text": "600 组现场照片，留出 200 组做盲测",
+            "fontFamily": "STZhongsong",
+            "fontSize": 33,
+            "color": "#092D34",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.13,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "组说明",
+          "elementType": "text",
+          "bounds": [
+            49,
+            121,
+            853,
+            38
+          ],
+          "content": {
+            "text": "每组连拍 5 帧，共计划采集 3,000 帧。同一天的照片只进入一个集合。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 17,
+            "color": "#466367",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "分配0",
+          "elementType": "shape",
+          "bounds": [
+            48,
+            190,
+            575,
+            63
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#092D34"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "组名0",
+          "elementType": "text",
+          "bounds": [
+            67,
+            198,
+            537,
+            47
+          ],
+          "content": {
+            "text": "开发集   400 组",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 20,
+            "color": "#FFFFFF",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "分配1",
+          "elementType": "shape",
+          "bounds": [
+            626,
+            190,
+            286,
+            63
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#FF6A27"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "组名1",
+          "elementType": "text",
+          "bounds": [
+            645,
+            198,
+            248,
+            47
+          ],
+          "content": {
+            "text": "盲测集   200 组",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 20,
+            "color": "#092D34",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "开发用途",
+          "elementType": "text",
+          "bounds": [
+            48,
+            262,
+            440,
+            29
+          ],
+          "content": {
+            "text": "标定刻度、选择阈值、锁定算法版本",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 12,
+            "color": "#466367",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "盲测用途",
+          "elementType": "text",
+          "bounds": [
+            626,
+            262,
+            285,
+            29
+          ],
+          "content": {
+            "text": "锁定参数后，由独立标注者判读",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 12,
+            "color": "#466367",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "二级分隔",
+          "elementType": "shape",
+          "bounds": [
+            48,
+            315,
+            864,
+            0.8
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#BBCECA"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分层标题",
+          "elementType": "text",
+          "bounds": [
+            48,
+            336,
+            185,
+            44
+          ],
+          "content": {
+            "text": "盲测配额",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 22,
+            "color": "#092D34",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "干扰占比",
+          "elementType": "text",
+          "bounds": [
+            48,
+            394,
+            260,
+            39
+          ],
+          "content": {
+            "text": "六成盲测组带有干扰。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 16,
+            "color": "#466367",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "常规画面竖线",
+          "elementType": "shape",
+          "bounds": [
+            322,
+            343,
+            1,
+            95
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#BBCECA"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "组数常规画面",
+          "elementType": "text",
+          "bounds": [
+            341,
+            331,
+            60,
+            74
+          ],
+          "content": {
+            "text": "80",
+            "fontFamily": "Arial Narrow",
+            "fontSize": 46,
+            "color": "#006968",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "常规画面单位",
+          "elementType": "text",
+          "bounds": [
+            403,
+            357,
+            44,
+            33
+          ],
+          "content": {
+            "text": "组",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 16,
+            "color": "#466367",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "常规画面分层",
+          "elementType": "text",
+          "bounds": [
+            341,
+            405,
+            159,
+            34
+          ],
+          "content": {
+            "text": "常规画面",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 16,
+            "color": "#092D34",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "水面反光竖线",
+          "elementType": "shape",
+          "bounds": [
+            519,
+            343,
+            1,
+            95
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#BBCECA"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "组数水面反光",
+          "elementType": "text",
+          "bounds": [
+            538,
+            331,
+            60,
+            74
+          ],
+          "content": {
+            "text": "60",
+            "fontFamily": "Arial Narrow",
+            "fontSize": 46,
+            "color": "#C64610",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "水面反光单位",
+          "elementType": "text",
+          "bounds": [
+            600,
+            357,
+            44,
+            33
+          ],
+          "content": {
+            "text": "组",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 16,
+            "color": "#466367",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "水面反光分层",
+          "elementType": "text",
+          "bounds": [
+            538,
+            405,
+            159,
+            34
+          ],
+          "content": {
+            "text": "水面反光",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 16,
+            "color": "#092D34",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "浪花遮挡竖线",
+          "elementType": "shape",
+          "bounds": [
+            716,
+            343,
+            1,
+            95
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#BBCECA"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "组数浪花遮挡",
+          "elementType": "text",
+          "bounds": [
+            735,
+            331,
+            60,
+            74
+          ],
+          "content": {
+            "text": "60",
+            "fontFamily": "Arial Narrow",
+            "fontSize": 46,
+            "color": "#C64610",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "浪花遮挡单位",
+          "elementType": "text",
+          "bounds": [
+            797,
+            357,
+            44,
+            33
+          ],
+          "content": {
+            "text": "组",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 16,
+            "color": "#466367",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "浪花遮挡分层",
+          "elementType": "text",
+          "bounds": [
+            735,
+            405,
+            159,
+            34
+          ],
+          "content": {
+            "text": "浪花遮挡",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 16,
+            "color": "#092D34",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "页脚线",
+          "elementType": "shape",
+          "bounds": [
+            48,
+            480,
+            864,
+            0.8
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#BBCECA"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "信息来源",
+          "elementType": "text",
+          "bounds": [
+            48,
+            491,
+            814,
+            21
+          ],
+          "content": {
+            "text": "配额为采样计划。遇到多种干扰时优先归为遮挡组，缺额单列。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 11.5,
+            "color": "#466367",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "页号",
+          "elementType": "text",
+          "bounds": [
+            863,
+            489,
+            49,
+            24
+          ],
+          "content": {
+            "text": "06 / 10",
+            "fontFamily": "Arial Narrow",
+            "fontSize": 14,
+            "color": "#466367",
+            "bold": false,
+            "align": [
+              "right",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        }
+      ],
+      "background": {
+        "type": "solid",
+        "color": "#F7F6F0"
+      },
+      "notes": "【建议 40 秒】现场拟采 600 组，每组五帧。我们按日期分开，避免相邻照片同时出现在开发和盲测两边。用 400 组开发，再锁定参数和代码。剩下的 200 组做盲测，其中 80 组常规画面，反光和浪花遮挡各 60 组。同一张照片两种干扰都有，就优先算到遮挡里。如果某一类没采够，会单列缺额，水槽照片不能拿来充数。"
+    },
+    {
+      "id": 7,
+      "layout": "acceptance",
+      "pageType": "acceptance",
+      "elements": [
+        {
+          "elementId": "分度0",
+          "elementType": "shape",
+          "bounds": [
+            48,
+            33,
+            1.35,
+            14
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#FF6A27"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度1",
+          "elementType": "shape",
+          "bounds": [
+            54,
+            41,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#FF6A27"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度2",
+          "elementType": "shape",
+          "bounds": [
+            60,
+            41,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#FF6A27"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度3",
+          "elementType": "shape",
+          "bounds": [
+            66,
+            41,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#FF6A27"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度4",
+          "elementType": "shape",
+          "bounds": [
+            72,
+            41,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#FF6A27"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度5",
+          "elementType": "shape",
+          "bounds": [
+            78,
+            33,
+            1.35,
+            14
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#FF6A27"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "栏目",
+          "elementType": "text",
+          "bounds": [
+            93,
+            29,
+            350,
+            20
+          ],
+          "content": {
+            "text": "验收目标",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 12.5,
+            "color": "#B9D6D3",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "主标题",
+          "elementType": "text",
+          "bounds": [
+            46,
+            65,
+            870,
+            55
+          ],
+          "content": {
+            "text": "允许拒读后，怎样判断读数更可靠？",
+            "fontFamily": "STZhongsong",
+            "fontSize": 33,
+            "color": "#FFFFFF",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.13,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "比较方法",
+          "elementType": "text",
+          "bounds": [
+            49,
+            123,
+            857,
+            39
+          ],
+          "content": {
+            "text": "同一批盲测照片，比较强制读数和允许拒读两种方案。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 17,
+            "color": "#B9D6D3",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "线平均绝对误差",
+          "elementType": "shape",
+          "bounds": [
+            49,
+            192,
+            260,
+            0.8
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#466367"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "指标平均绝对误差",
+          "elementType": "text",
+          "bounds": [
+            49,
+            204,
+            248,
+            37
+          ],
+          "content": {
+            "text": "平均绝对误差",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 19,
+            "color": "#FFFFFF",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "方向平均绝对误差",
+          "elementType": "text",
+          "bounds": [
+            49,
+            244,
+            121,
+            23
+          ],
+          "content": {
+            "text": "不超过",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 14,
+            "color": "#B9D6D3",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "目标平均绝对误差",
+          "elementType": "text",
+          "bounds": [
+            47,
+            269,
+            52,
+            91
+          ],
+          "content": {
+            "text": "2",
+            "fontFamily": "Arial Narrow",
+            "fontSize": 72,
+            "color": "#FF6A27",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "厘米",
+          "elementType": "text",
+          "bounds": [
+            103,
+            305,
+            76,
+            39
+          ],
+          "content": {
+            "text": "cm",
+            "fontFamily": "Arial Narrow",
+            "fontSize": 24,
+            "color": "#FF6A27",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "口径平均绝对误差",
+          "elementType": "text",
+          "bounds": [
+            49,
+            376,
+            278,
+            71
+          ],
+          "content": {
+            "text": "人工可读且程序已报数的组，\n逐组计算绝对误差再求平均。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 15.5,
+            "color": "#FFFFFF",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.27,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "线自动覆盖率",
+          "elementType": "shape",
+          "bounds": [
+            345,
+            192,
+            260,
+            0.8
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#466367"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "指标自动覆盖率",
+          "elementType": "text",
+          "bounds": [
+            345,
+            204,
+            248,
+            37
+          ],
+          "content": {
+            "text": "自动覆盖率",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 19,
+            "color": "#FFFFFF",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "方向自动覆盖率",
+          "elementType": "text",
+          "bounds": [
+            345,
+            244,
+            121,
+            23
+          ],
+          "content": {
+            "text": "不低于",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 14,
+            "color": "#B9D6D3",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "目标自动覆盖率",
+          "elementType": "text",
+          "bounds": [
+            343,
+            269,
+            208,
+            91
+          ],
+          "content": {
+            "text": "85%",
+            "fontFamily": "Arial Narrow",
+            "fontSize": 72,
+            "color": "#FF6A27",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "口径自动覆盖率",
+          "elementType": "text",
+          "bounds": [
+            345,
+            376,
+            278,
+            71
+          ],
+          "content": {
+            "text": "在人工可读的组中，计算程序\n成功报数的比例。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 15.5,
+            "color": "#FFFFFF",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.27,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "线误报率",
+          "elementType": "shape",
+          "bounds": [
+            641,
+            192,
+            260,
+            0.8
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#466367"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "指标误报率",
+          "elementType": "text",
+          "bounds": [
+            641,
+            204,
+            248,
+            37
+          ],
+          "content": {
+            "text": "误报率",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 19,
+            "color": "#FFFFFF",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "方向误报率",
+          "elementType": "text",
+          "bounds": [
+            641,
+            244,
+            121,
+            23
+          ],
+          "content": {
+            "text": "不超过",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 14,
+            "color": "#B9D6D3",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "目标误报率",
+          "elementType": "text",
+          "bounds": [
+            639,
+            269,
+            208,
+            91
+          ],
+          "content": {
+            "text": "5%",
+            "fontFamily": "Arial Narrow",
+            "fontSize": 72,
+            "color": "#FF6A27",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "口径误报率",
+          "elementType": "text",
+          "bounds": [
+            641,
+            376,
+            278,
+            71
+          ],
+          "content": {
+            "text": "在人工不可读的组中，计算\n程序仍然报数的比例。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 15.5,
+            "color": "#FFFFFF",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.27,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "页脚线",
+          "elementType": "shape",
+          "bounds": [
+            48,
+            480,
+            864,
+            0.8
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#466367"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "信息来源",
+          "elementType": "text",
+          "bounds": [
+            48,
+            491,
+            814,
+            21
+          ],
+          "content": {
+            "text": "均为目标值。人工不可读的样本不足 20 组时，误报率另行补测，不作达标判断。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 11.5,
+            "color": "#B9D6D3",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "页号",
+          "elementType": "text",
+          "bounds": [
+            863,
+            489,
+            49,
+            24
+          ],
+          "content": {
+            "text": "07 / 10",
+            "fontFamily": "Arial Narrow",
+            "fontSize": 14,
+            "color": "#B9D6D3",
+            "bold": false,
+            "align": [
+              "right",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        }
+      ],
+      "background": {
+        "type": "solid",
+        "color": "#092D34"
+      },
+      "notes": "【建议 60 秒】先请两个人不看程序结果，独立读尺。两人都看得清、差值不超过两厘米，就取均值。其余交给第三人复核。然后把同一批照片分别交给强制读数和允许拒读两种程序。假如只挑最容易的几组报数，平均误差可能很小，所以要同时看三个指标。人工可读且程序报数的组，平均绝对误差目标不超过两厘米。人工可读的组，至少要覆盖百分之八十五。人工看不清时仍报数，比例要控制在百分之五以内。最后这一类不足二十组，就先补测。两种程序都给出读数的组，我们还会逐组比较谁更接近人工值。"
+    },
+    {
+      "id": 8,
+      "layout": "calendar",
+      "pageType": "calendar",
+      "elements": [
+        {
+          "elementId": "现场安装概念",
+          "elementType": "image",
+          "bounds": [
+            528,
+            0,
+            432,
+            540
+          ],
+          "src": "media/site.jpg",
+          "fit": {
+            "mode": "cover"
+          },
+          "raster_reason": "由内置 ImageGen 生成的独立概念示意图，非实测资料。"
+        },
+        {
+          "elementId": "分度0",
+          "elementType": "shape",
+          "bounds": [
+            48,
+            33,
+            1.35,
+            14
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#C64610"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度1",
+          "elementType": "shape",
+          "bounds": [
+            54,
+            41,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#C64610"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度2",
+          "elementType": "shape",
+          "bounds": [
+            60,
+            41,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#C64610"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度3",
+          "elementType": "shape",
+          "bounds": [
+            66,
+            41,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#C64610"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度4",
+          "elementType": "shape",
+          "bounds": [
+            72,
+            41,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#C64610"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度5",
+          "elementType": "shape",
+          "bounds": [
+            78,
+            33,
+            1.35,
+            14
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#C64610"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "栏目",
+          "elementType": "text",
+          "bounds": [
+            93,
+            29,
+            350,
+            20
+          ],
+          "content": {
+            "text": "实施计划",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 12.5,
+            "color": "#006968",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "主标题",
+          "elementType": "text",
+          "bounds": [
+            45,
+            62,
+            458,
+            55
+          ],
+          "content": {
+            "text": "用一年完成两道验证",
+            "fontFamily": "STZhongsong",
+            "fontSize": 30,
+            "color": "#092D34",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.13,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "横线0",
+          "elementType": "shape",
+          "bounds": [
+            48,
+            140,
+            430,
+            0.8
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#BBCECA"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "月份0",
+          "elementType": "text",
+          "bounds": [
+            48,
+            143,
+            61,
+            44
+          ],
+          "content": {
+            "text": "01–02",
+            "fontFamily": "Arial Narrow",
+            "fontSize": 20,
+            "color": "#006968",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "月0",
+          "elementType": "text",
+          "bounds": [
+            111,
+            146,
+            32,
+            39
+          ],
+          "content": {
+            "text": "月",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 14,
+            "color": "#466367",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "工作0",
+          "elementType": "text",
+          "bounds": [
+            156,
+            143,
+            327,
+            44
+          ],
+          "content": {
+            "text": "申请点位许可，搭建水槽",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 16,
+            "color": "#092D34",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "横线1",
+          "elementType": "shape",
+          "bounds": [
+            48,
+            194,
+            430,
+            0.8
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#BBCECA"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "月份1",
+          "elementType": "text",
+          "bounds": [
+            48,
+            197,
+            61,
+            44
+          ],
+          "content": {
+            "text": "03–05",
+            "fontFamily": "Arial Narrow",
+            "fontSize": 20,
+            "color": "#006968",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "月1",
+          "elementType": "text",
+          "bounds": [
+            111,
+            200,
+            32,
+            39
+          ],
+          "content": {
+            "text": "月",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 14,
+            "color": "#466367",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "工作1",
+          "elementType": "text",
+          "bounds": [
+            156,
+            197,
+            327,
+            44
+          ],
+          "content": {
+            "text": "装配两套样机，在水槽标定",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 16,
+            "color": "#092D34",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "横线2",
+          "elementType": "shape",
+          "bounds": [
+            48,
+            248,
+            430,
+            0.8
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#BBCECA"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "月份2",
+          "elementType": "text",
+          "bounds": [
+            48,
+            251,
+            61,
+            44
+          ],
+          "content": {
+            "text": "06–08",
+            "fontFamily": "Arial Narrow",
+            "fontSize": 20,
+            "color": "#006968",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "月2",
+          "elementType": "text",
+          "bounds": [
+            111,
+            254,
+            32,
+            39
+          ],
+          "content": {
+            "text": "月",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 14,
+            "color": "#466367",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "工作2",
+          "elementType": "text",
+          "bounds": [
+            156,
+            251,
+            327,
+            44
+          ],
+          "content": {
+            "text": "采集现场样本，锁定判读阈值",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 16,
+            "color": "#092D34",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "横线3",
+          "elementType": "shape",
+          "bounds": [
+            48,
+            302,
+            430,
+            0.8
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#BBCECA"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "月份3",
+          "elementType": "text",
+          "bounds": [
+            48,
+            305,
+            61,
+            44
+          ],
+          "content": {
+            "text": "09–10",
+            "fontFamily": "Arial Narrow",
+            "fontSize": 20,
+            "color": "#006968",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "月3",
+          "elementType": "text",
+          "bounds": [
+            111,
+            308,
+            32,
+            39
+          ],
+          "content": {
+            "text": "月",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 14,
+            "color": "#466367",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "工作3",
+          "elementType": "text",
+          "bounds": [
+            156,
+            305,
+            327,
+            44
+          ],
+          "content": {
+            "text": "执行盲测和 72 小时留存试验",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 16,
+            "color": "#092D34",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "横线4",
+          "elementType": "shape",
+          "bounds": [
+            48,
+            356,
+            430,
+            0.8
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#BBCECA"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "月份4",
+          "elementType": "text",
+          "bounds": [
+            48,
+            359,
+            61,
+            44
+          ],
+          "content": {
+            "text": "11–12",
+            "fontFamily": "Arial Narrow",
+            "fontSize": 20,
+            "color": "#006968",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "月4",
+          "elementType": "text",
+          "bounds": [
+            111,
+            362,
+            32,
+            39
+          ],
+          "content": {
+            "text": "月",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 14,
+            "color": "#466367",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "工作4",
+          "elementType": "text",
+          "bounds": [
+            156,
+            359,
+            327,
+            44
+          ],
+          "content": {
+            "text": "交付原型、复核台账和验证报告",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 16,
+            "color": "#092D34",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "留存标准",
+          "elementType": "text",
+          "bounds": [
+            48,
+            418,
+            437,
+            36
+          ],
+          "content": {
+            "text": "每 10 分钟记录一次，432 组中至少完整保留 428 组。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 15,
+            "color": "#C64610",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "页脚线",
+          "elementType": "shape",
+          "bounds": [
+            48,
+            480,
+            434,
+            0.8
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#BBCECA"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "信息来源",
+          "elementType": "text",
+          "bounds": [
+            48,
+            491,
+            384,
+            21
+          ],
+          "content": {
+            "text": "第 5 月仍未获许可则转室内测试。右图为安装示意。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 11.5,
+            "color": "#466367",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "页号",
+          "elementType": "text",
+          "bounds": [
+            433,
+            489,
+            49,
+            24
+          ],
+          "content": {
+            "text": "08 / 10",
+            "fontFamily": "Arial Narrow",
+            "fontSize": 14,
+            "color": "#466367",
+            "bold": false,
+            "align": [
+              "right",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        }
+      ],
+      "background": {
+        "type": "solid",
+        "color": "#F7F6F0"
+      },
+      "notes": "【建议 35 秒】前五个月并行推进许可申请和水槽试验。到第五个月仍未获批，就扩大室内测试，把现场表现标成未验证。获批后再到岸边采样，执行盲测。另做独立的连续七十二小时留存试验，每十分钟一组，预期四百三十二组，至少四百二十八组图像和日志齐全。夜间只验留存。"
+    },
+    {
+      "id": 9,
+      "layout": "budget",
+      "pageType": "budget",
+      "elements": [
+        {
+          "elementId": "分度0",
+          "elementType": "shape",
+          "bounds": [
+            48,
+            33,
+            1.35,
+            14
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#C64610"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度1",
+          "elementType": "shape",
+          "bounds": [
+            54,
+            41,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#C64610"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度2",
+          "elementType": "shape",
+          "bounds": [
+            60,
+            41,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#C64610"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度3",
+          "elementType": "shape",
+          "bounds": [
+            66,
+            41,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#C64610"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度4",
+          "elementType": "shape",
+          "bounds": [
+            72,
+            41,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#C64610"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度5",
+          "elementType": "shape",
+          "bounds": [
+            78,
+            33,
+            1.35,
+            14
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#C64610"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "栏目",
+          "elementType": "text",
+          "bounds": [
+            93,
+            29,
+            350,
+            20
+          ],
+          "content": {
+            "text": "经费申请",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 12.5,
+            "color": "#006968",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "主标题",
+          "elementType": "text",
+          "bounds": [
+            46,
+            65,
+            870,
+            55
+          ],
+          "content": {
+            "text": "18,000 元如何分配？",
+            "fontFamily": "STZhongsong",
+            "fontSize": 33,
+            "color": "#092D34",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.13,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "图表题",
+          "elementType": "text",
+          "bounds": [
+            48,
+            136,
+            315,
+            27
+          ],
+          "content": {
+            "text": "经费分配（元）",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 12,
+            "color": "#466367",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "经费分组",
+          "elementType": "chart",
+          "bounds": [
+            43,
+            174,
+            443,
+            270
+          ],
+          "fontFamily": "Microsoft YaHei",
+          "data": {
+            "cols": [
+              "用途",
+              "预算"
+            ],
+            "rows": [
+              [
+                "两套终端",
+                8800
+              ],
+              [
+                "实验验证",
+                5600
+              ],
+              [
+                "运行与耗材",
+                3600
+              ]
+            ]
+          },
+          "series": [
+            {
+              "type": "bar",
+              "name": "申请额",
+              "encode": {
+                "x": "用途",
+                "y": "预算"
+              }
+            }
+          ],
+          "legend": false,
+          "dataSource": {
+            "status": "demo",
+            "label": "潮尺模拟申报书第四部分"
+          },
+          "style": {
+            "minimum": 0,
+            "maximum": 10000,
+            "majorUnit": 2500,
+            "numberFormat": "#,##0",
+            "dataLabels": true,
+            "fontSize": 13,
+            "pointColors": [
+              "#C64610",
+              "#006968",
+              "#689594"
+            ],
+            "textColor": "#092D34",
+            "gridColor": "#BBCECA",
+            "background": "#F7F6F0"
+          }
+        },
+        {
+          "elementId": "线两套终端",
+          "elementType": "shape",
+          "bounds": [
+            529,
+            144,
+            381,
+            0.8
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#BBCECA"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "两套终端",
+          "elementType": "text",
+          "bounds": [
+            529,
+            152,
+            210,
+            38
+          ],
+          "content": {
+            "text": "两套终端",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 18,
+            "color": "#092D34",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "金额两套终端",
+          "elementType": "text",
+          "bounds": [
+            741,
+            149,
+            167,
+            42
+          ],
+          "content": {
+            "text": "8,800 元",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 18,
+            "color": "#006968",
+            "bold": true,
+            "align": [
+              "right",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "细目两套终端",
+          "elementType": "text",
+          "bounds": [
+            529,
+            193,
+            396,
+            41
+          ],
+          "content": {
+            "text": "采集与计算 5,600 元，防护与供电 3,200 元。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 15,
+            "color": "#466367",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "线实验验证",
+          "elementType": "shape",
+          "bounds": [
+            529,
+            251,
+            381,
+            0.8
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#BBCECA"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "实验验证",
+          "elementType": "text",
+          "bounds": [
+            529,
+            259,
+            210,
+            38
+          ],
+          "content": {
+            "text": "实验验证",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 18,
+            "color": "#092D34",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "金额实验验证",
+          "elementType": "text",
+          "bounds": [
+            741,
+            256,
+            167,
+            42
+          ],
+          "content": {
+            "text": "5,600 元",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 18,
+            "color": "#006968",
+            "bold": true,
+            "align": [
+              "right",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "细目实验验证",
+          "elementType": "text",
+          "bounds": [
+            529,
+            300,
+            396,
+            41
+          ],
+          "content": {
+            "text": "水槽与标定 2,400 元，现场采样 3,200 元。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 15,
+            "color": "#466367",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "线运行与耗材",
+          "elementType": "shape",
+          "bounds": [
+            529,
+            358,
+            381,
+            0.8
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#BBCECA"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "运行与耗材",
+          "elementType": "text",
+          "bounds": [
+            529,
+            366,
+            210,
+            38
+          ],
+          "content": {
+            "text": "运行与耗材",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 18,
+            "color": "#092D34",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "金额运行与耗材",
+          "elementType": "text",
+          "bounds": [
+            741,
+            363,
+            167,
+            42
+          ],
+          "content": {
+            "text": "3,600 元",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 18,
+            "color": "#006968",
+            "bold": true,
+            "align": [
+              "right",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "细目运行与耗材",
+          "elementType": "text",
+          "bounds": [
+            529,
+            407,
+            396,
+            41
+          ],
+          "content": {
+            "text": "存储通信和备件耗材各 1,800 元。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 15,
+            "color": "#466367",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "页脚线",
+          "elementType": "shape",
+          "bounds": [
+            48,
+            480,
+            864,
+            0.8
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#BBCECA"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "信息来源",
+          "elementType": "text",
+          "bounds": [
+            48,
+            491,
+            814,
+            21
+          ],
+          "content": {
+            "text": "项目组预算估算。两套终端一用一备，只部署一个观测点。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 11.5,
+            "color": "#466367",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "页号",
+          "elementType": "text",
+          "bounds": [
+            863,
+            489,
+            49,
+            24
+          ],
+          "content": {
+            "text": "09 / 10",
+            "fontFamily": "Arial Narrow",
+            "fontSize": 14,
+            "color": "#466367",
+            "bold": false,
+            "align": [
+              "right",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        }
+      ],
+      "background": {
+        "type": "solid",
+        "color": "#F7F6F0"
+      },
+      "notes": "【建议 35 秒】本次申请 18,000 元。两套终端合计 8,800 元。一套工作，一套备用，同一时间只做一个点，方便故障时替换。实验验证 5,600 元，其中现场采样按八次往返和运输估算。其余 3,600 元用于存储、通信和备件耗材。以上均为申报估算，采购时再核定价格。"
+    },
+    {
+      "id": 10,
+      "layout": "closing",
+      "pageType": "closing",
+      "elements": [
+        {
+          "elementId": "海堤",
+          "elementType": "image",
+          "bounds": [
+            0,
+            0,
+            960,
+            540
+          ],
+          "src": "media/coast.jpg",
+          "fit": {
+            "mode": "cover"
+          },
+          "raster_reason": "由内置 ImageGen 生成的独立概念示意图，非实测资料。"
+        },
+        {
+          "elementId": "分度0",
+          "elementType": "shape",
+          "bounds": [
+            48,
+            33,
+            1.35,
+            14
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#FF6A27"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度1",
+          "elementType": "shape",
+          "bounds": [
+            54,
+            41,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#FF6A27"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度2",
+          "elementType": "shape",
+          "bounds": [
+            60,
+            41,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#FF6A27"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度3",
+          "elementType": "shape",
+          "bounds": [
+            66,
+            41,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#FF6A27"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度4",
+          "elementType": "shape",
+          "bounds": [
+            72,
+            41,
+            1.35,
+            6
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#FF6A27"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "分度5",
+          "elementType": "shape",
+          "bounds": [
+            78,
+            33,
+            1.35,
+            14
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#FF6A27"
+          },
+          "opacity": 1
+        },
+        {
+          "elementId": "栏目",
+          "elementType": "text",
+          "bounds": [
+            93,
+            29,
+            350,
+            20
+          ],
+          "content": {
+            "text": "预期交付",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 12.5,
+            "color": "#B9D6D3",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "主标题",
+          "elementType": "text",
+          "bounds": [
+            47,
+            105,
+            485,
+            156
+          ],
+          "content": {
+            "text": "每一个读数，\n都经得起回看。",
+            "fontFamily": "STZhongsong",
+            "fontSize": 43,
+            "color": "#FFFFFF",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.13,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "交付",
+          "elementType": "text",
+          "bounds": [
+            50,
+            300,
+            453,
+            85
+          ],
+          "content": {
+            "text": "两套岸基终端，一套复核工具，\n一份保留失败案例的验证报告。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 20,
+            "color": "#FFFFFF",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.32,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "收尾",
+          "elementType": "text",
+          "bounds": [
+            50,
+            462,
+            396,
+            32
+          ],
+          "content": {
+            "text": "潮尺项目组    /    模拟立项答辩",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 14,
+            "color": "#B9D6D3",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "概念图说明",
+          "elementType": "text",
+          "bounds": [
+            50,
+            501,
+            290,
+            20
+          ],
+          "content": {
+            "text": "海岸场景示意",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 11.5,
+            "color": "#B9D6D3",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        }
+      ],
+      "background": {
+        "type": "solid",
+        "color": "#092D34"
+      },
+      "notes": "【建议 25 秒】结项时，各位老师可以从台账里任选一条记录，打开当时的五张照片，核对为什么报数、为什么转给人工，也能看到人工修订前后的变化。我们会提交两套终端、一套复核工具和一份保留失败案例的报告。谢谢各位老师。"
+    }
+  ]
+}

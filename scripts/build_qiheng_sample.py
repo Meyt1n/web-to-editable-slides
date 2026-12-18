@@ -47,6 +47,11 @@ def create_scene(theme, resources, portable):
                            border={"color": palette[style["edge"]], "width": style["edge-width"]})
         elements.append(element)
 
+    def slot(key, box):
+        # The pixel frame and header stay in place when the rectangle is filled.
+        elements.append(dict(elementId=key, elementType="shape", shapeName="rect",
+                             picturePlaceholder=True, bounds=box, fill={"type":"none"}))
+
     def picture(key, box, resource, reason, fit="contain"):
         elements.append({"elementId": key, "bounds": box, "elementType": "image",
                          "src": resources[resource], "fit": {"mode": fit}, "raster_reason": reason})
@@ -146,8 +151,9 @@ def create_scene(theme, resources, portable):
     slots = start("paper", "原论文图与关键机制", "学术调研")
     panel("论文图区", slots["figure"], "论文原图")
     panel("读图区", slots["reading-notes"], "读图重点")
-    shape("论文图占位", slots["figure-image"], "inset", component="chip")
-    label("论文图提示", [67, 259, 504, 49], "按原比例置入论文图版", "subheading", align="center")
+    shape("论文图外框", slots["figure-image"], "inset", component="chip")
+    x, y, w, h = slots["figure-image"]
+    slot("论文图占位", [x+6, y+6, w-12, h-12])
     label("出处图注", [46, 422, 546, 21], "作者 · 年份 · 论文名 · 图号", "caption", align="center")
     for i, value in enumerate(("图中的主要模块", "数据或请求的路径", "与本项目相关的机制")):
         y = 164 + 72 * i
@@ -161,10 +167,11 @@ def create_scene(theme, resources, portable):
     metric("首个响应", slots["kpi"], "120 → 80 ms", "首个响应中位数  ·  示例数据")
     table("实测表", slots["table"], [["指标", "基线", "实验组"], ["P50（ms）", "120", "80"],
                                    ["P95（ms）", "180", "130"], ["完成数", "20 / 20", "20 / 20"]])
-    shape("截图位", slots["screenshot"], "base", component="chip")
+    shape("截图外框", slots["screenshot"], "base", component="chip")
     shape("窗口标题栏", [502, 168, 405, 29], "header-shade")
     label("截图窗口标签", [513, 170, 350, 25], "SYSTEM  /  运行记录", "label", color="light")
-    label("截图占位提示", [515, 246, 380, 57], "在此放对应实机截图", "subheading", color="light", align="center")
+    x, y, w, h = slots["screenshot"]
+    slot("截图位", [x+8, y+42, w-16, h-50])
     label("截图图注", slots["caption"], "图注写明系统版本与截图对应的实验", "caption", align="center")
     finish("示例中首个响应的中位数下降。", "示例数据  ·  正式页注明版本、样本数和计时边界")
 

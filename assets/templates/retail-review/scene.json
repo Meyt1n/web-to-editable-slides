@@ -1,0 +1,2604 @@
+{
+  "version": 1,
+  "title": "拾间家居 · 季度经营复盘",
+  "size": [
+    960,
+    540
+  ],
+  "template_file": "template/template.json",
+  "pages": [
+    {
+      "id": 1,
+      "layout": "verdict",
+      "pageType": "verdict",
+      "background": {
+        "type": "solid",
+        "color": "#201834"
+      },
+      "elements": [
+        {
+          "elementId": "玫红标识",
+          "elementType": "shape",
+          "bounds": [
+            43,
+            43,
+            19,
+            19
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#FFC0D2"
+          }
+        },
+        {
+          "elementId": "品牌",
+          "elementType": "text",
+          "bounds": [
+            77,
+            33,
+            650,
+            36
+          ],
+          "content": {
+            "text": "拾间家居    /    二季度经营复盘",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 17,
+            "color": "#FFFFFF",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "季度",
+          "elementType": "text",
+          "bounds": [
+            790,
+            26,
+            124,
+            48
+          ],
+          "content": {
+            "text": "Q2",
+            "fontFamily": "Arial",
+            "fontSize": 31,
+            "color": "#FFC0D2",
+            "bold": true,
+            "align": [
+              "right",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "横线",
+          "elementType": "shape",
+          "bounds": [
+            43,
+            88,
+            872,
+            1
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#5D546F"
+          }
+        },
+        {
+          "elementId": "主标题",
+          "elementType": "text",
+          "bounds": [
+            38,
+            135,
+            402,
+            193
+          ],
+          "content": {
+            "text": "退货增加，\n先查尺寸。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 61,
+            "color": "#F7F6F4",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.13,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "关键指标",
+          "elementType": "text",
+          "bounds": [
+            461,
+            113,
+            460,
+            199
+          ],
+          "content": {
+            "text": "8.4%",
+            "fontFamily": "Arial",
+            "fontSize": 139,
+            "color": "#FFC0D2",
+            "bold": true,
+            "align": [
+              "right",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "指标名",
+          "elementType": "text",
+          "bounds": [
+            447,
+            312,
+            467,
+            47
+          ],
+          "content": {
+            "text": "二季度退货率，环比上升 2.4 个百分点",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 18,
+            "color": "#F7F6F4",
+            "bold": false,
+            "align": [
+              "right",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "底线",
+          "elementType": "shape",
+          "bounds": [
+            43,
+            417,
+            872,
+            1
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#5D546F"
+          }
+        },
+        {
+          "elementId": "要点",
+          "elementType": "text",
+          "bounds": [
+            43,
+            437,
+            720,
+            52
+          ],
+          "content": {
+            "text": "新增的 72 件退货中，有 54 件被标为「尺寸不合」。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 21,
+            "color": "#F7F6F4",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "来源",
+          "elementType": "text",
+          "bounds": [
+            779,
+            445,
+            135,
+            33
+          ],
+          "content": {
+            "text": "虚构经营案例",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 13,
+            "color": "#FFC0D2",
+            "bold": false,
+            "align": [
+              "right",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        }
+      ],
+      "notes": "两个季度的签收量相同，退货件数从 180 件增至 252 件。今天只请经营会决定一件事，是否先在折叠桌详情页试验新的尺寸说明。"
+    },
+    {
+      "id": 2,
+      "layout": "trend",
+      "pageType": "trend",
+      "background": {
+        "type": "solid",
+        "color": "#F7F6F4"
+      },
+      "elements": [
+        {
+          "elementId": "栏目",
+          "elementType": "text",
+          "bounds": [
+            42,
+            19,
+            665,
+            25
+          ],
+          "content": {
+            "text": "01    变化发生在什么时候",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 13,
+            "color": "#5D546F",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "页号",
+          "elementType": "text",
+          "bounds": [
+            813,
+            18,
+            104,
+            25
+          ],
+          "content": {
+            "text": "02 / 06",
+            "fontFamily": "Arial",
+            "fontSize": 14,
+            "color": "#BC1648",
+            "bold": true,
+            "align": [
+              "right",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "标线",
+          "elementType": "shape",
+          "bounds": [
+            42,
+            53,
+            875,
+            1.3
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#201834"
+          }
+        },
+        {
+          "elementId": "主标题",
+          "elementType": "text",
+          "bounds": [
+            40,
+            64,
+            885,
+            61
+          ],
+          "content": {
+            "text": "退货率连续上升，六月达到 10%",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 31,
+            "color": "#201834",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "页脚线",
+          "elementType": "shape",
+          "bounds": [
+            42,
+            477,
+            875,
+            1
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#CFCBD8"
+          }
+        },
+        {
+          "elementId": "口径",
+          "elementType": "text",
+          "bounds": [
+            42,
+            485,
+            874,
+            32
+          ],
+          "content": {
+            "text": "模拟数据    /    每月签收 1,000 件。按签收月归属，六个月均已观察满 30 天。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 12.5,
+            "color": "#5D546F",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "图名",
+          "elementType": "text",
+          "bounds": [
+            43,
+            139,
+            567,
+            35
+          ],
+          "content": {
+            "text": "签收后 30 天内的退货率",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 16,
+            "color": "#5D546F",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "月度退货率",
+          "elementType": "chart",
+          "bounds": [
+            36,
+            189,
+            589,
+            246
+          ],
+          "fontFamily": "Microsoft YaHei",
+          "data": {
+            "cols": [
+              "分组",
+              "退货率"
+            ],
+            "rows": [
+              [
+                "1 月",
+                0.058
+              ],
+              [
+                "2 月",
+                0.06
+              ],
+              [
+                "3 月",
+                0.062
+              ],
+              [
+                "4 月",
+                0.07
+              ],
+              [
+                "5 月",
+                0.082
+              ],
+              [
+                "6 月",
+                0.1
+              ]
+            ]
+          },
+          "series": [
+            {
+              "type": "line",
+              "name": "退货率",
+              "encode": {
+                "x": "分组",
+                "y": "退货率"
+              },
+              "fill": "#BC1648"
+            }
+          ],
+          "legend": false,
+          "dataSource": {
+            "status": "demo",
+            "label": "拾间家居虚构签收及退货台账"
+          },
+          "style": {
+            "minimum": 0,
+            "maximum": 0.12,
+            "majorUnit": 0.03,
+            "numberFormat": "0%",
+            "labelFormat": "0.0%",
+            "dataLabels": true,
+            "fontSize": 13,
+            "textColor": "#201834",
+            "gridColor": "#CFCBD8",
+            "background": "#F7F6F4"
+          }
+        },
+        {
+          "elementId": "隔线",
+          "elementType": "shape",
+          "bounds": [
+            653,
+            150,
+            1,
+            296
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#CFCBD8"
+          }
+        },
+        {
+          "elementId": "季度0",
+          "elementType": "text",
+          "bounds": [
+            690,
+            143,
+            210,
+            28
+          ],
+          "content": {
+            "text": "一季度",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 16,
+            "color": "#5D546F",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "率0",
+          "elementType": "text",
+          "bounds": [
+            686,
+            169,
+            222,
+            70
+          ],
+          "content": {
+            "text": "6.0%",
+            "fontFamily": "Arial",
+            "fontSize": 50,
+            "color": "#201834",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "量0",
+          "elementType": "text",
+          "bounds": [
+            690,
+            239,
+            221,
+            31
+          ],
+          "content": {
+            "text": "180 件 / 3,000 件",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 15,
+            "color": "#5D546F",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "季度1",
+          "elementType": "text",
+          "bounds": [
+            690,
+            299,
+            210,
+            28
+          ],
+          "content": {
+            "text": "二季度",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 16,
+            "color": "#5D546F",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "率1",
+          "elementType": "text",
+          "bounds": [
+            686,
+            325,
+            222,
+            70
+          ],
+          "content": {
+            "text": "8.4%",
+            "fontFamily": "Arial",
+            "fontSize": 50,
+            "color": "#BC1648",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "量1",
+          "elementType": "text",
+          "bounds": [
+            690,
+            395,
+            221,
+            31
+          ],
+          "content": {
+            "text": "252 件 / 3,000 件",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 15,
+            "color": "#5D546F",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        }
+      ],
+      "notes": "按签收月归属，每月签收一千件。统一看签收后 30 天内完成退货的件数，等六月队列观察满 30 天才出报告。这样月末不会因观察期偏短被低估。"
+    },
+    {
+      "id": 3,
+      "layout": "bridge",
+      "pageType": "bridge",
+      "background": {
+        "type": "solid",
+        "color": "#F7F6F4"
+      },
+      "elements": [
+        {
+          "elementId": "栏目",
+          "elementType": "text",
+          "bounds": [
+            42,
+            19,
+            665,
+            25
+          ],
+          "content": {
+            "text": "02    拆解新增退货",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 13,
+            "color": "#5D546F",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "页号",
+          "elementType": "text",
+          "bounds": [
+            813,
+            18,
+            104,
+            25
+          ],
+          "content": {
+            "text": "03 / 06",
+            "fontFamily": "Arial",
+            "fontSize": 14,
+            "color": "#BC1648",
+            "bold": true,
+            "align": [
+              "right",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "标线",
+          "elementType": "shape",
+          "bounds": [
+            42,
+            53,
+            875,
+            1.3
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#201834"
+          }
+        },
+        {
+          "elementId": "主标题",
+          "elementType": "text",
+          "bounds": [
+            40,
+            64,
+            885,
+            61
+          ],
+          "content": {
+            "text": "每多退四件，就有三件与尺寸有关",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 31,
+            "color": "#201834",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "页脚线",
+          "elementType": "shape",
+          "bounds": [
+            42,
+            477,
+            875,
+            1
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#CFCBD8"
+          }
+        },
+        {
+          "elementId": "口径",
+          "elementType": "text",
+          "bounds": [
+            42,
+            485,
+            874,
+            32
+          ],
+          "content": {
+            "text": "模拟数据    /    按每件退货的首要原因归类，一件只计一次。增量占比的分母是 72 件。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 12.5,
+            "color": "#5D546F",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "原因拆解",
+          "elementType": "table",
+          "bounds": [
+            363,
+            152,
+            554,
+            285
+          ],
+          "rows": [
+            [
+              {
+                "text": "退货主因",
+                "fontFamily": "Microsoft YaHei",
+                "fontSize": 15,
+                "bold": true,
+                "color": "#F7F6F4",
+                "fill": {
+                  "type": "solid",
+                  "color": "#201834"
+                },
+                "align": [
+                  "center",
+                  "middle"
+                ]
+              },
+              {
+                "text": "一季度",
+                "fontFamily": "Microsoft YaHei",
+                "fontSize": 15,
+                "bold": true,
+                "color": "#F7F6F4",
+                "fill": {
+                  "type": "solid",
+                  "color": "#201834"
+                },
+                "align": [
+                  "center",
+                  "middle"
+                ]
+              },
+              {
+                "text": "二季度",
+                "fontFamily": "Microsoft YaHei",
+                "fontSize": 15,
+                "bold": true,
+                "color": "#F7F6F4",
+                "fill": {
+                  "type": "solid",
+                  "color": "#201834"
+                },
+                "align": [
+                  "center",
+                  "middle"
+                ]
+              },
+              {
+                "text": "增量",
+                "fontFamily": "Microsoft YaHei",
+                "fontSize": 15,
+                "bold": true,
+                "color": "#F7F6F4",
+                "fill": {
+                  "type": "solid",
+                  "color": "#201834"
+                },
+                "align": [
+                  "center",
+                  "middle"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "尺寸不合",
+                "fontFamily": "Microsoft YaHei",
+                "fontSize": 16,
+                "bold": true,
+                "color": "#BC1648",
+                "fill": {
+                  "type": "solid",
+                  "color": "#EEECF4"
+                },
+                "align": [
+                  "center",
+                  "middle"
+                ]
+              },
+              {
+                "text": "62",
+                "fontFamily": "Microsoft YaHei",
+                "fontSize": 16,
+                "bold": true,
+                "color": "#BC1648",
+                "fill": {
+                  "type": "solid",
+                  "color": "#EEECF4"
+                },
+                "align": [
+                  "center",
+                  "middle"
+                ]
+              },
+              {
+                "text": "116",
+                "fontFamily": "Microsoft YaHei",
+                "fontSize": 16,
+                "bold": true,
+                "color": "#BC1648",
+                "fill": {
+                  "type": "solid",
+                  "color": "#EEECF4"
+                },
+                "align": [
+                  "center",
+                  "middle"
+                ]
+              },
+              {
+                "text": "+54",
+                "fontFamily": "Microsoft YaHei",
+                "fontSize": 16,
+                "bold": true,
+                "color": "#BC1648",
+                "fill": {
+                  "type": "solid",
+                  "color": "#EEECF4"
+                },
+                "align": [
+                  "center",
+                  "middle"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "颜色差异",
+                "fontFamily": "Microsoft YaHei",
+                "fontSize": 16,
+                "bold": false,
+                "color": "#201834",
+                "fill": {
+                  "type": "solid",
+                  "color": "#FFFFFF"
+                },
+                "align": [
+                  "center",
+                  "middle"
+                ]
+              },
+              {
+                "text": "35",
+                "fontFamily": "Microsoft YaHei",
+                "fontSize": 16,
+                "bold": false,
+                "color": "#201834",
+                "fill": {
+                  "type": "solid",
+                  "color": "#FFFFFF"
+                },
+                "align": [
+                  "center",
+                  "middle"
+                ]
+              },
+              {
+                "text": "42",
+                "fontFamily": "Microsoft YaHei",
+                "fontSize": 16,
+                "bold": false,
+                "color": "#201834",
+                "fill": {
+                  "type": "solid",
+                  "color": "#FFFFFF"
+                },
+                "align": [
+                  "center",
+                  "middle"
+                ]
+              },
+              {
+                "text": "+7",
+                "fontFamily": "Microsoft YaHei",
+                "fontSize": 16,
+                "bold": false,
+                "color": "#201834",
+                "fill": {
+                  "type": "solid",
+                  "color": "#FFFFFF"
+                },
+                "align": [
+                  "center",
+                  "middle"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "质量问题",
+                "fontFamily": "Microsoft YaHei",
+                "fontSize": 16,
+                "bold": false,
+                "color": "#201834",
+                "fill": {
+                  "type": "solid",
+                  "color": "#EEECF4"
+                },
+                "align": [
+                  "center",
+                  "middle"
+                ]
+              },
+              {
+                "text": "50",
+                "fontFamily": "Microsoft YaHei",
+                "fontSize": 16,
+                "bold": false,
+                "color": "#201834",
+                "fill": {
+                  "type": "solid",
+                  "color": "#EEECF4"
+                },
+                "align": [
+                  "center",
+                  "middle"
+                ]
+              },
+              {
+                "text": "55",
+                "fontFamily": "Microsoft YaHei",
+                "fontSize": 16,
+                "bold": false,
+                "color": "#201834",
+                "fill": {
+                  "type": "solid",
+                  "color": "#EEECF4"
+                },
+                "align": [
+                  "center",
+                  "middle"
+                ]
+              },
+              {
+                "text": "+5",
+                "fontFamily": "Microsoft YaHei",
+                "fontSize": 16,
+                "bold": false,
+                "color": "#201834",
+                "fill": {
+                  "type": "solid",
+                  "color": "#EEECF4"
+                },
+                "align": [
+                  "center",
+                  "middle"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "其他",
+                "fontFamily": "Microsoft YaHei",
+                "fontSize": 16,
+                "bold": false,
+                "color": "#201834",
+                "fill": {
+                  "type": "solid",
+                  "color": "#FFFFFF"
+                },
+                "align": [
+                  "center",
+                  "middle"
+                ]
+              },
+              {
+                "text": "33",
+                "fontFamily": "Microsoft YaHei",
+                "fontSize": 16,
+                "bold": false,
+                "color": "#201834",
+                "fill": {
+                  "type": "solid",
+                  "color": "#FFFFFF"
+                },
+                "align": [
+                  "center",
+                  "middle"
+                ]
+              },
+              {
+                "text": "39",
+                "fontFamily": "Microsoft YaHei",
+                "fontSize": 16,
+                "bold": false,
+                "color": "#201834",
+                "fill": {
+                  "type": "solid",
+                  "color": "#FFFFFF"
+                },
+                "align": [
+                  "center",
+                  "middle"
+                ]
+              },
+              {
+                "text": "+6",
+                "fontFamily": "Microsoft YaHei",
+                "fontSize": 16,
+                "bold": false,
+                "color": "#201834",
+                "fill": {
+                  "type": "solid",
+                  "color": "#FFFFFF"
+                },
+                "align": [
+                  "center",
+                  "middle"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "合计（件）",
+                "fontFamily": "Microsoft YaHei",
+                "fontSize": 16,
+                "bold": true,
+                "color": "#201834",
+                "fill": {
+                  "type": "solid",
+                  "color": "#EEECF4"
+                },
+                "align": [
+                  "center",
+                  "middle"
+                ]
+              },
+              {
+                "text": "180",
+                "fontFamily": "Microsoft YaHei",
+                "fontSize": 16,
+                "bold": true,
+                "color": "#201834",
+                "fill": {
+                  "type": "solid",
+                  "color": "#EEECF4"
+                },
+                "align": [
+                  "center",
+                  "middle"
+                ]
+              },
+              {
+                "text": "252",
+                "fontFamily": "Microsoft YaHei",
+                "fontSize": 16,
+                "bold": true,
+                "color": "#201834",
+                "fill": {
+                  "type": "solid",
+                  "color": "#EEECF4"
+                },
+                "align": [
+                  "center",
+                  "middle"
+                ]
+              },
+              {
+                "text": "+72",
+                "fontFamily": "Microsoft YaHei",
+                "fontSize": 16,
+                "bold": true,
+                "color": "#201834",
+                "fill": {
+                  "type": "solid",
+                  "color": "#EEECF4"
+                },
+                "align": [
+                  "center",
+                  "middle"
+                ]
+              }
+            ]
+          ],
+          "columnWidths": [
+            0.31,
+            0.23,
+            0.23,
+            0.23
+          ],
+          "rowHeights": [
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666666
+          ]
+        },
+        {
+          "elementId": "聚焦",
+          "elementType": "shape",
+          "bounds": [
+            42,
+            152,
+            297,
+            285
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#201834"
+          }
+        },
+        {
+          "elementId": "增量占比",
+          "elementType": "text",
+          "bounds": [
+            60,
+            162,
+            270,
+            111
+          ],
+          "content": {
+            "text": "75%",
+            "fontFamily": "Arial",
+            "fontSize": 77,
+            "color": "#FFC0D2",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "公式",
+          "elementType": "text",
+          "bounds": [
+            67,
+            271,
+            262,
+            38
+          ],
+          "content": {
+            "text": "54 件 ÷ 72 件",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 18,
+            "color": "#FFFFFF",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "分隔",
+          "elementType": "shape",
+          "bounds": [
+            66,
+            328,
+            244,
+            1
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#5D546F"
+          }
+        },
+        {
+          "elementId": "说明",
+          "elementType": "text",
+          "bounds": [
+            67,
+            338,
+            249,
+            83
+          ],
+          "content": {
+            "text": "占全部退货的 46%，\n占新增退货的 75%。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 16,
+            "color": "#FFFFFF",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.34,
+            "wrap": false
+          }
+        }
+      ],
+      "notes": "每件退货只归一个主因。尺寸原因从 62 件增至 116 件，增加 54 件，占全部增量的四分之三。这个比例描述的是新增件数，不是全部退货的构成。"
+    },
+    {
+      "id": 4,
+      "layout": "focus",
+      "pageType": "focus",
+      "background": {
+        "type": "solid",
+        "color": "#F7F6F4"
+      },
+      "elements": [
+        {
+          "elementId": "栏目",
+          "elementType": "text",
+          "bounds": [
+            42,
+            19,
+            665,
+            25
+          ],
+          "content": {
+            "text": "03    找到首批试验商品",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 13,
+            "color": "#5D546F",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "页号",
+          "elementType": "text",
+          "bounds": [
+            813,
+            18,
+            104,
+            25
+          ],
+          "content": {
+            "text": "04 / 06",
+            "fontFamily": "Arial",
+            "fontSize": 14,
+            "color": "#BC1648",
+            "bold": true,
+            "align": [
+              "right",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "标线",
+          "elementType": "shape",
+          "bounds": [
+            42,
+            53,
+            875,
+            1.3
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#201834"
+          }
+        },
+        {
+          "elementId": "主标题",
+          "elementType": "text",
+          "bounds": [
+            40,
+            64,
+            885,
+            61
+          ],
+          "content": {
+            "text": "折叠桌一款，就占全部新增退货的一半",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 31,
+            "color": "#201834",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "页脚线",
+          "elementType": "shape",
+          "bounds": [
+            42,
+            477,
+            875,
+            1
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#CFCBD8"
+          }
+        },
+        {
+          "elementId": "口径",
+          "elementType": "text",
+          "bounds": [
+            42,
+            485,
+            874,
+            32
+          ],
+          "content": {
+            "text": "模拟数据    /    柱高是尺寸不合的新增退货件数，三类合计 54 件。缺少分品类签收量，暂不比较品类退货率。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 12.5,
+            "color": "#5D546F",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "图名",
+          "elementType": "text",
+          "bounds": [
+            42,
+            140,
+            520,
+            33
+          ],
+          "content": {
+            "text": "各品类尺寸不合退货增量（件）",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 16,
+            "color": "#5D546F",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "尺寸增量",
+          "elementType": "chart",
+          "bounds": [
+            38,
+            185,
+            503,
+            258
+          ],
+          "fontFamily": "Microsoft YaHei",
+          "data": {
+            "cols": [
+              "分组",
+              "新增件数"
+            ],
+            "rows": [
+              [
+                "折叠桌",
+                36
+              ],
+              [
+                "置物架",
+                12
+              ],
+              [
+                "边几",
+                6
+              ]
+            ]
+          },
+          "series": [
+            {
+              "type": "bar",
+              "name": "新增件数",
+              "encode": {
+                "x": "分组",
+                "y": "新增件数"
+              },
+              "fill": "#BC1648"
+            }
+          ],
+          "legend": false,
+          "dataSource": {
+            "status": "demo",
+            "label": "拾间家居虚构签收及退货台账"
+          },
+          "style": {
+            "minimum": 0,
+            "maximum": 50,
+            "majorUnit": 10,
+            "numberFormat": "0",
+            "labelFormat": "0",
+            "dataLabels": true,
+            "fontSize": 13,
+            "textColor": "#201834",
+            "gridColor": "#CFCBD8",
+            "background": "#F7F6F4",
+            "pointColors": [
+              "#BC1648",
+              "#5D546F",
+              "#CFCBD8"
+            ]
+          }
+        },
+        {
+          "elementId": "试验商品",
+          "elementType": "text",
+          "bounds": [
+            580,
+            156,
+            332,
+            46
+          ],
+          "content": {
+            "text": "先改折叠桌详情页",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 23,
+            "color": "#201834",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "变化",
+          "elementType": "text",
+          "bounds": [
+            580,
+            210,
+            334,
+            38
+          ],
+          "content": {
+            "text": "26 件增至 62 件，增加 36 件。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 17,
+            "color": "#BC1648",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "分隔",
+          "elementType": "shape",
+          "bounds": [
+            580,
+            274,
+            331,
+            1
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#CFCBD8"
+          }
+        },
+        {
+          "elementId": "假设",
+          "elementType": "text",
+          "bounds": [
+            580,
+            291,
+            335,
+            33
+          ],
+          "content": {
+            "text": "待验证的解释",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 16,
+            "color": "#5D546F",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "说明",
+          "elementType": "text",
+          "bounds": [
+            580,
+            337,
+            350,
+            82
+          ],
+          "content": {
+            "text": "顾客可能看到了桌面尺寸，\n却没算上拉开椅子的空间。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 19,
+            "color": "#201834",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.32,
+            "wrap": false
+          }
+        }
+      ],
+      "notes": "按商品再拆一次。折叠桌从 26 件上升到 62 件，增量是 36 件。现有台账没有分商品签收量，暂时无法判断哪款的退货率最高。先挑影响件数最大的商品验证。"
+    },
+    {
+      "id": 5,
+      "layout": "prototype",
+      "pageType": "prototype",
+      "background": {
+        "type": "solid",
+        "color": "#F7F6F4"
+      },
+      "elements": [
+        {
+          "elementId": "栏目",
+          "elementType": "text",
+          "bounds": [
+            42,
+            19,
+            665,
+            25
+          ],
+          "content": {
+            "text": "04    详情页改版草图",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 13,
+            "color": "#5D546F",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "页号",
+          "elementType": "text",
+          "bounds": [
+            813,
+            18,
+            104,
+            25
+          ],
+          "content": {
+            "text": "05 / 06",
+            "fontFamily": "Arial",
+            "fontSize": 14,
+            "color": "#BC1648",
+            "bold": true,
+            "align": [
+              "right",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "标线",
+          "elementType": "shape",
+          "bounds": [
+            42,
+            53,
+            875,
+            1.3
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#201834"
+          }
+        },
+        {
+          "elementId": "主标题",
+          "elementType": "text",
+          "bounds": [
+            40,
+            64,
+            885,
+            61
+          ],
+          "content": {
+            "text": "让顾客量一下拉开椅子后的空间",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 31,
+            "color": "#201834",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "页脚线",
+          "elementType": "shape",
+          "bounds": [
+            42,
+            477,
+            875,
+            1
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#CFCBD8"
+          }
+        },
+        {
+          "elementId": "口径",
+          "elementType": "text",
+          "bounds": [
+            42,
+            485,
+            874,
+            32
+          ],
+          "content": {
+            "text": "模拟数据    /    商品和使用场景为示意。椅后空间按示例估算，实际需按自家家具测量。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 12.5,
+            "color": "#5D546F",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "纸面",
+          "elementType": "shape",
+          "bounds": [
+            42,
+            148,
+            458,
+            298
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#EEECF4"
+          }
+        },
+        {
+          "elementId": "桌面",
+          "elementType": "shape",
+          "bounds": [
+            151,
+            191,
+            216,
+            108
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#201834"
+          }
+        },
+        {
+          "elementId": "桌面字",
+          "elementType": "text",
+          "bounds": [
+            157,
+            227,
+            204,
+            38
+          ],
+          "content": {
+            "text": "桌面",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 17,
+            "color": "#F7F6F4",
+            "bold": true,
+            "align": [
+              "center",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "长",
+          "elementType": "text",
+          "bounds": [
+            175,
+            151,
+            168,
+            33
+          ],
+          "content": {
+            "text": "120 cm",
+            "fontFamily": "Arial",
+            "fontSize": 16,
+            "color": "#201834",
+            "bold": true,
+            "align": [
+              "center",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "宽",
+          "elementType": "text",
+          "bounds": [
+            381,
+            227,
+            85,
+            38
+          ],
+          "content": {
+            "text": "60 cm",
+            "fontFamily": "Arial",
+            "fontSize": 16,
+            "color": "#201834",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "指示0",
+          "elementType": "shape",
+          "bounds": [
+            151.0,
+            404,
+            11,
+            2
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#BC1648"
+          }
+        },
+        {
+          "elementId": "指示1",
+          "elementType": "shape",
+          "bounds": [
+            166.7,
+            404,
+            11,
+            2
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#BC1648"
+          }
+        },
+        {
+          "elementId": "指示2",
+          "elementType": "shape",
+          "bounds": [
+            182.4,
+            404,
+            11,
+            2
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#BC1648"
+          }
+        },
+        {
+          "elementId": "指示3",
+          "elementType": "shape",
+          "bounds": [
+            198.1,
+            404,
+            11,
+            2
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#BC1648"
+          }
+        },
+        {
+          "elementId": "指示4",
+          "elementType": "shape",
+          "bounds": [
+            213.8,
+            404,
+            11,
+            2
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#BC1648"
+          }
+        },
+        {
+          "elementId": "指示5",
+          "elementType": "shape",
+          "bounds": [
+            229.5,
+            404,
+            11,
+            2
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#BC1648"
+          }
+        },
+        {
+          "elementId": "指示6",
+          "elementType": "shape",
+          "bounds": [
+            245.2,
+            404,
+            11,
+            2
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#BC1648"
+          }
+        },
+        {
+          "elementId": "指示7",
+          "elementType": "shape",
+          "bounds": [
+            260.9,
+            404,
+            11,
+            2
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#BC1648"
+          }
+        },
+        {
+          "elementId": "指示8",
+          "elementType": "shape",
+          "bounds": [
+            276.6,
+            404,
+            11,
+            2
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#BC1648"
+          }
+        },
+        {
+          "elementId": "指示9",
+          "elementType": "shape",
+          "bounds": [
+            292.29999999999995,
+            404,
+            11,
+            2
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#BC1648"
+          }
+        },
+        {
+          "elementId": "指示10",
+          "elementType": "shape",
+          "bounds": [
+            308.0,
+            404,
+            11,
+            2
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#BC1648"
+          }
+        },
+        {
+          "elementId": "指示11",
+          "elementType": "shape",
+          "bounds": [
+            323.7,
+            404,
+            11,
+            2
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#BC1648"
+          }
+        },
+        {
+          "elementId": "指示12",
+          "elementType": "shape",
+          "bounds": [
+            339.4,
+            404,
+            11,
+            2
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#BC1648"
+          }
+        },
+        {
+          "elementId": "指示13",
+          "elementType": "shape",
+          "bounds": [
+            355.1,
+            404,
+            11,
+            2
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#BC1648"
+          }
+        },
+        {
+          "elementId": "椅子",
+          "elementType": "shape",
+          "bounds": [
+            216,
+            329,
+            86,
+            57
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#BC1648"
+          }
+        },
+        {
+          "elementId": "座位",
+          "elementType": "text",
+          "bounds": [
+            218,
+            342,
+            82,
+            30
+          ],
+          "content": {
+            "text": "椅子",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 14,
+            "color": "#FFFFFF",
+            "bold": true,
+            "align": [
+              "center",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "范围",
+          "elementType": "text",
+          "bounds": [
+            150,
+            410,
+            234,
+            28
+          ],
+          "content": {
+            "text": "示例后移 60 cm",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 13,
+            "color": "#BC1648",
+            "bold": true,
+            "align": [
+              "center",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "对照名",
+          "elementType": "text",
+          "bounds": [
+            551,
+            154,
+            310,
+            31
+          ],
+          "content": {
+            "text": "原版",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 15,
+            "color": "#5D546F",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "对照",
+          "elementType": "text",
+          "bounds": [
+            551,
+            192,
+            350,
+            47
+          ],
+          "content": {
+            "text": "仅列商品长、宽、高。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 21,
+            "color": "#201834",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "分割",
+          "elementType": "shape",
+          "bounds": [
+            551,
+            256,
+            365,
+            1
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#CFCBD8"
+          }
+        },
+        {
+          "elementId": "新版名",
+          "elementType": "text",
+          "bounds": [
+            551,
+            275,
+            345,
+            31
+          ],
+          "content": {
+            "text": "试验版",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 15,
+            "color": "#BC1648",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "新版",
+          "elementType": "text",
+          "bounds": [
+            551,
+            320,
+            358,
+            88
+          ],
+          "content": {
+            "text": "加一张俯视示意图，\n提示顾客量出椅后空间。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 21,
+            "color": "#201834",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.28,
+            "wrap": false
+          }
+        }
+      ],
+      "notes": "示意页沿用模拟商品尺寸。桌面长一百二十厘米，深六十厘米。椅子后移六十厘米仅是这一场景的示意值，不同家具仍应以实际测量为准。"
+    },
+    {
+      "id": 6,
+      "layout": "decision",
+      "pageType": "decision",
+      "background": {
+        "type": "solid",
+        "color": "#F7F6F4"
+      },
+      "elements": [
+        {
+          "elementId": "栏目",
+          "elementType": "text",
+          "bounds": [
+            42,
+            19,
+            665,
+            25
+          ],
+          "content": {
+            "text": "05    经营会决议",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 13,
+            "color": "#5D546F",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "页号",
+          "elementType": "text",
+          "bounds": [
+            813,
+            18,
+            104,
+            25
+          ],
+          "content": {
+            "text": "06 / 06",
+            "fontFamily": "Arial",
+            "fontSize": 14,
+            "color": "#BC1648",
+            "bold": true,
+            "align": [
+              "right",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "标线",
+          "elementType": "shape",
+          "bounds": [
+            42,
+            53,
+            875,
+            1.3
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#201834"
+          }
+        },
+        {
+          "elementId": "主标题",
+          "elementType": "text",
+          "bounds": [
+            40,
+            64,
+            885,
+            61
+          ],
+          "content": {
+            "text": "申请两周试投，观察满 30 天后再决策",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 31,
+            "color": "#201834",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "页脚线",
+          "elementType": "shape",
+          "bounds": [
+            42,
+            477,
+            875,
+            1
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#CFCBD8"
+          }
+        },
+        {
+          "elementId": "口径",
+          "elementType": "text",
+          "bounds": [
+            42,
+            485,
+            874,
+            32
+          ],
+          "content": {
+            "text": "模拟数据    /    本页为试验计划。样本量不足则延长，结论同时报告两组分母与不确定性。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 12.5,
+            "color": "#5D546F",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "分割0",
+          "elementType": "shape",
+          "bounds": [
+            42,
+            144,
+            871,
+            1
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#CFCBD8"
+          }
+        },
+        {
+          "elementId": "阶段0",
+          "elementType": "text",
+          "bounds": [
+            43,
+            156,
+            177,
+            51
+          ],
+          "content": {
+            "text": "上线前",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 18,
+            "color": "#201834",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "负责人0",
+          "elementType": "text",
+          "bounds": [
+            233,
+            157,
+            97,
+            50
+          ],
+          "content": {
+            "text": "商品组",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 16,
+            "color": "#5D546F",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "行动0",
+          "elementType": "text",
+          "bounds": [
+            344,
+            156,
+            574,
+            51
+          ],
+          "content": {
+            "text": "核实图示尺寸，数据组预先确定样本量和停止条件。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 15.5,
+            "color": "#201834",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "分割1",
+          "elementType": "shape",
+          "bounds": [
+            42,
+            222,
+            871,
+            1
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#CFCBD8"
+          }
+        },
+        {
+          "elementId": "阶段1",
+          "elementType": "text",
+          "bounds": [
+            43,
+            234,
+            177,
+            51
+          ],
+          "content": {
+            "text": "第 1–2 周",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 18,
+            "color": "#201834",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "负责人1",
+          "elementType": "text",
+          "bounds": [
+            233,
+            235,
+            97,
+            50
+          ],
+          "content": {
+            "text": "运营组",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 16,
+            "color": "#5D546F",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "行动1",
+          "elementType": "text",
+          "bounds": [
+            344,
+            234,
+            574,
+            51
+          ],
+          "content": {
+            "text": "访客随机等分，固定版本。价格和投放渠道保持一致。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 15.5,
+            "color": "#201834",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "分割2",
+          "elementType": "shape",
+          "bounds": [
+            42,
+            300,
+            871,
+            1
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#CFCBD8"
+          }
+        },
+        {
+          "elementId": "阶段2",
+          "elementType": "text",
+          "bounds": [
+            43,
+            312,
+            177,
+            51
+          ],
+          "content": {
+            "text": "签收后 30 天",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 18,
+            "color": "#201834",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "负责人2",
+          "elementType": "text",
+          "bounds": [
+            233,
+            313,
+            97,
+            50
+          ],
+          "content": {
+            "text": "数据组",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 16,
+            "color": "#5D546F",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "行动2",
+          "elementType": "text",
+          "bounds": [
+            344,
+            312,
+            574,
+            51
+          ],
+          "content": {
+            "text": "比较两组尺寸退货件数占签收件数的比例，同时看支付转化。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 15.5,
+            "color": "#201834",
+            "bold": false,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        },
+        {
+          "elementId": "决策底",
+          "elementType": "shape",
+          "bounds": [
+            42,
+            388,
+            874,
+            64
+          ],
+          "shapeName": "rect",
+          "fill": {
+            "type": "solid",
+            "color": "#201834"
+          }
+        },
+        {
+          "elementId": "决策",
+          "elementType": "text",
+          "bounds": [
+            61,
+            394,
+            831,
+            50
+          ],
+          "content": {
+            "text": "尺寸退货率下降且支付转化未跌破预设底线，才考虑扩大范围。",
+            "fontFamily": "Microsoft YaHei",
+            "fontSize": 19,
+            "color": "#FFFFFF",
+            "bold": true,
+            "align": [
+              "left",
+              "middle"
+            ],
+            "lineHeight": 1.08,
+            "wrap": false
+          }
+        }
+      ],
+      "notes": "先由数据组根据基线确定样本量、最小可检测变化和停止条件。按访客随机固定版本，同时看访问到支付的转化和签收后退货表现。样本不足或区间跨越预设阈值时继续观察。"
+    }
+  ]
+}

@@ -1,5 +1,37 @@
 # 从“可打开”检查到“可编辑、可阅读”
 
+## 实际渲染与风险页
+
+先对最终文件做结构检查。Windows PowerPoint 可按下面的命令导图，目录与报告使用新路径。
+
+```powershell
+python scripts/check_pptx.py output/deck.pptx
+./scripts/render_pptx_windows.ps1 -InputPptx output/deck.pptx -OutputDir output/rendered -Width 1280
+python scripts/visual_check.py output/deck.pptx --rendered output/rendered --output output/visual.json
+```
+
+- 导图报告记录文件与每页 PNG 的 SHA-256，以及 PowerPoint 测得的文字宽高、行数和表格单元格信息。文件与导图不匹配要重新渲染。缺少报告时查看 `render_binding`，不能把未绑定的图片当成最终版的验收证明。
+- `review_pages` 列出需优先复核的页面。检查超出边界、文字溢出、内容框重叠、裁切、标题变化和异常换行。阈值仅用于提示，刻意叠放或标题变体可能触发。无警告时也要逐页看图，核对留白、遮挡、字号与阅读顺序。
+- 没有播放器时可以省略 `--rendered` 做几何预检。完整流程的 `qa-skeleton` 也会带出检查提示。改动内容、另存或嵌入字体后应重新导图。用临时字体设计时，交付前撤销注册，在不传 `-FontMap` 的情况下再次打开文件。若字体替换引起挤压，调整字体或版式并重查。
+
+## 从单页读到连续页面
+
+- `low_local_contrast` 只在实际导图与文件对应且提供文字坐标时启用。以文字区域的亮度中位数估算背景，和显式 RGB 字色比较。粗体笔画可能占据过半采样点。当框外两像素处至少 80% 的样本与框内最常见的颜色相同，且该颜色在框内占比至少 25% 时，优先用这种底色。估算比值低于 2.6 时提示检查。花纹、粗体和局部亮斑都可能影响判断，未覆盖主题色、旋转文本、表格或图表内部文字。不要用这个数宣称通过无障碍认证。
+- `repeated_placement` 提示连续三页的主要图表、照片或表格都在同一侧。若内容是逐项对照，保持相同坐标有助于阅读。否则可把其中一页改为主数字配明细、全幅细节或前后对照。
+- 先看整套缩略图，再放大看标题压图、头顶与动作边界、折线标签以及图表单位。实际图像语义仍需逐页确认。
+
+## 改稿或换字体后的前后对比
+
+使用相同版本的 PowerPoint 和相同导出尺寸，分别导出原稿到 `before`、新稿到 `after`。局部编辑时指定 `edit_pptx.py` 写出的正式修改报告。
+
+```powershell
+python scripts/visual_check.py revised.pptx --rendered after --baseline before --edit-report changes.json --output comparison.json
+```
+
+对比核验两份 PPTX 的摘要与对应 PNG。`changed_pages` 包含实际导图发生变化的页面，备注改动不计入允许改变画面的页码。`unexpected_pages` 非空时检查失败，先定位非目标页变化，再决定如何修复。目标页仍需检查同页的其他对象。图片摘要可能因导出环境或编码差异变化，需看图确认。
+
+检查字体时，先用指定字体导出基准图，再关闭临时字体注册，用最终文件重新导出。省略 `--edit-report`，此时只比较两次导出，不强制限定允许变化的页码。`text_metrics_changed` 标出同名文字行数改变，或宽高变化同时超过 2 pt 和 5% 的位置。复核数字与单位、标题折行和表格。这个提示不直接证明发生了字体替换。
+
 ## 每页先看图
 
 查看缩略总览确认风格、密度和章节顺序，再放大检查正文、脸部/产品遮挡、边界、裁切、换行和对齐。页面越密集，越要在真正使用的字体和目标软件中渲染。

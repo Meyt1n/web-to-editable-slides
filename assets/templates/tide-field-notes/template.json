@@ -1,0 +1,219 @@
+{
+  "schema_version": "1.0",
+  "origin": "native",
+  "id": "tide-field-notes",
+  "version": "1.0",
+  "title": "潮尺 海岸观测手册",
+  "canvas": [
+    960,
+    540
+  ],
+  "palette": {
+    "ink": "#092D34",
+    "teal": "#006968",
+    "paper": "#F7F6F0",
+    "white": "#FFFFFF",
+    "orange": "#FF6A27",
+    "rust": "#C64610",
+    "light": "#B9D6D3",
+    "gray": "#466367",
+    "rule": "#BBCECA"
+  },
+  "resources": {
+    "fonts": {
+      "Microsoft YaHei": {
+        "system_font": true
+      },
+      "STZhongsong": {
+        "system_font": true
+      },
+      "Arial Narrow": {
+        "system_font": true
+      }
+    }
+  },
+  "typography": {
+    "heading": {
+      "family": "STZhongsong",
+      "size": 34
+    },
+    "body": {
+      "family": "Microsoft YaHei",
+      "size": 18
+    },
+    "number": {
+      "family": "Arial Narrow",
+      "size": 58
+    }
+  },
+  "references": [],
+  "components": {
+    "grid": {
+      "margin": 48,
+      "column": 72
+    },
+    "ticks": {
+      "step": 6,
+      "major": 5
+    },
+    "caption": {
+      "size": 12
+    }
+  },
+  "layouts": {
+    "cover": {
+      "slots": {
+        "image": [
+          0,
+          0,
+          960,
+          540
+        ],
+        "name": [
+          45,
+          130,
+          408,
+          135
+        ]
+      }
+    },
+    "question": {
+      "slots": {
+        "staff": [
+          0,
+          0,
+          432,
+          540
+        ],
+        "story": [
+          480,
+          72,
+          435,
+          412
+        ]
+      }
+    },
+    "device": {
+      "slots": {
+        "diagram": [
+          0,
+          0,
+          960,
+          540
+        ],
+        "header": [
+          47,
+          45,
+          866,
+          70
+        ]
+      }
+    },
+    "decision": {
+      "slots": {
+        "sample": [
+          47,
+          196,
+          539,
+          210
+        ],
+        "notes": [
+          633,
+          155,
+          280,
+          255
+        ]
+      }
+    },
+    "calibration": {
+      "slots": {
+        "lab": [
+          0,
+          0,
+          548,
+          366
+        ],
+        "text": [
+          590,
+          84,
+          328,
+          390
+        ]
+      }
+    },
+    "sampling": {
+      "slots": {
+        "allocation": [
+          48,
+          142,
+          864,
+          110
+        ],
+        "chart": [
+          48,
+          306,
+          864,
+          135
+        ]
+      }
+    },
+    "acceptance": {
+      "slots": {
+        "metrics": [
+          47,
+          120,
+          866,
+          322
+        ]
+      }
+    },
+    "calendar": {
+      "slots": {
+        "schedule": [
+          48,
+          133,
+          422,
+          290
+        ],
+        "site": [
+          528,
+          0,
+          432,
+          540
+        ]
+      }
+    },
+    "budget": {
+      "slots": {
+        "chart": [
+          45,
+          160,
+          448,
+          259
+        ],
+        "details": [
+          536,
+          135,
+          373,
+          306
+        ]
+      }
+    },
+    "closing": {
+      "slots": {
+        "image": [
+          0,
+          0,
+          960,
+          540
+        ],
+        "statement": [
+          48,
+          110,
+          452,
+          237
+        ]
+      }
+    }
+  }
+}

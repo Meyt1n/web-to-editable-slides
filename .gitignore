@@ -14,3 +14,6 @@ Thumbs.db
 ~$*
 run-local.json
 node_modules/
+
+# Local project evidence is never part of the public demo.
+/examples/research-engineering-defense/

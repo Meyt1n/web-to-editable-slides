@@ -34,6 +34,8 @@ from pptx.util import Pt
 
 from build_demo import write_project
 from check_pptx import inspect
+from check_content import content_errors
+from picture_fit import crop_cover,validate_fit
 from native_motion import add_timing,animation_plan
 from prepare_fonts import CATALOG, prepare
 from template_pack import inside,load_template
@@ -66,6 +68,8 @@ def solid(fill,cfg,opacity=1):
 def format_text(frame,content):
     if not isinstance(content.get('text'),str):raise ValueError('Text must be a plain string')
     frame.clear();frame.word_wrap=content.get('wrap',True)
+    if content.get('direction')=='vertical':
+        frame._txBody.bodyPr.set('vert','eaVert')
     frame.margin_left=frame.margin_right=frame.margin_top=frame.margin_bottom=0
     align=content.get('align',['left','middle'])
     frame.vertical_anchor={'top':MSO_ANCHOR.TOP,'middle':MSO_ANCHOR.MIDDLE,'bottom':MSO_ANCHOR.BOTTOM}[align[1]]
@@ -211,6 +215,7 @@ def format_chart(chart,element,family):
         plot=chart.plots[0];plot.has_data_labels=True;labels=plot.data_labels
         labels.show_value=True;labels.show_legend_key=False;labels.show_category_name=False;labels.show_series_name=False
         if element['series'][0]['type']=='bar':labels.position=XL_DATA_LABEL_POSITION.OUTSIDE_END
+        if element['series'][0]['type']=='line':labels.position=XL_DATA_LABEL_POSITION.ABOVE
         labels.font.name=family;labels.font.size=Pt(style.get('fontSize',14))
         if 'textColor' in style:labels.font.color.rgb=color(style['textColor'])
         labels.number_format=style.get('labelFormat',style.get('numberFormat','0.##'));labels.number_format_is_linked=False
@@ -274,7 +279,7 @@ def validate(scene,root):
                 with Image.open(source) as image:
                     if image.format not in ['PNG','JPEG']:raise ValueError('Use PNG/JPEG assets for this renderer')
                     image.verify()
-                if e.get('fit',{}).get('mode','contain') not in ['cover','contain']:raise ValueError('Unsupported image fit')
+                validate_fit(e.get('fit',{}))
             if e['elementType']=='shape' and e.get('shapeName','rect') not in ['rect','roundRect','ellipse','custom']:raise ValueError('Unsupported native shape')
             if e['elementType']=='table':
                 rows=e['rows'];widths=e['columnWidths'];heights=e['rowHeights']
@@ -286,8 +291,12 @@ def validate(scene,root):
             contents=[e['content']] if e['elementType']=='text' else [cell for row in e['rows'] for cell in row] if e['elementType']=='table' else []
             for content in contents:
                 if not isinstance(content,dict):raise ValueError('Text/cells must be style objects')
-                allowed={'text','fontFamily','fontSize','color','bold','align','lineHeight','wrap'}|({'fill'} if e['elementType']=='table' else set())
+                allowed={'text','fontFamily','fontSize','color','bold','align','lineHeight','wrap','direction'}|({'fill'} if e['elementType']=='table' else set())
                 if set(content)-allowed:raise ValueError('Unsupported text/cell style fields')
+                if content.get('direction','horizontal') not in ('horizontal','vertical'):
+                    raise ValueError('Text direction must be horizontal or vertical')
+                if e['elementType']=='table' and 'direction' in content:
+                    raise ValueError('Text direction is supported for text boxes only')
                 if not isinstance(content.get('text',''),str):raise ValueError('Only plain text is supported')
                 number(content.get('fontSize',22),True);number(content.get('lineHeight',1.15),True);color(content.get('color','#222222'))
                 align=content.get('align',['left','middle'])
@@ -324,7 +333,8 @@ def build(scene_file:Path,output:Path)->Path:
     aliases={family:family for family in local_fonts}
     aliases.update({font['requested_family']:font['family'] for font in pack['fonts']})
     mapping={family:'media/fonts/'+path for family,path in pack['font_map'].items()}
-    (output/'pages').mkdir();(output/'references').mkdir()
+    (output/'pages').mkdir(parents=True)
+    (output/'references').mkdir()
     shutil.copytree(inside(root,scene['template_file']).parent,output/'template')
     prs=Presentation();prs.slide_width=Pt(scene.get('size',[960,540])[0]);prs.slide_height=Pt(scene.get('size',[960,540])[1]);prs.core_properties.title=scene['title'];prs.core_properties.author='';prs.core_properties.last_modified_by=''
     specs=[];report=[]
@@ -360,8 +370,7 @@ def build(scene_file:Path,output:Path)->Path:
                 cover=e.get('fit',{}).get('mode','contain')=='cover'
                 if cover:
                     shape=slide.shapes.add_picture(str(dest),*args)
-                    if iw/ih>w/h:shape.crop_left=shape.crop_right=(1-(w/h)/(iw/ih))/2
-                    else:shape.crop_top=shape.crop_bottom=(1-(iw/ih)/(w/h))/2
+                    crop_cover(shape,iw,ih,w,h,e['fit'])
                 else:
                     scale=min(w/iw,h/ih);rw,rh=iw*scale,ih*scale
                     shape=slide.shapes.add_picture(str(dest),Pt(x+(w-rw)/2),Pt(y+(h-rh)/2),width=Pt(rw),height=Pt(rh))
@@ -385,7 +394,11 @@ def build(scene_file:Path,output:Path)->Path:
                 chart=shape.chart;chart.has_legend=bool(e.get('legend',len(e['series'])>1))
                 for series,cfg in zip(chart.series,e['series']):
                     if cfg.get('fill'):
-                        series.format.fill.solid();series.format.fill.fore_color.rgb=color(cfg['fill'])
+                        if kind_chart=='line':
+                            series.format.line.color.rgb=color(cfg['fill'])
+                            series.format.line.width=Pt(2.5)
+                        else:
+                            series.format.fill.solid();series.format.fill.fore_color.rgb=color(cfg['fill'])
                 format_chart(chart,e,aliases.get(e.get('fontFamily','Noto Sans SC'),e.get('fontFamily','Noto Sans SC')))
             # python-pptx preset shapes otherwise inherit theme effects (often a shadow).
             if kind not in ['table','chart']:shape.shadow.inherit=False
@@ -412,6 +425,9 @@ def build(scene_file:Path,output:Path)->Path:
     for name,data in [('font-map.json',mapping),('scene.json',source_scene),('editability-report.json',report),('structure-report.json',inspect(deck,require_fade=True))]:
         (output/name).write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
     if not inspect(deck,require_fade=True)['ok']:raise ValueError('Export failed structure validation; inspect structure-report.json')
+    differences = content_errors(source_scene, deck)
+    if differences:
+        raise ValueError('Exported data mismatch: ' + '; '.join(differences))
     return deck
 
 

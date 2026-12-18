@@ -93,7 +93,7 @@ def validate_template(data:dict,root:Path|None=None)->dict:
     if catalog_families:
         catalog_font_files(catalog_families)
     references=data.get('references',[])
-    if not isinstance(references,list) or not references or any(not isinstance(r,dict) or
+    if not isinstance(references,list) or (not references and data.get('origin') != 'native') or any(not isinstance(r,dict) or
             not isinstance(r.get('id'),str) or not r['id'].strip() or not r.get('file') for r in references):
         raise ValueError('A reference-derived template must identify its source images')
     if len({r['id'] for r in references})!=len(references):

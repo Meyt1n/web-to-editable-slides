@@ -33,7 +33,7 @@ imagegen默认走Codex内置工具，不创建OpenAI客户端、不另起API调�
 
 ## 执行到底与恢复
 
-读取[自动流程](automation.md)，由Codex设计brief和逐页提示词，实际调用imagegen，自己查看每次结果，提取模板并写scene。脚本返回`call_imagegen/inspect_reference_image/write_template_and_scene`时，是给Codex的下一步动作，不是给使用者的待办。
+先按 SKILL.md 选择路径。模板复用、局部编辑和已有图片无需额外生图。需要逐页验收时读取[自动流程](automation.md)，登记原图或按需生成参考，查看实际结果后提取模板并写场景。脚本返回`call_imagegen/inspect_reference_image/write_template_and_scene`时，是给Codex的下一步动作，不是给使用者的待办。
 
 长任务恢复时先读当前任务的brief、workflow和`status`，从已有进度继续；不要因为上下文切换而重新生成全部图片。已确定的主题、风格、素材授权和用户回答持续有效。生成图片必须复制到工作区项目后再引用，不能只留在Codex自动缓存中。
 

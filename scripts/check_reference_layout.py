@@ -16,6 +16,7 @@ from pptx import Presentation
 from pptx.enum.shapes import MSO_SHAPE_TYPE
 
 from template_pack import inside
+from check_content import content_errors
 
 
 KINDS={'text':{'text'},'image':{'image'},'table':{'table'},'chart':{'chart'},
@@ -66,8 +67,9 @@ def check(scene_file,review_file=None,pptx=None,*,tolerance=0.015):
         raise ValueError('Scene requires positive canvas dimensions')
     actual_size,actual_pages=_actual_pages(pptx) if pptx else (None,None)
     report=dict(ok=True,errors=[],pages=[],tolerance=tolerance,
-        scope='Declared region geometry, object types and source asset/prompt hashes; Codex must separately inspect reference, artwork, fonts, cropping and actual rendered output')
-    if actual_pages is not None and len(actual_pages)!=len(scene['pages']):report['errors'].append('Actual PPTX slide count differs from scene')
+        scope='Native table values, chart caches, declared region geometry, object types and source asset/prompt hashes; Codex must separately inspect reference, artwork, fonts, cropping and actual rendered output')
+    if pptx:
+        report['errors'].extend(content_errors(scene, pptx))
     if actual_size and abs((actual_size[0]/actual_size[1])/(size[0]/size[1])-1)>0.015:report['errors'].append('Actual PPTX aspect ratio differs from scene')
     for index,page in enumerate(scene['pages']):
         sid=page['id'];prefix=f'Page {sid}: ';errors=[];regions=[]
@@ -131,8 +133,9 @@ def check(scene_file,review_file=None,pptx=None,*,tolerance=0.015):
                 if any(delta>tolerance for delta in deltas):errors.append(label+': '+rid+' position/size differs from reference region')
         inspect_elements(page['elements'],size,'scene')
         if actual_pages is not None and index<len(actual_pages):inspect_elements(actual_pages[index],actual_size,'pptx')
+        errors.extend(e[len(prefix):] for e in report['errors'] if e.startswith(prefix))
         report['pages'].append(dict(id=sid,reference_crop=crop,reference_frame=frame,regions=regions,ok=not errors))
-        report['errors'].extend(prefix+e for e in errors)
+        report['errors'].extend(prefix+e for e in errors if prefix+e not in report['errors'])
     report['ok']=not report['errors']
     return report
 
