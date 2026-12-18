@@ -117,6 +117,22 @@ flowchart LR
 
 ## 实际效果
 
+### 用同一份材料试排不同版式
+
+左边是《拾间家居》原来的季度复盘，右边是围绕“桌子放得下，椅子呢？”重新设计的版本。封面用 PowerPoint 形状画桌椅，正文把 72 件新增退货逐一点出，方案页再从上方看拉椅空间。
+
+![家居复盘封面、退货构成与商品页改版前后](examples/layout-studio/comparison.jpg)
+
+[八页全览](examples/layout-studio/preview.jpg) · [同题六种构图](examples/layout-studio/variants.jpg) · [原创设计与输入格式](references/original-composition.md)
+
+```powershell
+python examples/layout-studio/retail.py --output-dir output/retail-story
+python scripts/layout_studio.py examples/layout-studio/share.json --explore --output-dir output/options
+python scripts/layout_studio.py output/options/brief.json --pick 1 4 --output-dir output/selected
+```
+
+第二条命令给同一组数字试排点阵、比例条和分数，再把其中的 54 件按商品拆开。第三条命令选第一种构图和拆解页，另存可编辑的两页稿。也能给同一张图片试排竖排展签和横幅图版。原有七套模板仍可独立调用。
+
 ### 三种模拟委托的 PowerPoint 实际导图
 
 ![运动路演、青瓷展和家居退货复盘分别采用运动摄影、器物展册与原生数据图表](assets/templates/preview-projects.jpg)

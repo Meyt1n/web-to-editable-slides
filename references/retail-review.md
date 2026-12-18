@@ -17,4 +17,6 @@
 
 换数时检查图表工作簿、右侧注释、原生表格与备注。折线采用 0 至 1 的小数，展示为百分比。试验方案仅说明下一步，不能写成已经降低退货。
 
+还可对照[同一委托的八页原创稿](../examples/layout-studio/preview.jpg)与[新旧三页](../examples/layout-studio/comparison.jpg)。原稿适合快速查表，八页稿围绕“拉开椅子占多大地方”组织，保留可编辑折线、表格和讲者备注。[重建方法与设计取舍](original-composition.md)。
+
 以上为虚构项目。新建样稿可运行 `python scripts/template_library.py build retail-review --output-dir output/retail-review`，换电脑后需重新检查系统字体和实际导图。

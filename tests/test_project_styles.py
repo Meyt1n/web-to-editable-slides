@@ -97,5 +97,26 @@ class ProjectStyles(unittest.TestCase):
         self.assertAlmostEqual(contrast_hint(im,im.size,metric,[run]),21)
 
 
+    def test_dense_text_uses_confirmed_background_only(self):
+        prs = Presentation()
+        s = prs.slides.add_slide(prs.slide_layouts[6]).shapes.add_textbox(Pt(20),Pt(20),Pt(95),Pt(18))
+        s.text = '栏目'
+        run = s.text_frame.paragraphs[0].runs[0]
+        metric = dict(text_left=20,text_top=20,text_width=95,text_height=18)
+        run.font.color.rgb = RGBColor(212,229,222)
+        im = Image.new('RGB',(160,100),(20,46,63))
+        # Bold strokes plus antialiased edges cover 60% of the sampling grid.
+        for i in range(19):
+            for j in range(9):
+                if i%5>=2:
+                    im.putpixel((22+5*i,21+2*j), (149+i,166+i,166+i))
+        self.assertGreater(contrast_hint(im,im.size,metric,[run]),9)
+        run.font.color.rgb = RGBColor(64,91,103)
+        self.assertLess(contrast_hint(im,im.size,metric,[run]),2.6)
+        # The neighboring panel must not stand in for a different local fill.
+        im.paste((75,90,105),(20,20,115,38))
+        self.assertLess(contrast_hint(im,im.size,metric,[run]),1.2)
+
+
 if __name__=='__main__':
     unittest.main()

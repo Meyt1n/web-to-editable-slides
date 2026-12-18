@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 import json
+from collections import Counter
 from itertools import combinations
 from pathlib import Path
 import math
@@ -57,15 +58,24 @@ def contrast_hint(pixels, size, metric, runs):
 
     # Sample a grid across the rendered text envelope, using median luminance
     # to reduce the influence of glyphs. Includes imagery behind the text.
-    samples = []
-    for i in range(19):
-        for j in range(9):
-            px,py = int(x+w*(i+.5)/19), int(y+h*(j+.5)/9)
-            if 0<=px<pixels.width and 0<=py<pixels.height:
-                samples.append(lum(pixels.getpixel((px,py))))
+    xs = [int(x+w*(i+.5)/19) for i in range(19)]
+    ys = [int(y+h*(j+.5)/9) for j in range(9)]
+    def sample(points):
+        return [pixels.getpixel((u,v)) for u,v in points
+                if 0<=u<pixels.width and 0<=v<pixels.height]
+
+    samples = sample((u,v) for u in xs for v in ys)
     if len(samples)<85:
         return None
-    paper = sorted(samples)[len(samples)//2]
+    # Dense, bold glyphs can cover most grid intersections. Trust the margin
+    # only if its flat color is also the most common color inside the text.
+    edge = sample([(u,v) for u in xs for v in (int(y)-2,int(y+h)+2)] +
+                  [(u,v) for u in (int(x)-2,int(x+w)+2) for v in ys])
+    color, hits = Counter(samples).most_common(1)[0]
+    if len(edge)>=28 and edge.count(color)>=.8*len(edge) and hits>=.25*len(samples):
+        paper = lum(color)
+    else:
+        paper = sorted(map(lum,samples))[len(samples)//2]
     ink = lum(colors.pop())
     return (max(paper,ink)+.05)/(min(paper,ink)+.05)
 
