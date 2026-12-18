@@ -1,0 +1,79 @@
+[
+  {
+    "id": "tide-field-notes",
+    "name": "潮尺 · 海岸观测手册",
+    "tags": [
+      "潮尺",
+      "海洋",
+      "立项",
+      "项目申报",
+      "设备",
+      "科考",
+      "工业设计",
+      "水利",
+      "海岸",
+      "观测",
+      "工程立项答辩"
+    ],
+    "density": "中",
+    "motion": "静态对照五帧数据，按页淡入",
+    "guide": "tide-field-notes.md",
+    "preview": "references/preview.jpg"
+  },
+  {
+    "id": "engineering-defense",
+    "name": "科研与工程答辩",
+    "tags": [
+      "大创",
+      "答辩",
+      "工程",
+      "项目结项",
+      "科研",
+      "原型",
+      "竞赛",
+      "测试结果",
+      "实验报告"
+    ],
+    "density": "中高",
+    "motion": "流程逐步揭示，指标静态",
+    "guide": "research-engineering-defense.md",
+    "preview": "references/preview.png"
+  },
+  {
+    "id": "qiheng-pixel",
+    "name": "启衡灰紫像素",
+    "tags": [
+      "启衡",
+      "像素",
+      "AIOS",
+      "操作系统",
+      "实机截图",
+      "计算机系统",
+      "调度",
+      "延迟",
+      "学术汇报"
+    ],
+    "density": "高",
+    "motion": "架构分层揭示，对照数据同步出现",
+    "guide": "qiheng-pixel.md",
+    "preview": "references/preview.jpg"
+  },
+  {
+    "id": "fieldwork-scrapbook",
+    "name": "旧纸访谈剪贴簿",
+    "tags": [
+      "旧纸",
+      "剪贴簿",
+      "社会实践",
+      "访谈",
+      "走访",
+      "田野",
+      "调研",
+      "相册"
+    ],
+    "density": "中",
+    "motion": "问答分步出现，照片保持稳定",
+    "guide": "fieldwork-scrapbook.md",
+    "preview": "references/preview.jpg"
+  }
+]

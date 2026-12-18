@@ -34,6 +34,7 @@ from pptx.util import Pt
 
 from build_demo import write_project
 from check_pptx import inspect
+from check_content import content_errors
 from native_motion import add_timing,animation_plan
 from prepare_fonts import CATALOG, prepare
 from template_pack import inside,load_template
@@ -324,7 +325,8 @@ def build(scene_file:Path,output:Path)->Path:
     aliases={family:family for family in local_fonts}
     aliases.update({font['requested_family']:font['family'] for font in pack['fonts']})
     mapping={family:'media/fonts/'+path for family,path in pack['font_map'].items()}
-    (output/'pages').mkdir();(output/'references').mkdir()
+    (output/'pages').mkdir(parents=True)
+    (output/'references').mkdir()
     shutil.copytree(inside(root,scene['template_file']).parent,output/'template')
     prs=Presentation();prs.slide_width=Pt(scene.get('size',[960,540])[0]);prs.slide_height=Pt(scene.get('size',[960,540])[1]);prs.core_properties.title=scene['title'];prs.core_properties.author='';prs.core_properties.last_modified_by=''
     specs=[];report=[]
@@ -412,6 +414,9 @@ def build(scene_file:Path,output:Path)->Path:
     for name,data in [('font-map.json',mapping),('scene.json',source_scene),('editability-report.json',report),('structure-report.json',inspect(deck,require_fade=True))]:
         (output/name).write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
     if not inspect(deck,require_fade=True)['ok']:raise ValueError('Export failed structure validation; inspect structure-report.json')
+    differences = content_errors(source_scene, deck)
+    if differences:
+        raise ValueError('Exported data mismatch: ' + '; '.join(differences))
     return deck
 
 

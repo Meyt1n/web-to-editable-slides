@@ -1,4 +1,4 @@
 interface:
-  display_name: "Codex自动设计可编辑PPT"
-  short_description: "还原参考排版，制作可编辑 PPT、旧纸访谈或灰紫像素模板及图片放映版"
-  default_prompt: "使用 $web-to-editable-slides 制作 PPT。有参考图时保留原布局并重建可编辑内容。按指定风格选用旧纸剪贴簿或启衡式灰紫像素模板。检查实际 PPTX，按需求交付演示稿、源工程和预览。"
+  display_name: "可编辑 PPT 设计与改稿"
+  short_description: "从主题、参考图或已有 PPT 制作可编辑幻灯片，支持模板选型、精准改稿和导图检查"
+  default_prompt: "使用 $web-to-editable-slides 按我的资料制作或修改可编辑 PPT，保留指定版式，检查最终导图并交付文件。"

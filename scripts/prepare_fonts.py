@@ -73,7 +73,14 @@ def prepare(requests: list, output: Path, catalog_path: Path = CATALOG) -> dict:
                 simplified_chinese = 1 << 18
                 if getattr(os2, 'ulCodePageRange1', 0) & simplified_chinese == 0 and os2.version >= 1:
                     os2.ulCodePageRange1 |= simplified_chinese
-            if axes:font=instantiateVariableFont(font,axes,inplace=True,optimize=True,updateFontNames=True)
+            if axes:
+                try:
+                    font=instantiateVariableFont(font,axes,inplace=False,optimize=True,updateFontNames=True)
+                except ValueError as exc:
+                    # A legal intermediate weight may have no named STAT entry.
+                    if 'Cannot find Axis Values' not in str(exc):
+                        raise
+                    font=instantiateVariableFont(font,axes,inplace=True,optimize=True,updateFontNames=False)
             original=font['name'].getDebugName(1)
             actual,subset_id=name_subset(font,family,item['sha256'],supported,axes)
             flags=font['OS/2'].fsType

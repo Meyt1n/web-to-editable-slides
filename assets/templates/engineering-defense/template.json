@@ -1,0 +1,235 @@
+{
+  "schema_version": "1.0",
+  "id": "engineering-defense",
+  "version": "1.0.0",
+  "origin": "native",
+  "title": "科研与工程答辩",
+  "canvas": [
+    960,
+    540
+  ],
+  "palette": {
+    "ink": "#102D48",
+    "blue": "#175CB8",
+    "muted": "#486480",
+    "line": "#BED3E5",
+    "paper": "#F5F9FE",
+    "white": "#FFFFFF",
+    "tint": "#E3EFFD",
+    "warm": "#F9EFD5"
+  },
+  "resources": {
+    "fonts": {
+      "Noto Sans SC": {
+        "catalog_font": true
+      },
+      "Barlow Condensed": {
+        "catalog_font": true
+      }
+    }
+  },
+  "typography": {
+    "heading": {
+      "family": "Noto Sans SC",
+      "size": 32
+    },
+    "cover": {
+      "family": "Noto Sans SC",
+      "size": 51
+    },
+    "body": {
+      "family": "Noto Sans SC",
+      "size": 18
+    },
+    "caption": {
+      "family": "Noto Sans SC",
+      "size": 13
+    },
+    "label": {
+      "family": "Noto Sans SC",
+      "size": 15
+    },
+    "metric": {
+      "family": "Barlow Condensed",
+      "size": 58
+    }
+  },
+  "references": [],
+  "components": {
+    "header": {
+      "tag": [
+        44,
+        22,
+        736,
+        23
+      ],
+      "title": [
+        42,
+        51,
+        864,
+        57
+      ],
+      "rule": [
+        44,
+        118,
+        870,
+        1
+      ]
+    },
+    "footer": {
+      "rule": [
+        44,
+        480,
+        870,
+        1
+      ],
+      "source": [
+        44,
+        489,
+        855,
+        30
+      ]
+    }
+  },
+  "layouts": {
+    "cover": {
+      "description": "项目与关键结果",
+      "slots": {
+        "title": [
+          46,
+          122,
+          485,
+          157
+        ],
+        "subtitle": [
+          48,
+          300,
+          476,
+          78
+        ],
+        "chart": [
+          542,
+          158,
+          363,
+          252
+        ]
+      }
+    },
+    "method": {
+      "description": "说明控制流程与边界",
+      "slots": {
+        "steps": [
+          [
+            45,
+            164,
+            260,
+            212
+          ],
+          [
+            349,
+            164,
+            260,
+            212
+          ],
+          [
+            653,
+            164,
+            260,
+            212
+          ]
+        ],
+        "note": [
+          45,
+          397,
+          868,
+          57
+        ]
+      }
+    },
+    "prototype": {
+      "description": "实验布置与可替换现场图",
+      "slots": {
+        "photo": [
+          45,
+          149,
+          484,
+          281
+        ],
+        "caption": [
+          45,
+          434,
+          484,
+          32
+        ],
+        "details": [
+          [
+            567,
+            147,
+            348,
+            94
+          ],
+          [
+            567,
+            254,
+            348,
+            94
+          ],
+          [
+            567,
+            361,
+            348,
+            94
+          ]
+        ]
+      }
+    },
+    "results": {
+      "description": "实验数据与可编辑对照表",
+      "slots": {
+        "metric": [
+          45,
+          183,
+          265,
+          96
+        ],
+        "table": [
+          342,
+          169,
+          571,
+          221
+        ],
+        "note": [
+          45,
+          413,
+          868,
+          44
+        ]
+      }
+    },
+    "limitations": {
+      "description": "失败情形及下一步验证",
+      "slots": {
+        "items": [
+          [
+            45,
+            149,
+            869,
+            92
+          ],
+          [
+            45,
+            255,
+            869,
+            92
+          ],
+          [
+            45,
+            361,
+            869,
+            92
+          ]
+        ]
+      }
+    }
+  }
+}

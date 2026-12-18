@@ -1,5 +1,19 @@
 # 从“可打开”检查到“可编辑、可阅读”
 
+## 实际渲染与风险页
+
+先对最终文件做结构检查。Windows PowerPoint 可按下面的命令导图，目录与报告使用新路径。
+
+```powershell
+python scripts/check_pptx.py output/deck.pptx
+./scripts/render_pptx_windows.ps1 -InputPptx output/deck.pptx -OutputDir output/rendered -Width 1280
+python scripts/visual_check.py output/deck.pptx --rendered output/rendered --output output/visual.json
+```
+
+- 导图报告记录文件与每页 PNG 的 SHA-256，以及 PowerPoint 测得的文字宽高、行数和表格单元格信息。文件与导图不匹配要重新渲染。缺少报告时查看 `render_binding`，不能把未绑定的图片当成最终版的验收证明。
+- `review_pages` 列出需优先复核的页面。检查超出边界、文字溢出、内容框重叠、裁切、标题变化和异常换行。阈值仅用于提示，刻意叠放或标题变体可能触发。无警告时也要逐页看图，核对留白、遮挡、字号与阅读顺序。
+- 没有播放器时可以省略 `--rendered` 做几何预检。完整流程的 `qa-skeleton` 也会带出检查提示。改动内容、另存或嵌入字体后应重新导图。用临时字体设计时，交付前撤销注册，在不传 `-FontMap` 的情况下再次打开文件。若字体替换引起挤压，调整字体或版式并重查。
+
 ## 每页先看图
 
 查看缩略总览确认风格、密度和章节顺序，再放大检查正文、脸部/产品遮挡、边界、裁切、换行和对齐。页面越密集，越要在真正使用的字体和目标软件中渲染。

@@ -1,34 +1,42 @@
 # Web to Editable Slides
 
-**面向 Codex 的自动 PPT 制作 Skill：给出主题，Codex 自己设计、生图、看图，再交付可编辑幻灯片。**
+**用 Codex 把项目资料做成可编辑的 PowerPoint，也能直接改已有 PPTX 中的文字、图片、表格和图表。**
 
 [![CI](https://github.com/Meyt1n/web-to-editable-slides/actions/workflows/validate.yml/badge.svg)](https://github.com/Meyt1n/web-to-editable-slides/actions/workflows/validate.yml) · [MIT](LICENSE) · [开始使用](#开始使用) · [实际效果](#实际效果) · [开发与验证](#开发与验证)
 
-你描述用途、受众和主题，Codex 按需询问少量问题，随后自主规划内容、编写逐页提示词、调用内置 imagegen、查看生成结果、提取模板，并重建为原生文字、图形、表格和独立图片。
+从[四套模板、30 种页型](references/template-library.md)中选页，按参考图还原，或从主题开始设计。默认交付 PPTX、源工程、预览和可编辑性报告。已有成稿可[只修改指定对象](references/local-edit.md)。
 
-默认交付 **PPTX、完整源工程、实际预览和可编辑性报告**。已有参考图或 PPT 时，也可以直接从复刻、优化或局部修改开始。
+![虚构立项答辩《潮尺》的 PowerPoint 实际导图，含封面、结构分解、五帧演算和现场试验计划](assets/templates/tide-field-notes/references/preview.jpg)
 
-![Codex 自动制作的四页「修补日」PowerPoint 实际预览](examples/auto-workshop/preview.jpg)
-
-上图是实际 PowerPoint 导图。该例的提示词、生成参考图、一次纠偏重试、模板、场景与验收记录均保留在[完整试跑](examples/auto-workshop/README.md)中。
+《潮尺》模拟了一场六分钟的科研立项答辩。设备和现场均为概念示意，文字、五帧数据表和经费图表可直接编辑。[模板与页型](references/tide-field-notes.md) · [实际导图检查](references/verification.md)
 
 ## 开始使用
 
-在 Codex 中安装仓库根目录的 Skill：
+在 Codex 对话中使用 `$skill-installer` 安装仓库根目录的 Skill。
 
 ```text
 $skill-installer 从 https://github.com/Meyt1n/web-to-editable-slides 安装这个技能，技能位于仓库根目录。
 ```
 
-安装后，直接描述你要做的 PPT：
+安装为个人 Skill 后，本机的其他 Codex 项目也能调用它。在 Codex 输入框中键入 `$` 并选择 `web-to-editable-slides`，再输入制作需求。
 
 ```text
-使用 $web-to-editable-slides，制作一套「社区修补工作坊」介绍PPT。
+$web-to-editable-slides 制作一套「社区修补工作坊」介绍 PPT。
 面向社区组织者，约6页，用于现场讲解，风格温暖简洁。
 其他设计由你决定，必要时集中问我几个问题。
 ```
 
-Codex 会继续完成提示词、生图、看图、模板提取、重建和检查。你不需要先去网页版生成图片、手工编写 JSON 或逐步运行脚本，也不用另配视觉模型或提供 API Key。
+已有逐页参考图时，可以上传附件并直接指定还原要求。
+
+```text
+$web-to-editable-slides 把附件中的参考图按顺序做成可编辑 PPT，保留原版式。
+```
+
+如果技能列表里还没有出现 `web-to-editable-slides`，重启 Codex 后再输入 `$` 查找。[Codex Skill 官方文档](https://learn.chatgpt.com/docs/build-skills)
+
+Codex 会按需选模板、准备配图并检查导出结果。你不需要先去网页版生成图片、手工编写 JSON 或逐步运行脚本，也不用另配视觉模型或提供 API Key。
+
+做立项答辩时可以指定「用潮尺风格，先讲现场难题，再用一组模拟输入解释算法，分开写目标和实测结果」。已有实验结果时可选择[科研结项模板](references/research-engineering-defense.md)。
 
 做系统设计或课程实测汇报时，可以指定「用启衡 AIOS 的灰紫学术像素风」。模板包含毛笔标题、点阵短标签、阶梯卡片和数据配实机截图的版式。需要跨电脑放映时，也可直接要求每页一张图的 PPT。 [查看启衡式模板](references/qiheng-pixel.md) · [图片版流程](references/verification.md#图片放映版)
 
@@ -37,13 +45,21 @@ Codex 会继续完成提示词、生图、看图、模板提取、重建和检�
 <details>
 <summary>手动安装</summary>
 
-也可以克隆到 Codex 的用户技能目录：
+可以把本地 Skill 目录放到 `~/.agents/skills/web-to-editable-slides/`。Windows 上对应 `%USERPROFILE%\.agents\skills\web-to-editable-slides\`。在该目录下直接保留 `SKILL.md` 及其配套脚本、参考说明和素材。
+
+在 macOS、Linux 或 Git Bash 中，可以用 Git 克隆到个人技能目录。
 
 ```bash
 git clone https://github.com/Meyt1n/web-to-editable-slides.git ~/.agents/skills/web-to-editable-slides
 ```
 
-已有安装保留原位置，避免建立同名副本。安装与发现规则见 [OpenAI 官方 Skills 文档](https://learn.chatgpt.com/docs/build-skills)。
+在 Windows PowerShell 中，可以用 `$env:USERPROFILE` 定位个人技能目录。
+
+```powershell
+git clone https://github.com/Meyt1n/web-to-editable-slides.git (Join-Path $env:USERPROFILE '.agents\skills\web-to-editable-slides')
+```
+
+已有安装时沿用原位置，避免出现同名 Skill。
 
 </details>
 
@@ -51,7 +67,7 @@ git clone https://github.com/Meyt1n/web-to-editable-slides.git ~/.agents/skills/
 
 | 你提供什么 | Codex 会做什么 | 示例要求 |
 |---|---|---|
-| 主题、资料或大纲 | 规划方案，自己生成参考图，再重建与验收 | 「做一套6页的产品介绍，其他设计由你决定」 |
+| 主题、资料或大纲 | 选用模板或定制代表页，按需生图，再编译与验收 | 「做一套6页的产品介绍，其他设计由你决定」 |
 | 逐页参考图及原提示词（如有） | 提取共性模板，保留对应页的排版、字体层级与阅读顺序 | 「按附件顺序复刻，文字和流程尽量原生可编辑」 |
 | 已有 PPT | 沿用现有风格修改、增页，或学习字体、背景与动画 | 「保持这份PPT的风格，补两页实施计划」 |
 
@@ -65,6 +81,7 @@ git clone https://github.com/Meyt1n/web-to-editable-slides.git ~/.agents/skills/
 flowchart LR
     A[主题与资料] --> B[集中沟通与方案推荐]
     R[逐页参考图] --> B
+    B -->|复用模板| E[原生重建]
     B -->|从主题创作| C[内置imagegen生成参考图]
     B -->|已有逐页参考| D[锁定版式与图文区域]
     C --> D
@@ -99,6 +116,18 @@ flowchart LR
 动画选型与公开源码研究见[动画设计](references/motion-design.md)，六页可运行样本见[动画小样](examples/motion-lab/README.md)。PowerPoint嵌字或另存后，自动流程会比较动画目标、效果、点击组和时序，避免文件能打开却丢失动画。
 
 ## 实际效果
+
+### 科研立项与工程结项
+
+[潮尺](references/tide-field-notes.md)有 10 种页型，支持按对象名称替换 6 张独立配图。[工程结项](references/research-engineering-defense.md)用虚构照明实验演示 5 种基础页型，包括原生图表、方法流程和原型照片位。
+
+```powershell
+python scripts/template_library.py list --query "立项答辩"
+python scripts/template_library.py build tide-field-notes --output-dir output/tide
+python scripts/template_library.py build engineering-defense --output-dir output/experiment
+```
+
+[按需选页与换图](references/template-library.md) · [只改现有成稿](references/local-edit.md) · [社区修补工作坊从生图到验收的完整试跑](examples/auto-workshop/README.md)
 
 ### 启衡 AIOS 灰紫像素模板样例
 
@@ -151,6 +180,8 @@ python -m unittest discover -s tests -v
 python scripts/auto_deck.py compile examples/auto-workshop/project --output-dir output/workshop-replay
 python scripts/check_pptx.py output/workshop-replay/deck.pptx --require-fade
 ```
+
+已在两个工作目录验证 Codex 能识别同一个个人 Skill。用随附的「修补日」示例成功导出 4 页 PPTX 和 PPTD，PPTX 结构检查通过。
 
 离线重放使用已保存的场景与素材，不会重新生图；新主题由 Codex 自主规划、调用 imagegen 和读图，再使用同一后端导出。`template_pack.py`负责整理读图结论，本身不执行图像识别。
 
